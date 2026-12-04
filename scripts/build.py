@@ -173,7 +173,7 @@ def main():
     topic_pages()
     tools_page()
     info_pages()
-    write('404.html', shell('This page is not here', 'Find a useful guide or return to Sakkemoto.', '<section class="wrap page-intro"><p class="eyebrow">PAGE NOT FOUND</p><h1>A different<br><em>starting point.</em></h1><p>This address does not have a page in this edition.</p><a class="button" href="/guides/">Explore the guides</a></section>', '/404.html'))
+    write('404.html', shell('This page is not here', 'Find a useful guide or return to Sakkemoto.', '<section class="wrap page-intro"><p class="eyebrow">PAGE NOT FOUND</p><h1>A different<br><em>starting point.</em></h1><p>This address does not have a page in this edition.</p><a class="button" href="/guides/">Explore the guides</a></section>', '/404.html').replace('content="index,follow"', 'content="noindex,follow"'))
     write('robots.txt', 'User-agent: *\n'+('Allow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n' if PRODUCTION else 'Disallow: /\n'))
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', ns)

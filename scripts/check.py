@@ -4,10 +4,13 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import json
+import os
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist'
+PRODUCTION = os.environ.get('SITE_MODE') == 'production'
+ORIGIN = os.environ.get('SITE_ORIGIN', 'https://sakkemoto.com').rstrip('/')
 
 
 class Page(HTMLParser):
@@ -21,6 +24,13 @@ class Page(HTMLParser):
         self.scripts = []
         self.headings = 0
         self.robots = None
+        self.canonicals = []
+        self.description = None
+        self.in_title = False
+        self.title = ''
+        self.in_schema = False
+        self.schema_text = ''
+        self.schemas = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -28,6 +38,15 @@ class Page(HTMLParser):
             self.ids.add(a['id'])
         if tag == 'h1':
             self.headings += 1
+        if tag == 'title':
+            self.in_title = True
+        if tag == 'script' and a.get('type') == 'application/ld+json':
+            self.in_schema = True
+            self.schema_text = ''
+        if tag == 'link' and a.get('rel') == 'canonical':
+            self.canonicals.append(a.get('href'))
+        if tag == 'meta' and a.get('name') == 'description':
+            self.description = a.get('content')
         if tag == 'label':
             self.labels.add(a.get('for'))
         if tag == 'input':
@@ -43,6 +62,19 @@ class Page(HTMLParser):
         if tag == 'meta' and a.get('name') == 'robots':
             self.robots = a.get('content')
 
+    def handle_data(self, data):
+        if self.in_title:
+            self.title += data
+        if self.in_schema:
+            self.schema_text += data
+
+    def handle_endtag(self, tag):
+        if tag == 'title':
+            self.in_title = False
+        if tag == 'script' and self.in_schema:
+            self.schemas.append(self.schema_text)
+            self.in_schema = False
+
 
 pages = {}
 for file in OUT.rglob('*.html'):
@@ -51,11 +83,31 @@ for file in OUT.rglob('*.html'):
     pages[file] = page
 
 errors = []
+titles = set()
+if not pages or OUT/'index.html' not in pages:
+    errors.append('Missing home page or empty build')
 for file, page in pages.items():
     if page.headings != 1:
         errors.append(f'{file}: expected one h1, got {page.headings}')
-    if page.robots != 'noindex,nofollow':
-        errors.append(f'{file}: preview indexing protection missing')
+    expected_robots = ('noindex,follow' if file.name == '404.html' else 'index,follow') if PRODUCTION else 'noindex,nofollow'
+    if page.robots != expected_robots:
+        errors.append(f'{file}: incorrect indexing mode')
+    relative = file.relative_to(OUT).as_posix()
+    route = '/' + (relative[:-10] if relative.endswith('index.html') else relative)
+    if page.canonicals != [ORIGIN + route]:
+        errors.append(f'{file}: missing, duplicate or incorrect canonical URL')
+    if not page.title.strip() or page.title in titles:
+        errors.append(f'{file}: empty or duplicate title')
+    titles.add(page.title)
+    if not page.description or not page.description.strip():
+        errors.append(f'{file}: missing description')
+    for data in page.schemas:
+        try:
+            schema = json.loads(data)
+            if not isinstance(schema, dict) or schema.get('@context') != 'https://schema.org':
+                raise ValueError('Schema context is missing')
+        except (ValueError, TypeError):
+            errors.append(f'{file}: invalid structured data')
     for field in page.inputs:
         if not field or field not in page.labels:
             errors.append(f'{file}: input missing a label: {field}')
@@ -79,9 +131,16 @@ for file, page in pages.items():
         elif parts.fragment and target in pages and parts.fragment not in pages[target].ids:
             errors.append(f'{file}: missing anchor {url}')
 
-if 'Disallow: /' not in (OUT/'robots.txt').read_text():
-    errors.append('Preview robots.txt does not disallow indexing')
+robots = (OUT/'robots.txt').read_text()
+headers = (OUT/'_headers').read_text()
+if PRODUCTION:
+    if 'Disallow: /' in robots or 'Sitemap: '+ORIGIN+'/sitemap.xml' not in robots or 'X-Robots-Tag: noindex' in headers:
+        errors.append('Production indexing configuration is inconsistent')
+elif 'Disallow: /' not in robots or 'X-Robots-Tag: noindex' not in headers:
+    errors.append('Preview indexing protection is incomplete')
 for element in ET.parse(OUT/'sitemap.xml').findall('.//{*}loc'):
+    if not element.text.startswith(ORIGIN+'/'):
+        errors.append(f'Incorrect sitemap origin {element.text}')
     target = OUT/urlsplit(element.text).path.lstrip('/')/'index.html'
     if not target.is_file():
         errors.append(f'Missing sitemap destination {element.text}')
@@ -90,9 +149,11 @@ if list(OUT.rglob('*.json')) or (OUT/'source').exists():
 articles = json.loads((ROOT/'content/articles.json').read_text())
 if len({a['id'] for a in articles}) != len(articles):
     errors.append('Duplicate article ID')
+if len({a['slug'] for a in articles}) != len(articles) or len({a['focusKeyphrase'] for a in articles}) != len(articles):
+    errors.append('Duplicate article route or focus keyphrase')
 for a in articles:
     if len(a['sections']) < 3 or len(' '.join(p for _, p in a['sections']).split()) < 250:
         errors.append(f'Incomplete article {a["slug"]}')
 if errors:
     raise SystemExit('\n'.join(errors))
-print(f'PASS: {len(pages)} HTML pages; links, assets, anchors, labels, sitemap, preview controls and source isolation')
+print(f'PASS: {len(pages)} HTML pages; mode={"production" if PRODUCTION else "preview"}; links, assets, labels, metadata, JSON-LD, sitemap, indexing and source isolation')
