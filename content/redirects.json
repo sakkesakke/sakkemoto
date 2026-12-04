@@ -102,5 +102,13 @@
     "originalId": 38034,
     "reviewed": "2026-12-04",
     "reason": "Broad online-business getting-started article replaced by the topic hub and its planning guides."
+  },
+  {
+    "source": "/feed/",
+    "destination": "/feed.xml",
+    "status": 301,
+    "originalId": null,
+    "reviewed": "2026-12-04",
+    "reason": "Preserve the legacy WordPress feed entry point with the static RSS feed. Item IDs use original canonical article URLs."
   }
 ]

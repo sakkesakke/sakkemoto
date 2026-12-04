@@ -44,3 +44,6 @@ The static checker verifies internal links/assets, one main heading, labels on i
 
 
 The original `/free-e-books/` route now provides two original three-page printable PDFs. The standard-library build copies committed PDFs from `downloads/`; optional `scripts/workbooks.py` regeneration requires ReportLab and DejaVu fonts and is not part of the hosting build.
+
+
+The collection now includes 52 rewritten articles. Four historic routes were restored with current educational content: `/passive-income-2/`, `/10-ways-to-make-money-online/`, `/side-hustles-for-students/` and `/how-to-get-more-traffic/`. Original dates and paths are preserved; fabricated first-person earnings stories and old promotional links were not carried into these rewrites.

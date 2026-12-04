@@ -57,3 +57,6 @@ services:
       - type: redirect
         source: /online-business-sakkemoto/
         destination: /online-business/
+      - type: redirect
+        source: /feed/
+        destination: /feed.xml

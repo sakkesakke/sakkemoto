@@ -163,11 +163,14 @@ if len(sources) != len(set(sources)):
 expected_lines = []
 for rule in redirects:
     source, destination = rule['source'], rule['destination']
-    if not re.fullmatch(r'/[a-z0-9-]+/', source) or not re.fullmatch(r'/[a-z0-9-]+/', destination):
+    if not re.fullmatch(r'/[a-z0-9-]+/', source) or not re.fullmatch(r'/[a-z0-9-]+(?:/|\.xml)', destination):
         errors.append(f'Unexpected non-exact redirect: {source}')
     if rule['status'] != 301 or destination in sources or source == destination:
         errors.append(f'Invalid status, chain or loop: {source}')
-    if not (OUT/destination.lstrip('/')/'index.html').is_file():
+    destination_file = OUT/destination.lstrip('/')
+    if destination.endswith('/'):
+        destination_file = destination_file/'index.html'
+    if not destination_file.is_file():
         errors.append(f'Missing redirect destination: {destination}')
     if (OUT/source.lstrip('/')/'index.html').exists():
         errors.append(f'Redirect shadows a retained page: {source}')
@@ -178,6 +181,15 @@ blueprint = (ROOT/'render.yaml').read_text()
 blueprint_pairs = re.findall(r'      - type: redirect\n        source: (\S+)\n        destination: (\S+)', blueprint)
 if blueprint_pairs != [(r['source'], r['destination']) for r in redirects]:
     errors.append('Render routes differ from reviewed mappings')
+
+feed_items = ET.parse(OUT/'feed.xml').findall('./channel/item')
+if len(feed_items) != len(articles):
+    errors.append('RSS feed does not match article collection')
+if {item.findtext('guid') for item in feed_items} != {ORIGIN+'/'+a['slug']+'/' for a in articles}:
+    errors.append('RSS identities differ from original canonical URLs')
+for item in feed_items:
+    if item.findtext('link') != item.findtext('guid') or not item.findtext('pubDate'):
+        errors.append('Incomplete RSS entry')
 
 if errors:
     raise SystemExit('\n'.join(errors))

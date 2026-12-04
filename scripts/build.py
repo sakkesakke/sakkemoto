@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build portable static pages. Python standard library; no package installation."""
 import datetime as dt
+from email.utils import format_datetime
 import html
 import json
 import os
@@ -42,12 +43,12 @@ def shell(title, description, body, path='/', active=''):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{H(title)} · Sakkemoto</title><meta name="description" content="{H(description, quote=True)}"><meta name="robots" content="{robots}">
-<link rel="canonical" href="{H(canonical, quote=True)}"><meta property="og:title" content="{H(title, quote=True)}"><meta property="og:description" content="{H(description, quote=True)}"><meta property="og:type" content="website"><meta property="og:url" content="{H(canonical, quote=True)}"><meta property="og:image" content="{H(ORIGIN)}/assets/social.svg"><meta name="theme-color" content="#143e34">
+<link rel="canonical" href="{H(canonical, quote=True)}"><link rel="alternate" type="application/rss+xml" title="Sakkemoto guides" href="/feed.xml"><meta property="og:title" content="{H(title, quote=True)}"><meta property="og:description" content="{H(description, quote=True)}"><meta property="og:type" content="website"><meta property="og:url" content="{H(canonical, quote=True)}"><meta property="og:image" content="{H(ORIGIN)}/assets/social.svg"><meta name="theme-color" content="#143e34">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/app.js" defer></script></head>
 <body><a href="#main" class="skip">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Sakkemoto home">{mark()}<span>sakkemoto<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation">{nav}</nav><a class="search-link" href="/guides/#search" aria-label="Find a guide"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8"/></svg><span>Find a guide</span></a></div></header>
 <main id="main">{body}</main>
-<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/">{mark()}<span>sakkemoto.</span></a><p>A clearer head.<br>A more considered next step.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="/guides/">All guides</a><a href="/tools/">Free tools</a><a href="/free-e-books/">Free workbooks</a><a href="/about/">Our story</a></div><div><strong>The details</strong><a href="/editorial-policy/">Editorial approach</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms-of-service/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div></div><div class="footer-bottom"><span>© 2026 Sakkemoto. Established 2021.</span><span>General education. Your circumstances matter.</span></div></div></footer>
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/">{mark()}<span>sakkemoto.</span></a><p>A clearer head.<br>A more considered next step.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="/guides/">All guides</a><a href="/tools/">Free tools</a><a href="/free-e-books/">Free workbooks</a><a href="/feed.xml">RSS feed</a><a href="/about/">Our story</a></div><div><strong>The details</strong><a href="/editorial-policy/">Editorial approach</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms-of-service/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div></div><div class="footer-bottom"><span>© 2026 Sakkemoto. Established 2021.</span><span>General education. Your circumstances matter.</span></div></div></footer>
 </body></html>'''
 
 
@@ -92,10 +93,11 @@ def related_articles(article):
     preferred.update({
       41642:[41647,44780,44768],41627:[30458,26564,63656],26564:[41627,63656,42716],38891:[41647,44780,44762],41647:[38891,41642,44768],63645:[30419,44768,30458],
       42716:[44768,30419,26564],41249:[30419,63553,44768],42790:[30419,63645,42748],44762:[63656,44768,41627],44780:[41642,41647,38891],63656:[26564,41627,44762],
-      41612:[36747,44756,46597],36304:[28610,3435,26973],3435:[36304,26973,38168],38168:[38886,26973,30555],42597:[27135,36469,29496],42748:[29491,36747,42790],
+      41612:[36747,44756,46597],36304:[28610,3435,4091],3435:[36304,2538,4091],38168:[38886,26973,30555],42597:[27135,36469,29496],42748:[29491,36747,42790],
       42709:[42794,42739,29496],42794:[42709,42739,44756],44756:[41612,42794,29641],31675:[3435,38168,42135],
-      41261:[43018,27135,42790],27135:[36469,42597,41261],36469:[27135,42597,43018],43018:[41261,46597,27135],42739:[42794,44774,42709],44774:[42135,42739,30427]
+      41261:[43018,27135,42790],27135:[36469,42597,41261],36469:[27135,42597,43018],43018:[41261,46597,27135],42739:[42794,44774,42709],44774:[42135,42739,62921]
     })
+    preferred.update({4091:[18,3435,42748],18:[62921,36747,4091],62921:[44774,42135,46597],2538:[31675,3435,38168]})
     by_id = {a['id']:a for a in ARTICLES}
     ids = preferred.get(article['id'],[a['id'] for a in ARTICLES if a['category']==article['category'] and a['id']!=article['id']][:3])
     return [by_id[id] for id in ids if id in by_id]
@@ -172,6 +174,24 @@ def info_pages():
         ('External information', '<p>External sources and product information can change. Check current terms and relevant local requirements before acting. No claim of professional accreditation or specialist review is made for this preview.</p>')])
 
 
+def rss_feed():
+    atom = 'http://www.w3.org/2005/Atom'
+    ET.register_namespace('atom', atom)
+    rss = ET.Element('rss', version='2.0')
+    channel = ET.SubElement(rss, 'channel')
+    for tag, value in [('title', 'Sakkemoto guides'), ('link', ORIGIN+'/'), ('description', 'Practical guides for money, online business and focused work.'), ('language', 'en')]:
+        ET.SubElement(channel, tag).text = value
+    ET.SubElement(channel, '{'+atom+'}link', href=ORIGIN+'/feed.xml', rel='self', type='application/rss+xml')
+    for article in sorted(ARTICLES, key=lambda a: a['originalDate'], reverse=True):
+        item = ET.SubElement(channel, 'item')
+        for tag, value in [('title', article['title']), ('link', ORIGIN+link(article['slug'])), ('description', article['description']), ('category', article['category'])]:
+            ET.SubElement(item, tag).text = value
+        ET.SubElement(item, 'guid', isPermaLink='true').text = ORIGIN+link(article['slug'])
+        published = dt.datetime.fromisoformat(article['originalDate']).replace(tzinfo=dt.timezone.utc)
+        ET.SubElement(item, 'pubDate').text = format_datetime(published, usegmt=True)
+    write('feed.xml', '<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(rss, encoding='unicode'))
+
+
 def main():
     # Generated pages must reflect the current selection, including removals.
     if OUT.exists():
@@ -190,6 +210,7 @@ def main():
     tools_page()
     info_pages()
     resources_page()
+    rss_feed()
     write('404.html', shell('This page is not here', 'Find a useful guide or return to Sakkemoto.', '<section class="wrap page-intro"><p class="eyebrow">PAGE NOT FOUND</p><h1>A different<br><em>starting point.</em></h1><p>This address does not have a page in this edition.</p><a class="button" href="/guides/">Explore the guides</a></section>', '/404.html').replace('content="index,follow"', 'content="noindex,follow"'))
     write('robots.txt', 'User-agent: *\n'+('Allow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n' if PRODUCTION else 'Disallow: /\n'))
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
