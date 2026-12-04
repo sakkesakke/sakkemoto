@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import json
+import re
 import os
 import xml.etree.ElementTree as ET
 
@@ -154,6 +155,31 @@ if len({a['slug'] for a in articles}) != len(articles) or len({a['focusKeyphrase
 for a in articles:
     if len(a['sections']) < 3 or len(' '.join(p for _, p in a['sections']).split()) < 250:
         errors.append(f'Incomplete article {a["slug"]}')
+# Redirects must stay exact, terminate at a page and match both deploy formats.
+redirects = json.loads((ROOT/'content/redirects.json').read_text())
+sources = [r['source'] for r in redirects]
+if len(sources) != len(set(sources)):
+    errors.append('Duplicate redirect source')
+expected_lines = []
+for rule in redirects:
+    source, destination = rule['source'], rule['destination']
+    if not re.fullmatch(r'/[a-z0-9-]+/', source) or not re.fullmatch(r'/[a-z0-9-]+/', destination):
+        errors.append(f'Unexpected non-exact redirect: {source}')
+    if rule['status'] != 301 or destination in sources or source == destination:
+        errors.append(f'Invalid status, chain or loop: {source}')
+    if not (OUT/destination.lstrip('/')/'index.html').is_file():
+        errors.append(f'Missing redirect destination: {destination}')
+    if (OUT/source.lstrip('/')/'index.html').exists():
+        errors.append(f'Redirect shadows a retained page: {source}')
+    expected_lines.append(f'{source} {destination} 301')
+if (OUT/'_redirects').read_text().splitlines() != expected_lines:
+    errors.append('Portable redirects differ from reviewed mappings')
+blueprint = (ROOT/'render.yaml').read_text()
+blueprint_pairs = re.findall(r'      - type: redirect\n        source: (\S+)\n        destination: (\S+)', blueprint)
+if blueprint_pairs != [(r['source'], r['destination']) for r in redirects]:
+    errors.append('Render routes differ from reviewed mappings')
+
 if errors:
     raise SystemExit('\n'.join(errors))
-print(f'PASS: {len(pages)} HTML pages; mode={"production" if PRODUCTION else "preview"}; links, assets, labels, metadata, JSON-LD, sitemap, indexing and source isolation')
+print(f'PASS: {len(pages)} HTML pages; mode={"production" if PRODUCTION else "preview"}; links, assets, labels, metadata, JSON-LD, sitemap, indexing, redirects and source isolation')
+

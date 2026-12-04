@@ -15,6 +15,7 @@ ORIGIN = os.environ.get('SITE_ORIGIN', 'https://sakkemoto.com').rstrip('/')
 PRODUCTION = os.environ.get('SITE_MODE') == 'production'
 ARTICLES = json.loads((ROOT / 'content/articles.json').read_text())
 TOPICS = json.loads((ROOT / 'content/topics.json').read_text())
+REDIRECTS = json.loads((ROOT / 'content/redirects.json').read_text())
 TOPIC_BY_NAME = {topic['name']: topic for topic in TOPICS}
 H = html.escape
 TODAY = '2026-12-04'
@@ -203,10 +204,11 @@ def main():
     for workbook in (ROOT/'downloads').glob('*.pdf'):
         shutil.copy2(workbook, OUT/'downloads'/workbook.name)
     write('_headers', '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n'+('  X-Robots-Tag: noindex, nofollow\n' if not PRODUCTION else ''))
-    write('_redirects', '/financial-freedom-calculator/ /tools/ 301\n/expert-financial-freedom-guides/ /guides/ 301\n')
+    write('_redirects', ''.join(f'{r["source"]} {r["destination"]} {r["status"]}\n' for r in REDIRECTS))
     print(f'Built {len(list(OUT.rglob("*.html")))} HTML pages; mode={"production" if PRODUCTION else "preview"}')
 
 
 if __name__ == '__main__':
     main()
+
 

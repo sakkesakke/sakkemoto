@@ -1,0 +1,106 @@
+[
+  {
+    "source": "/financial-freedom-calculator/",
+    "destination": "/tools/",
+    "status": 301,
+    "originalId": 40086,
+    "reviewed": "2026-12-04",
+    "reason": "Legacy calculator replaced by the tested budget and milestone tools."
+  },
+  {
+    "source": "/expert-financial-freedom-guides/",
+    "destination": "/guides/",
+    "status": 301,
+    "originalId": null,
+    "reviewed": "2026-12-04",
+    "reason": "Legacy guide collection replaced by the new guide library."
+  },
+  {
+    "source": "/benefits-of-emergency-fund/",
+    "destination": "/emergency-fund-importance-start/",
+    "status": 301,
+    "originalId": 41653,
+    "reviewed": "2026-12-04",
+    "reason": "Same emergency savings purpose; new guide covers milestones, irregular costs, timing and review."
+  },
+  {
+    "source": "/time-management-strategies-for-entrepreneurs/",
+    "destination": "/time-management-tips-2/",
+    "status": 301,
+    "originalId": 41593,
+    "reviewed": "2026-12-04",
+    "reason": "Same entrepreneur planning intent: priorities, time blocks, distractions, batching and review."
+  },
+  {
+    "source": "/entrepreneurship-degree/",
+    "destination": "/continuous-learning-for-entrepreneurs/",
+    "status": 301,
+    "originalId": 38851,
+    "reviewed": "2026-12-04",
+    "reason": "Despite its old slug, source article concerns ongoing entrepreneurial learning, not degree-program listings."
+  },
+  {
+    "source": "/embrace-business-failure/",
+    "destination": "/failure-in-business/",
+    "status": 301,
+    "originalId": 42127,
+    "reviewed": "2026-12-04",
+    "reason": "Overlapping failure-review article; replacement distinguishes evidence, assumptions and a bounded next experiment."
+  },
+  {
+    "source": "/networking-for-financial-freedom/",
+    "destination": "/networking-strategies/",
+    "status": 301,
+    "originalId": 42139,
+    "reviewed": "2026-12-04",
+    "reason": "Overlapping professional networking article; replacement covers preparation, conversations and appropriate follow-up."
+  },
+  {
+    "source": "/side-hustle-growth-strategies/",
+    "destination": "/business-scaling-strategies/",
+    "status": 301,
+    "originalId": 30442,
+    "reviewed": "2026-12-04",
+    "reason": "Same small-business scaling question; replacement covers capacity, workflows, constraints and cautious tests."
+  },
+  {
+    "source": "/the-business-of-blogging/",
+    "destination": "/using-blogs-to-make-money/",
+    "status": 301,
+    "originalId": 28524,
+    "reviewed": "2026-12-04",
+    "reason": "Same blog-business topic; new guide distinguishes editorial usefulness, revenue models, costs and disclosure."
+  },
+  {
+    "source": "/smarter-with-sales-funnels/",
+    "destination": "/building-effective-sales-funnels/",
+    "status": 301,
+    "originalId": 6546,
+    "reviewed": "2026-12-04",
+    "reason": "Same customer-journey mapping topic; replacement distinguishes visits, enquiries and paid orders."
+  },
+  {
+    "source": "/the-sales-funnel-fundamentals-now/",
+    "destination": "/building-effective-sales-funnels/",
+    "status": 301,
+    "originalId": 6712,
+    "reviewed": "2026-12-04",
+    "reason": "Same introductory funnel model; no distinct service or downloadable asset requiring a separate page."
+  },
+  {
+    "source": "/maximize-affiliate-marketing-success/",
+    "destination": "/affiliate-marketing/",
+    "status": 301,
+    "originalId": 30534,
+    "reviewed": "2026-12-04",
+    "reason": "Old affiliate business overview replaced by the current introductory guide with eligibility, tracking and disclosure limits."
+  },
+  {
+    "source": "/online-business-sakkemoto/",
+    "destination": "/online-business/",
+    "status": 301,
+    "originalId": 38034,
+    "reviewed": "2026-12-04",
+    "reason": "Broad online-business getting-started article replaced by the topic hub and its planning guides."
+  }
+]
