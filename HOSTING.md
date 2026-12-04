@@ -1,4 +1,4 @@
-# Free static hosting: deployment preparation
+# Free static hosting: test deployment
 
 This project is portable HTML/CSS/JS with a Python standard-library build. It does not require WordPress, a database or a paid plugin.
 
@@ -7,12 +7,16 @@ This project is portable HTML/CSS/JS with a Python standard-library build. It do
 - Private preview: Sites, under the existing project identity.
 - Private GitHub repository created: https://github.com/sakkesakke/sakkemoto. The portable source has been synchronised through the connected GitHub integration.
 - GitHub CLI is not authenticated in this workspace. Repository creation was completed in the existing signed-in browser session; subsequent source writes use the GitHub connector.
-- Render is connected as an available integration, but its static-site creation requires a repository Render can clone. Render still needs authorised access to the new private GitHub repository.
-- No new Render service, paid plan or public source repository has been created.
+- Render test site is live: https://sakkemoto.onrender.com/ (service `srv-dc9f6s9ksfps73d0f54g`, confirmed workspace `tea-dc4uo4mc6qcc73f2g74g`).
+- The existing Render GitHub installation now includes only the explicitly approved Sakkemoto repository in addition to its previous brainmode access. The source repository remains private.
+- First deploy `dep-dc9f6shksfps73d0f5p0` succeeded from commit `c4e6a9f4365851731c4c2c2d048435f51d5c9b24`. Automatic deployment is off.
+- This is a static-site service on the hosting free tier, subject to account usage allowances. No paid compute service, plan upgrade, domain transfer or WordPress cancellation was performed.
 
-## Prepared Render configuration
+## Applied Render configuration
 
-`render.yaml` describes a static site and explicit security headers. Render does not use the Cloudflare-style `_headers` or `_redirects` files directly; its own routes must be kept in sync with approved migration mappings. Do not use an SPA fallback for this multipage blog.
+Build: `python3 scripts/art.py && python3 scripts/build.py && python3 scripts/check.py`; publish directory `dist`; `SITE_MODE=preview`; dependency auto-install skipped.
+
+`render.yaml` describes a static site and explicit security headers. The following headers were saved in the Render dashboard for `/*`: `X-Robots-Tag: noindex, nofollow`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin` and `X-Frame-Options: SAMEORIGIN`. Two redirect rules were also saved: `/financial-freedom-calculator/` to `/tools/`, and `/expert-financial-freedom-guides/` to `/guides/`. Render does not use the Cloudflare-style `_headers` or `_redirects` files directly; its own routes must be kept in sync with approved migration mappings. Do not use an SPA fallback for this multipage blog.
 
 The build remains a noindex preview by default. Do not point sakkemoto.com at a new host until every retained old URL is present or has an appropriate approved outcome, and email and domain records have been checked. A hosting free tier can still have usage limits and overage conditions; verify the actual account's limits before activation.
 
