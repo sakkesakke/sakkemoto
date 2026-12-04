@@ -42,3 +42,5 @@ The portable source is mirrored in the private repository `sakkesakke/sakkemoto`
 
 The static checker verifies internal links/assets, one main heading, labels on input controls, absence of active remote scripts, preview indexing controls, sitemap destinations and absence of raw snapshot files in the deploy output. Browser QA additionally checks mobile and desktop layouts, search/filter behaviour and calculator edge cases.
 
+
+The original `/free-e-books/` route now provides two original three-page printable PDFs. The standard-library build copies committed PDFs from `downloads/`; optional `scripts/workbooks.py` regeneration requires ReportLab and DejaVu fonts and is not part of the hosting build.
