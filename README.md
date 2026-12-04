@@ -26,7 +26,7 @@ SITE_MODE=production SITE_ORIGIN=https://sakkemoto.com python3 scripts/build.py
 
 Upload `dist/` to a compatible static host. `_headers` and `_redirects` use Cloudflare Pages / Netlify format; other hosts need equivalent configuration. The archive can be moved to another provider without WordPress. The Site manifest is for the private design preview only.
 
-The portable source is mirrored in the private repository `sakkesakke/sakkemoto`. The private Sites preview retains its own project identity. A production hosting service has not been provisioned.
+The portable source is mirrored in the private repository `sakkesakke/sakkemoto`. The private Sites preview retains its own project identity. A static test site is live at https://sakkemoto.onrender.com/ in preview mode. The main domain has not moved; see `HOSTING.md` for the service and verified settings.
 
 ## Migration status
 
