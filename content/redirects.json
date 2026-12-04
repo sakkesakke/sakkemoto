@@ -137,5 +137,140 @@
     "originalTermId": 4186579,
     "reviewed": "2026-12-04",
     "reason": "Online-business category replaced by the online-business hub."
+  },
+  {
+    "source": "/tag/financial-freedom/",
+    "destination": "/guides/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 95664,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/money/",
+    "destination": "/money/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 1417,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/online-business/",
+    "destination": "/online-business/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 81514,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/marketing/",
+    "destination": "/category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515929,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/self-improvement/",
+    "destination": "/category/financial-freedom/money/onlinebusiness/self-improvement-sakkemoto/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515931,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/home-business/",
+    "destination": "/category/financial-freedom/home-business/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 27977,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/email-marketing/",
+    "destination": "/category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/email-marketing/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515928,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/digital-nomad/",
+    "destination": "/category/digital-nomads/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515552,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/digital-nomads/",
+    "destination": "/category/digital-nomads/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515553,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/business/",
+    "destination": "/category/financial-freedom/biz/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 179,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/ai/",
+    "destination": "/category/technology/artificial-intelligence/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515453,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/artificial-intelligence/",
+    "destination": "/category/technology/artificial-intelligence/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729513906,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/ai-in-business/",
+    "destination": "/category/technology/artificial-intelligence/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515768,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/online-marketing/",
+    "destination": "/category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 19040,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/tag/online-traffic/",
+    "destination": "/category/financial-freedom/money/onlinebusiness/website-traffic/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729513776,
+    "reviewed": "2026-12-04",
+    "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
   }
 ]

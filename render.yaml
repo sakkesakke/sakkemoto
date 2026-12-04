@@ -69,3 +69,48 @@ services:
       - type: redirect
         source: /category/financial-freedom/money/onlinebusiness/
         destination: /online-business/
+      - type: redirect
+        source: /tag/financial-freedom/
+        destination: /guides/
+      - type: redirect
+        source: /tag/money/
+        destination: /money/
+      - type: redirect
+        source: /tag/online-business/
+        destination: /online-business/
+      - type: redirect
+        source: /tag/marketing/
+        destination: /category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/
+      - type: redirect
+        source: /tag/self-improvement/
+        destination: /category/financial-freedom/money/onlinebusiness/self-improvement-sakkemoto/
+      - type: redirect
+        source: /tag/home-business/
+        destination: /category/financial-freedom/home-business/
+      - type: redirect
+        source: /tag/email-marketing/
+        destination: /category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/email-marketing/
+      - type: redirect
+        source: /tag/digital-nomad/
+        destination: /category/digital-nomads/
+      - type: redirect
+        source: /tag/digital-nomads/
+        destination: /category/digital-nomads/
+      - type: redirect
+        source: /tag/business/
+        destination: /category/financial-freedom/biz/
+      - type: redirect
+        source: /tag/ai/
+        destination: /category/technology/artificial-intelligence/
+      - type: redirect
+        source: /tag/artificial-intelligence/
+        destination: /category/technology/artificial-intelligence/
+      - type: redirect
+        source: /tag/ai-in-business/
+        destination: /category/technology/artificial-intelligence/
+      - type: redirect
+        source: /tag/online-marketing/
+        destination: /category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/
+      - type: redirect
+        source: /tag/online-traffic/
+        destination: /category/financial-freedom/money/onlinebusiness/website-traffic/

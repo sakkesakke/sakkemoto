@@ -163,7 +163,7 @@ if len(sources) != len(set(sources)):
 expected_lines = []
 for rule in redirects:
     source, destination = rule['source'], rule['destination']
-    if not re.fullmatch(r'/(?:[a-z0-9-]+/)+', source) or not re.fullmatch(r'/[a-z0-9-]+(?:/|\.xml)', destination):
+    if not re.fullmatch(r'/(?:[a-z0-9-]+/)+', source) or not re.fullmatch(r'/(?:[a-z0-9-]+/)*[a-z0-9-]+(?:/|\.xml)', destination):
         errors.append(f'Unexpected non-exact redirect: {source}')
     if rule['status'] != 301 or destination in sources or source == destination:
         errors.append(f'Invalid status, chain or loop: {source}')
