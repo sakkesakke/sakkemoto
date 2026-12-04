@@ -26,13 +26,13 @@ SITE_MODE=production SITE_ORIGIN=https://sakkemoto.com python3 scripts/build.py
 
 Upload `dist/` to a compatible static host. `_headers` and `_redirects` use Cloudflare Pages / Netlify format; other hosts need equivalent configuration. The archive can be moved to another provider without WordPress. The Site manifest is for the private design preview only.
 
-The GitHub account was verified as `sakkesakke`; no Sakkemoto repository was found by the connector. This preview's source repository is separate. A GitHub mirror and final hosting account have not been provisioned.
+The portable source is mirrored in the private repository `sakkesakke/sakkemoto`. The private Sites preview retains its own project identity. A production hosting service has not been provisioned.
 
 ## Migration status
 
 - Original editable text/HTML for all 401 posts and 18 pages was retrieved to a separate snapshot outside this project.
 - Original images, downloads, comments, drafts, plugin settings and redirects have not been fully exported.
-- Eighteen articles have been rewritten for the preview while preserving their original URL paths and first-publication dates.
+- Twenty articles have been rewritten for the preview while preserving their original URL paths and first-publication dates.
 - `/financial-freedom-calculator/` has a candidate permanent redirect to `/tools/` on hosts supporting `_redirects`.
 - The other original URLs are **not** mapped by this preview. Never point sakkemoto.com here until the complete URL disposition is resolved.
 - Contact email is carried over from the existing public privacy page: `info@sakkemoto.com`. Mail delivery has not been tested.

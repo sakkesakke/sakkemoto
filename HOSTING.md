@@ -5,7 +5,7 @@ This project is portable HTML/CSS/JS with a Python standard-library build. It do
 ## Current state
 
 - Private preview: Sites, under the existing project identity.
-- Private GitHub repository created: https://github.com/sakkesakke/sakkemoto. The portable source is being synchronised through the connected GitHub integration.
+- Private GitHub repository created: https://github.com/sakkesakke/sakkemoto. The portable source has been synchronised through the connected GitHub integration.
 - GitHub CLI is not authenticated in this workspace. Repository creation was completed in the existing signed-in browser session; subsequent source writes use the GitHub connector.
 - Render is connected as an available integration, but its static-site creation requires a repository Render can clone. Render still needs authorised access to the new private GitHub repository.
 - No new Render service, paid plan or public source repository has been created.

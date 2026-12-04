@@ -774,7 +774,7 @@
       ],
       [
         "Handle corrections visibly",
-        "Suppose the 35-unit purchase is returned and a 10-unit refund is later confirmed. In this illustrative record, retain the original purchase and add the refund with a reference to it. Net spending on that transaction is now 25. When using both bank and card records, also check whether one entry is a purchase and another is payment of that same card balance. Your method should distinguish those events so it does not count one purchase twice."
+        "Suppose a 10-unit partial refund is later confirmed for the 35-unit purchase. In this illustrative record, retain the original purchase and add the refund with a reference to it. Net spending on that transaction is now 25. When using both bank and card records, also check whether one entry is a purchase and another is payment of that same card balance. Your method should distinguish those events so it does not count one purchase twice."
       ],
       [
         "Why dates deserve their own view",
