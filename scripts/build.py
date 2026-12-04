@@ -49,7 +49,7 @@ def shell(title, description, body, path='/', active=''):
 <body><a href="#main" class="skip">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Sakkemoto home">{mark()}<span>sakkemoto<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation">{nav}</nav><a class="search-link" href="/guides/#search" aria-label="Find a guide"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8"/></svg><span>Find a guide</span></a></div></header>
 <main id="main">{body}</main>
-<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/">{mark()}<span>sakkemoto.</span></a><p>A clearer head.<br>A more considered next step.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="/guides/">All guides</a><a href="/topics/">Topic collections</a><a href="/tools/">Free tools</a><a href="/free-e-books/">Free workbooks</a><a href="/feed.xml">RSS feed</a><a href="/about/">Our story</a></div><div><strong>The details</strong><a href="/editorial-policy/">Editorial approach</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms-of-service/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div></div><div class="footer-bottom"><span>© 2026 Sakkemoto. Established 2021.</span><span>General education. Your circumstances matter.</span></div></div></footer>
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/">{mark()}<span>sakkemoto.</span></a><p>A clearer head.<br>A more considered next step.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="/guides/">All guides</a><a href="/topics/">Topic collections</a><a href="/tools/">Free tools</a><a href="/free-e-books/">Free workbooks</a><a href="/feed.xml">RSS feed</a><a href="/about/">Our story</a></div><div><strong>The details</strong><a href="/editorial-policy/">Editorial approach</a><a href="/advertising/">Advertising &amp; links</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms-of-service/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div></div><div class="footer-bottom"><span>© 2026 Sakkemoto. Established 2021.</span><span>General education. Your circumstances matter.</span></div></div></footer>
 </body></html>'''
 
 
@@ -166,9 +166,9 @@ def info_pages():
         ('Commercial relationships', '<p>Any future paid placement should be labelled as advertising. Recommendations with a commission relationship should disclose it near the recommendation. This preview has no active advertising or affiliate integrations.</p>'),
         ('This edition', f'<p>The {len(ARTICLES)} selected guides in this preview have been rewritten from existing Sakkemoto topics with AI assistance. They include original illustrative exercises; sources are linked where used. Publication details and the remaining content selection are still under review. The remainder of the original site is being reviewed separately; it has not been deleted from WordPress.</p>')])
     info_page('privacy-policy', 'PRIVACY NOTICE · PREVIEW EDITION', 'Know what happens to your information.', 'This notice describes the features implemented in this preview, revised 4 December 2026.', [
-        ('Who to contact', '<p>The site is presented under the Sakkemoto name. Privacy questions can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. The operator’s full legal identity, applicable jurisdiction and hosting arrangements must be confirmed before the migrated public site launches.</p>'),
+        ('Who to contact', '<p>The site is presented under the Sakkemoto name. Privacy questions can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. The operator’s full legal identity and applicable jurisdiction must be confirmed before the main domain migration. This public test edition is hosted by Render.</p>'),
         ('The tools', '<p>Budget and milestone calculations happen in your browser. The site’s tool code does not transmit the entered figures or save them in cookies or local storage. If you download a CSV, that file contains your entries and is saved according to your browser settings.</p>'),
-        ('Reading and hosting', '<p>The site’s own code includes no analytics, advertising tags, newsletter registration or account system. The preview hosting service may process technical requests, logs and sign-in information under its own policies. The public hosting provider, purposes, retention and relevant transfer safeguards must be documented for the final launch.</p>'),
+        ('Reading and hosting', '<p>The site’s own code includes no analytics, advertising tags, newsletter registration or account system. This public test site is hosted on Render and can be read without a Sakkemoto account. Delivering pages requires network requests to the hosting infrastructure. Hosting-related processing is separate from the site’s calculators; see <a href="https://render.com/privacy" rel="noopener noreferrer">Render’s privacy information</a>. The applicable hosting arrangements, retention and transfer safeguards still need to be confirmed for the operator’s final notice.</p>'),
         ('Email and external links', '<p>If you email us, your provider sends the information in your message to our mailbox. We use it to understand and respond to the request. External links take you to services with their own privacy practices. Avoid including sensitive information in messages.</p>'),
         ('Before advertising is activated', '<p>This notice will need to identify the actual advertising and consent services, information collected, purposes, applicable choices, retention and recipients before those services are enabled. No advertising network is connected in this preview.</p>'),
         ('Privacy requests', '<p>Contact us to ask about information you have provided or request its correction or deletion. The rights and response requirements applicable to the final site depend on the operator and relevant law; these must be confirmed before launch.</p>')])
@@ -180,7 +180,7 @@ def info_pages():
         ('Before public launch', '<p>The responsible operator, applicable legal details, final service scope and any advertising integrations must be reflected in the public terms. This preview does not offer accounts, payments or a subscription service.</p>')])
     info_page('cookie-policy', 'COOKIE NOTICE · PREVIEW EDITION', 'Cookies and browser storage.', 'What the authored code of this preview uses, and what remains to be confirmed for the public host.', [
         ('The site code', '<p>The authored site code does not set cookies, use local storage or load advertising and analytics tags. Calculators keep the current figures only in the open page. A downloaded CSV is a file saved at the visitor’s request.</p>'),
-        ('The private preview host', '<p>The private hosting service handles access and sign-in and may use its own service or security cookies. The final public hosting arrangements and any automatically added services need to be documented before migration.</p>'),
+        ('The public test host', '<p>This edition is publicly accessible on Render; readers do not sign in to Sakkemoto. The absence of cookies in our own code does not establish that hosting infrastructure never processes connection information or uses a service or security cookie. See <a href="https://render.com/privacy" rel="noopener noreferrer">Render’s privacy information</a>. The operator must confirm the final hosting details before the main domain migration.</p>'),
         ('Advertising changes', '<p>No advertising network is activated in this preview. Before advertising or other tracking features are added, the notice and any required consent controls must match the services actually used. A decorative cookie banner is not a substitute for a working consent implementation.</p>'),
         ('More information', '<p>Read the <a href="/privacy-policy/">privacy notice</a> or contact <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a> about the site’s use of information.</p>')])
     info_page('disclaimer', 'UNDERSTAND THE LIMITS', 'Education, with context.', 'Sakkemoto publishes general information about money habits, online business and work.', [
@@ -207,6 +207,15 @@ def rss_feed():
     write('feed.xml', '<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(rss, encoding='unicode'))
 
 
+def advertising_page():
+    info_page('advertising', 'CLEAR ABOUT COMMERCIAL RELATIONSHIPS', 'Advertising and links.', 'How this edition handles commercial content, and what is currently active.', [
+        ('The current edition', '<p>This test edition has no active display advertising, sponsored placements or affiliate tracking integrations. It does not collect newsletter registrations or offer paid accounts. The site has not been approved for an advertising network through this rebuild. Links to external sources are provided for reading; a source link does not imply a commercial relationship.</p>'),
+        ('If a placement is introduced', '<p>Our publication approach is to identify paid placements clearly as advertising, close to the material concerned. A paid placement should not look like an independent recommendation or an ordinary navigation button. Payment should not be presented as evidence that a claim is true.</p>'),
+        ('If a link can earn a commission', '<p>Our publication approach is to disclose a commission relationship near the recommendation and identify the relevant link appropriately. A comparison should explain its evidence and limitations. We do not present invented product use, personal earnings, customer reviews or tests as real experience.</p>'),
+        ('Before any integration goes live', '<p>The responsible publisher must confirm eligibility, actual service terms and the final public information. Privacy notices and any required consent choices must match the services actually used. An account approval, a consent tool or a document template does not by itself establish that every page or future change is acceptable.</p>'),
+        ('Contact and corrections', '<p>Questions about a commercial relationship or a possible missing disclosure can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. Read our <a href="/editorial-policy/">editorial approach</a> and <a href="/privacy-policy/">privacy notice</a> for the scope of this test edition. This page is a publication statement, not a promise of network approval or an offer of guaranteed placement.</p>')])
+
+
 def main():
     # Generated pages must reflect the current selection, including removals.
     if OUT.exists():
@@ -226,13 +235,14 @@ def main():
     tools_page()
     info_pages()
     resources_page()
+    advertising_page()
     rss_feed()
     write('404.html', shell('This page is not here', 'Find a useful guide or return to Sakkemoto.', '<section class="wrap page-intro"><p class="eyebrow">PAGE NOT FOUND</p><h1>A different<br><em>starting point.</em></h1><p>This address does not have a page in this edition.</p><a class="button" href="/guides/">Explore the guides</a></section>', '/404.html').replace('content="index,follow"', 'content="noindex,follow"'))
     write('robots.txt', 'User-agent: *\n'+('Allow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n' if PRODUCTION else 'Disallow: /\n'))
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', ns)
     urlset=ET.Element('{'+ns+'}urlset')
-    paths=['/', '/topics/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]+[c['path'] for c in COLLECTIONS]
+    paths=['/', '/advertising/', '/topics/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]+[c['path'] for c in COLLECTIONS]
     for path in paths:
         url=ET.SubElement(urlset,'{'+ns+'}url')
         ET.SubElement(url,'{'+ns+'}loc').text=ORIGIN+path
@@ -247,5 +257,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 

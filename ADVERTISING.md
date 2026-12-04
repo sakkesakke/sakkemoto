@@ -21,3 +21,15 @@ The existing WordAds record is `rejected`, reason `removed`. That is separate fr
 - https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking
 
 No application, ad activation, advertising contract, tax submission or bank operation has been performed by this project. Eligibility and earnings are not guaranteed.
+
+
+## Public transparency and current checks
+
+`/advertising/` states the implemented edition has no active display advertising, sponsorship or affiliate tracking. It describes the intended labelling and editorial approach without claiming approval. Privacy and cookie text now identify the public Render test host; an absence of tracking in authored code is not a claim about all infrastructure processing. Publisher identity and applicable arrangements are still unconfirmed for the main migration.
+
+Official sources checked 4 December 2026:
+- https://support.google.com/adsense/answer/9724?hl=en
+- https://support.google.com/adsense/answer/7299563?hl=en
+- https://render.com/privacy
+
+Google’s guidance requires original, relevant content and usable navigation; meeting preparation checks does not guarantee approval. Any age-restricted account, agreement or payment setup must be handled by the eligible adult responsible; this project has made no application or account change.
