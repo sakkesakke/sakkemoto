@@ -60,3 +60,12 @@ services:
       - type: redirect
         source: /feed/
         destination: /feed.xml
+      - type: redirect
+        source: /category/financial-freedom/
+        destination: /guides/
+      - type: redirect
+        source: /category/financial-freedom/money/
+        destination: /money/
+      - type: redirect
+        source: /category/financial-freedom/money/onlinebusiness/
+        destination: /online-business/

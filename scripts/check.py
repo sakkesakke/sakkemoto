@@ -163,7 +163,7 @@ if len(sources) != len(set(sources)):
 expected_lines = []
 for rule in redirects:
     source, destination = rule['source'], rule['destination']
-    if not re.fullmatch(r'/[a-z0-9-]+/', source) or not re.fullmatch(r'/[a-z0-9-]+(?:/|\.xml)', destination):
+    if not re.fullmatch(r'/(?:[a-z0-9-]+/)+', source) or not re.fullmatch(r'/[a-z0-9-]+(?:/|\.xml)', destination):
         errors.append(f'Unexpected non-exact redirect: {source}')
     if rule['status'] != 301 or destination in sources or source == destination:
         errors.append(f'Invalid status, chain or loop: {source}')
@@ -190,6 +190,17 @@ if {item.findtext('guid') for item in feed_items} != {ORIGIN+'/'+a['slug']+'/' f
 for item in feed_items:
     if item.findtext('link') != item.findtext('guid') or not item.findtext('pubDate'):
         errors.append('Incomplete RSS entry')
+
+collections = json.loads((ROOT/'content/collections.json').read_text())
+if len({c['path'] for c in collections}) != len(collections):
+    errors.append('Duplicate collection path')
+for collection in collections:
+    if not collection['path'].startswith('/category/') or collection['path'] in sources:
+        errors.append('Collection path conflicts with migration mapping')
+    if len(collection['articleIds']) != len(set(collection['articleIds'])) or len(collection['articleIds']) < 2:
+        errors.append('Empty or duplicate collection selection')
+    if not set(collection['articleIds']).issubset({a['id'] for a in articles}):
+        errors.append('Collection references missing article')
 
 if errors:
     raise SystemExit('\n'.join(errors))

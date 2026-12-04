@@ -1,0 +1,264 @@
+[
+  {
+    "name": "artificial intelligence",
+    "path": "/category/technology/artificial-intelligence/",
+    "title": "AI at Work: Small Trials, Clear Checks",
+    "description": "Explore practical AI trials, client permissions and review routines for a small business. Four guides to checking the whole task.",
+    "intro": "Start with a task you can describe and check. An AI tool can produce a plausible result while still missing the brief, changing a fact or using information it should not receive. This collection follows the work around the tool: choosing a bounded trial, protecting the input, checking the output and retaining a manual way to finish.",
+    "steps": [
+      [
+        "Choose a low-impact test",
+        "Use invented data and a task whose mistakes you can detect. Write the expected result before trying the tool, then compare the whole process with a manual attempt."
+      ],
+      [
+        "Name the reviewer",
+        "Decide who checks factual accuracy, permissions and the final deliverable. Record the time spent correcting output as part of the work, rather than treating generation time as the full task."
+      ],
+      [
+        "Keep a way back",
+        "Save the original material and define a stopping condition. A trial can end with a decision to use a different method; it does not need to become an automatic workflow."
+      ]
+    ],
+    "articleIds": [
+      42709,
+      42794,
+      42739,
+      44756
+    ],
+    "originalTermId": 729515598
+  },
+  {
+    "name": "Blog Marketing",
+    "path": "/category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/blog-marketing/",
+    "title": "Build a Blog around a Useful Reader Question",
+    "description": "Connect a useful article, clear navigation and a realistic publishing routine. Selected guides for planning and improving a small blog.",
+    "intro": "A blog earns a place in a reader’s day by answering a question clearly. Start with the purpose of one page and the evidence it needs. A publishing calendar, a newsletter and a revenue model are separate decisions; combining them before the writing is useful can leave a site busy but difficult to understand.",
+    "steps": [
+      [
+        "Make one page worth reading",
+        "Write the answer, add a worked example and check the sources. Describe what the page covers and where its explanation ends."
+      ],
+      [
+        "Create a useful route",
+        "Link related material with descriptive wording. Check the next action, including a download or contact link, on a phone-sized screen."
+      ],
+      [
+        "Review before expanding",
+        "Record the questions readers still have and distinguish page views from meaningful actions. Choose the next improvement from that evidence rather than a fixed posting quota."
+      ]
+    ],
+    "articleIds": [
+      3435,
+      2538,
+      26973,
+      31675,
+      38168
+    ],
+    "originalTermId": 729514284
+  },
+  {
+    "name": "digital nomads",
+    "path": "/category/digital-nomads/",
+    "title": "Remote Work before the Travel Plan",
+    "description": "Explore location-independent work through delivery, time, costs and permissions. A practical reading route for remote working arrangements.",
+    "intro": "The practical question is how the work will get done. Before a location becomes part of the plan, describe the deliverable, communication needs, workspace and fallback. This collection helps separate an attractive lifestyle label from the everyday arrangements a client or employer actually expects.",
+    "steps": [
+      [
+        "Describe the arrangement",
+        "Distinguish employment, freelance delivery and a business offer. Record the commitments involved rather than assuming the same setup works for every form of remote work."
+      ],
+      [
+        "Include the whole schedule",
+        "Account for meetings, travel, reliable connectivity and time away from focused work. Compare a typical week with a difficult one."
+      ],
+      [
+        "Check what is permitted",
+        "Working from another location can involve requirements beyond a laptop and internet connection. Verify the relevant permissions and get suitable local help where the question requires it."
+      ]
+    ],
+    "articleIds": [
+      27135,
+      36469,
+      42597,
+      41261,
+      43018
+    ],
+    "originalTermId": 729515599
+  },
+  {
+    "name": "email marketing",
+    "path": "/category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/email-marketing/",
+    "title": "Email Marketing with a Clear Reader Promise",
+    "description": "Plan useful email content, understand the next reader action and connect a newsletter to a small blog. Three complementary guides.",
+    "intro": "Begin with what a reader is choosing to receive. A newsletter needs a clear subject, a manageable frequency and a reason to remain useful after the first issue. This collection starts with the email itself and then considers how it fits a wider publication or customer journey. It does not provide an address list or send campaigns.",
+    "steps": [
+      [
+        "Write the promise first",
+        "Describe the subject and intended frequency in plain language. Draft one sample issue before making a commitment you may struggle to maintain."
+      ],
+      [
+        "Check the next action",
+        "Make linked resources easy to recognise and test the destination. A message should not need misleading urgency to explain its relevance."
+      ],
+      [
+        "Review distribution separately",
+        "Before sending real messages, check the audience, permissions and the actual service’s requirements. Producing a draft and having a basis to distribute it are different steps."
+      ]
+    ],
+    "articleIds": [
+      26973,
+      3435,
+      30555
+    ],
+    "originalTermId": 31255
+  },
+  {
+    "name": "home business",
+    "path": "/category/financial-freedom/home-business/",
+    "title": "A Home Business with a Defined First Offer",
+    "description": "Move from a home-business idea to a bounded sample, realistic schedule and understandable delivery process.",
+    "intro": "The first useful result is often a clear offer rather than a finished brand. Describe the person you can help, the work they would receive and what you need to deliver it. Working from home changes the setting, but preparation, checking, communication and responsibility still belong in the plan.",
+    "steps": [
+      [
+        "Name the deliverable",
+        "Replace a broad promise with a task another person can recognise. List the inputs, format, agreed limits and a way to tell whether the work is complete."
+      ],
+      [
+        "Make a practice sample",
+        "Use invented or appropriately authorised material. Label demonstrations honestly and record the parts you cannot yet deliver reliably."
+      ],
+      [
+        "Check the whole workload",
+        "Include messages, revisions and administration in the estimate. Test whether the task fits the time and resources you actually have before expanding it."
+      ]
+    ],
+    "articleIds": [
+      36747,
+      18,
+      41612,
+      62921,
+      29496,
+      42748
+    ],
+    "originalTermId": 729514282
+  },
+  {
+    "name": "biz",
+    "path": "/category/financial-freedom/biz/",
+    "title": "Running a Small Business: Skills, Decisions and Delivery",
+    "description": "Practical reading on business-owner skills, reviewing setbacks, customer value and professional conversations.",
+    "intro": "A small business involves repeated decisions about what to promise and how to deliver it. This collection focuses on the work behind those decisions. It connects a clear customer problem with a usable process, a review of what happened and the skills needed for the next task.",
+    "steps": [
+      [
+        "Understand the problem",
+        "Ask what the customer needs to accomplish and which information supports that account. Keep observations separate from assumptions."
+      ],
+      [
+        "Make delivery repeatable",
+        "Describe one job from request to handover. A short checklist should prevent a real mistake rather than create paperwork without a purpose."
+      ],
+      [
+        "Learn from the result",
+        "Record what was delivered, the effort it required and what remains uncertain. A useful review can lead to a smaller offer, more practice or a decision to pause."
+      ]
+    ],
+    "articleIds": [
+      30427,
+      29641,
+      29496,
+      29491,
+      38831,
+      38863,
+      42135
+    ],
+    "originalTermId": 20095
+  },
+  {
+    "name": "marketing",
+    "path": "/category/financial-freedom/money/onlinebusiness/marketing-sakkemoto/",
+    "title": "Explain the Offer, Then Make the Next Step Clear",
+    "description": "Connect an honest offer with useful content, email, social publishing and a clear customer journey.",
+    "intro": "Marketing begins with explaining what the work does for a suitable customer. This collection follows that explanation across a service page, a publication, an email and a conversation. The aim is to make a decision easier to understand, including when the offer does not fit.",
+    "steps": [
+      [
+        "Show the work with context",
+        "Use samples you may share and distinguish a demonstration from paid client work. Do not invent endorsements, experience or results."
+      ],
+      [
+        "Keep channels connected",
+        "A social post or email should lead to a destination that answers the question it raises. Check that the wording and actual page agree."
+      ],
+      [
+        "Measure distinct events",
+        "Visits, enquiries, accepted quotations and payments are different observations. Label them clearly and avoid treating a large number in one category as evidence about another."
+      ]
+    ],
+    "articleIds": [
+      38886,
+      38168,
+      26973,
+      30555,
+      2538,
+      29641
+    ],
+    "originalTermId": 175
+  },
+  {
+    "name": "self improvement",
+    "path": "/category/financial-freedom/money/onlinebusiness/self-improvement-sakkemoto/",
+    "title": "A Work Routine You Can Review",
+    "description": "Selected planning, focus and learning exercises for independent work. Make room for interruptions and changing responsibilities.",
+    "intro": "A useful routine is a plan you can adjust after seeing how the work actually happens. Begin with one result, the time available and the first action needed. These guides offer exercises for making work clearer; they do not treat a perfectly filled calendar as a measure of personal worth.",
+    "steps": [
+      [
+        "Define a visible result",
+        "Choose a deliverable or question that you can review at the end of a session. Broad ambitions can remain useful, but they need a smaller next action."
+      ],
+      [
+        "Leave room for reality",
+        "Account for breaks, messages and responsibilities outside the task. If the same work repeatedly overruns, change the estimate or scope."
+      ],
+      [
+        "Keep evidence of learning",
+        "Record what became easier, which instructions still require help and what changed after practice. Completing more material is not the same as being able to use it."
+      ]
+    ],
+    "articleIds": [
+      46597,
+      28612,
+      38828,
+      42135,
+      6737,
+      44774
+    ],
+    "originalTermId": 5895
+  },
+  {
+    "name": "website traffic",
+    "path": "/category/financial-freedom/money/onlinebusiness/website-traffic/",
+    "title": "A Website People Can Reach and Use",
+    "description": "Improve a small website through useful content, tested routes, reliable downloads and measured loading performance.",
+    "intro": "A visit is useful when the person can find and use the answer they came for. This collection connects content and distribution with the practical checks that make a page usable. A large visitor count alone cannot show whether a question was answered or a file was understood.",
+    "steps": [
+      [
+        "Check the important route",
+        "Start with a real entry page and follow its next link. Try navigation, search and downloads without an administrator session."
+      ],
+      [
+        "Make the answer usable",
+        "Use clear headings and meaningful link text. Include enough context to understand the example without requiring unrelated pages first."
+      ],
+      [
+        "Investigate one observed problem",
+        "A loading issue, an unclear link and an irrelevant audience need different changes. Measure the actual problem and review a bounded change before attributing a result to it."
+      ]
+    ],
+    "articleIds": [
+      2538,
+      31675,
+      3435,
+      38168
+    ],
+    "originalTermId": 21234
+  }
+]

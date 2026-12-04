@@ -110,5 +110,32 @@
     "originalId": null,
     "reviewed": "2026-12-04",
     "reason": "Preserve the legacy WordPress feed entry point with the static RSS feed. Item IDs use original canonical article URLs."
+  },
+  {
+    "source": "/category/financial-freedom/",
+    "destination": "/guides/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515529,
+    "reviewed": "2026-12-04",
+    "reason": "Broad legacy site collection: the new guide library is the corresponding broad reading entry."
+  },
+  {
+    "source": "/category/financial-freedom/money/",
+    "destination": "/money/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 729515930,
+    "reviewed": "2026-12-04",
+    "reason": "Money category replaced by the money essentials hub."
+  },
+  {
+    "source": "/category/financial-freedom/money/onlinebusiness/",
+    "destination": "/online-business/",
+    "status": 301,
+    "originalId": null,
+    "originalTermId": 4186579,
+    "reviewed": "2026-12-04",
+    "reason": "Online-business category replaced by the online-business hub."
   }
 ]

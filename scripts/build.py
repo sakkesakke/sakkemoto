@@ -17,6 +17,7 @@ PRODUCTION = os.environ.get('SITE_MODE') == 'production'
 ARTICLES = json.loads((ROOT / 'content/articles.json').read_text())
 TOPICS = json.loads((ROOT / 'content/topics.json').read_text())
 REDIRECTS = json.loads((ROOT / 'content/redirects.json').read_text())
+COLLECTIONS = json.loads((ROOT / 'content/collections.json').read_text())
 TOPIC_BY_NAME = {topic['name']: topic for topic in TOPICS}
 H = html.escape
 TODAY = '2026-12-04'
@@ -48,7 +49,7 @@ def shell(title, description, body, path='/', active=''):
 <body><a href="#main" class="skip">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Sakkemoto home">{mark()}<span>sakkemoto<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation">{nav}</nav><a class="search-link" href="/guides/#search" aria-label="Find a guide"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8"/></svg><span>Find a guide</span></a></div></header>
 <main id="main">{body}</main>
-<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/">{mark()}<span>sakkemoto.</span></a><p>A clearer head.<br>A more considered next step.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="/guides/">All guides</a><a href="/tools/">Free tools</a><a href="/free-e-books/">Free workbooks</a><a href="/feed.xml">RSS feed</a><a href="/about/">Our story</a></div><div><strong>The details</strong><a href="/editorial-policy/">Editorial approach</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms-of-service/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div></div><div class="footer-bottom"><span>© 2026 Sakkemoto. Established 2021.</span><span>General education. Your circumstances matter.</span></div></div></footer>
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/">{mark()}<span>sakkemoto.</span></a><p>A clearer head.<br>A more considered next step.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="/guides/">All guides</a><a href="/topics/">Topic collections</a><a href="/tools/">Free tools</a><a href="/free-e-books/">Free workbooks</a><a href="/feed.xml">RSS feed</a><a href="/about/">Our story</a></div><div><strong>The details</strong><a href="/editorial-policy/">Editorial approach</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms-of-service/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div></div><div class="footer-bottom"><span>© 2026 Sakkemoto. Established 2021.</span><span>General education. Your circumstances matter.</span></div></div></footer>
 </body></html>'''
 
 
@@ -67,7 +68,7 @@ def homepage():
 def guide_index():
     cards = ''.join(f'<div class="filter-card" data-category="{H(a["category"])}" data-search="{H((a["title"]+" "+a["description"]).lower(), quote=True)}">{card(a)}</div>' for a in ARTICLES)
     filters = ''.join(f'<button type="button" data-filter="{x}" aria-pressed="{str(x == "All").lower()}">{x}</button>' for x in ['All', 'Money essentials', 'Online business', 'Work smarter'])
-    body = f'''<section class="wrap page-intro"><p class="eyebrow">THE READING ROOM</p><h1>Find a useful<br><em>starting point.</em></h1><p>Choose a topic. Follow your curiosity. Leave with something you can use.</p></section><section class="wrap guide-library section-tight"><form id="search" role="search"><label for="guide-search">Search the guides</label><div class="search-field"><input type="search" id="guide-search" placeholder="Try budget, business or focus…" autocomplete="off"><button type="submit" class="button">Search</button></div></form><div class="filter-bar" role="group" aria-label="Filter guides by topic">{filters}</div><p id="result-count" class="muted" role="status">{len(ARTICLES)} guides</p><div class="card-grid">{cards}</div><div id="no-results" class="empty-state" hidden><h2>No guide matches that search.</h2><p>Try a shorter phrase or choose another topic.</p><button type="button" id="clear-search" class="button">Show all guides</button></div></section>'''
+    body = f'''<section class="wrap page-intro"><p class="eyebrow">THE READING ROOM</p><h1>Find a useful<br><em>starting point.</em></h1><p>Choose a topic. Follow your curiosity. Leave with something you can use.</p><a class="text-link" href="/topics/">Browse focused topic collections</a></section><section class="wrap guide-library section-tight"><form id="search" role="search"><label for="guide-search">Search the guides</label><div class="search-field"><input type="search" id="guide-search" placeholder="Try budget, business or focus…" autocomplete="off"><button type="submit" class="button">Search</button></div></form><div class="filter-bar" role="group" aria-label="Filter guides by topic">{filters}</div><p id="result-count" class="muted" role="status">{len(ARTICLES)} guides</p><div class="card-grid">{cards}</div><div id="no-results" class="empty-state" hidden><h2>No guide matches that search.</h2><p>Try a shorter phrase or choose another topic.</p><button type="button" id="clear-search" class="button">Show all guides</button></div></section>'''
     write('guides/index.html', shell('Guides for money, business and focused work', 'Browse practical Sakkemoto guides by topic, or search for a useful next step.', body, '/guides/', 'guides'))
 
 
@@ -81,6 +82,20 @@ def topic_pages():
         schema = {'@context':'https://schema.org','@type':'CollectionPage','name':topic['title'],'description':topic['description'],'url':ORIGIN+route,'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i+1,'url':ORIGIN+link(a['slug']),'name':a['title']} for i,a in enumerate(items)]}}
         page = shell(topic['title'],topic['description'],body,route,'guides').replace('</head>','<script type="application/ld+json">'+json.dumps(schema).replace('<','\\u003c')+'</script></head>')
         write(topic['slug']+'/index.html',page)
+
+
+def collection_pages():
+    by_id = {a['id']: a for a in ARTICLES}
+    entries = []
+    for collection in COLLECTIONS:
+        route = collection['path']
+        items = [by_id[id] for id in collection['articleIds']]
+        steps = ''.join(f'<section><h2>{H(title)}</h2><p>{H(text)}</p></section>' for title, text in collection['steps'])
+        body = f'<section class="wrap page-intro"><p class="eyebrow">A FOCUSED READING ROUTE</p><h1>{H(collection["title"])}</h1><p>{H(collection["description"])}</p></section><div class="wrap topic-overview"><p>{H(collection["intro"])}</p><div class="topic-steps">{steps}</div></div><section class="wrap section"><div class="section-heading"><h2>Choose a useful starting point.</h2><a class="text-link" href="/topics/">All topic collections</a></div><div class="card-grid">{''.join(card(a) for a in items)}</div></section>'
+        write(route.strip('/')+'/index.html', shell(collection['title'], collection['description'], body, route, 'guides'))
+        entries.append(f'<article class="guide-card"><div class="card-copy"><p class="eyebrow">{len(items)} GUIDES</p><h2><a href="{H(route, quote=True)}">{H(collection["title"])}</a></h2><p>{H(collection["description"])}</p><a class="text-link" href="{H(route, quote=True)}">Explore the collection</a></div></article>')
+    body = '<section class="wrap page-intro"><p class="eyebrow">FOLLOW ONE QUESTION</p><h1>A more focused<br><em>reading route.</em></h1><p>Curated collections connect related guides around one practical subject.</p></section><section class="wrap section-tight"><div class="card-grid">'+''.join(entries)+'</div></section>'
+    write('topics/index.html', shell('Topic collections for practical decisions', 'Browse focused collections on publishing, marketing, independent work and practical AI use.', body, '/topics/', 'guides'))
 
 
 def related_articles(article):
@@ -207,6 +222,7 @@ def main():
     for a in ARTICLES:
         article_page(a)
     topic_pages()
+    collection_pages()
     tools_page()
     info_pages()
     resources_page()
@@ -216,7 +232,7 @@ def main():
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', ns)
     urlset=ET.Element('{'+ns+'}urlset')
-    paths=['/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]
+    paths=['/', '/topics/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]+[c['path'] for c in COLLECTIONS]
     for path in paths:
         url=ET.SubElement(urlset,'{'+ns+'}url')
         ET.SubElement(url,'{'+ns+'}loc').text=ORIGIN+path
