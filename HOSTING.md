@@ -1,5 +1,7 @@
 # Sakkemoto hosting — 5 December 2026
 
+Verified live: https://sakkemoto.com/. Both apex and www custom domains have status active, with active TLS certificates. The main homepage displays the new edition and www redirects to apex in the browser. On the public Sites host, all 103 HTTP checks passed, including every retained legacy path and all 32 redirects. DNS propagation can still vary by resolver.
+
 The primary publication target is the existing Sakkemoto Sites project. Source is packaged as a dependency-free Cloudflare Worker. The generated static pages and assets are embedded in the Worker; 32 legacy routes return real HTTP 301 responses and unknown paths return HTTP 404. Only sakkemoto.com is indexable in a production build; the Sites preview hostname is noindex.
 
 Build with `SITE_MODE=production python3 scripts/build.py`, run `SITE_MODE=production python3 scripts/check.py`, then `SITE_MODE=production python3 scripts/build_worker.py` and `node scripts/check_worker.mjs`. The final dist contains only the Worker and hosting manifest. Sites source synchronization and publication use the supported workflow helper. The separate private GitHub source remains portable.

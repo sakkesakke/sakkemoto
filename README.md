@@ -1,6 +1,6 @@
 # Sakkemoto — portable static edition
 
-The current edition is published at https://sakkemoto-renewal.basicminnow4.chatgpt.site/. The sakkemoto.com web DNS has been changed to Sites; domain certificate verification is in progress. The Render preview remains a reserve. Source is held in the private GitHub repository `sakkesakke/sakkemoto`.
+The current edition is published at https://sakkemoto-renewal.basicminnow4.chatgpt.site/. The main domain https://sakkemoto.com/ and its www redirect are live on Sites with active TLS certificates, verified in the browser on 5 December 2026. The Render preview remains a reserve. Source is held in the private GitHub repository `sakkesakke/sakkemoto`.
 
 ## Build and validate
 
@@ -31,7 +31,7 @@ SITE_MODE=production SITE_ORIGIN=https://sakkemoto.com python3 scripts/build.py
 SITE_MODE=production python3 scripts/check.py
 ```
 
-Production indexing is restricted to the canonical main domain by the Sites Worker; preview hosts retain noindex. Verify final domain certificate status before treating the domain migration as complete. WordPress, domain registration and Titan mail have not been cancelled. No additional Render domain fee has been accepted.
+Production indexing is restricted to the canonical main domain by the Sites Worker; preview hosts retain noindex. Both custom domains are active and the homepage and www redirect have been verified in the browser. WordPress, domain registration and Titan mail have not been cancelled. No additional Render domain fee has been accepted.
 
 ## Publication and advertising
 
