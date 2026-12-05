@@ -185,10 +185,10 @@ if blueprint_pairs != [(r['source'], r['destination']) for r in redirects]:
 feed_items = ET.parse(OUT/'feed.xml').findall('./channel/item')
 if len(feed_items) != len(articles):
     errors.append('RSS feed does not match article collection')
-if {item.findtext('guid') for item in feed_items} != {ORIGIN+'/'+a['slug']+'/' for a in articles}:
-    errors.append('RSS identities differ from original canonical URLs')
+if {item.findtext('guid') for item in feed_items} != {a['originalGuid'] for a in articles}:
+    errors.append('RSS identities differ from verified WordPress GUIDs')
 for item in feed_items:
-    if item.findtext('link') != item.findtext('guid') or not item.findtext('pubDate'):
+    if item.findtext('link') not in {ORIGIN+'/'+a['slug']+'/' for a in articles} or item.find('guid').get('isPermaLink') != 'false' or not item.findtext('pubDate'):
         errors.append('Incomplete RSS entry')
 
 collections = json.loads((ROOT/'content/collections.json').read_text())
@@ -206,3 +206,7 @@ if errors:
     raise SystemExit('\n'.join(errors))
 print(f'PASS: {len(pages)} HTML pages; mode={"production" if PRODUCTION else "preview"}; links, assets, labels, metadata, JSON-LD, sitemap, indexing, redirects and source isolation')
 
+
+
+from release_audit import audit
+audit(ROOT, OUT)

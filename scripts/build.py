@@ -207,7 +207,7 @@ def rss_feed():
         item = ET.SubElement(channel, 'item')
         for tag, value in [('title', article['title']), ('link', ORIGIN+link(article['slug'])), ('description', article['description']), ('category', article['category'])]:
             ET.SubElement(item, tag).text = value
-        ET.SubElement(item, 'guid', isPermaLink='true').text = ORIGIN+link(article['slug'])
+        ET.SubElement(item, 'guid', isPermaLink='false').text = article['originalGuid']
         published = dt.datetime.fromisoformat(article['originalDate']).replace(tzinfo=dt.timezone.utc)
         ET.SubElement(item, 'pubDate').text = format_datetime(published, usegmt=True)
     write('feed.xml', '<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(rss, encoding='unicode'))

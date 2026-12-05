@@ -1,10 +1,10 @@
-# Sakkemoto — portable static rebuild
+# Sakkemoto — portable static edition
 
-Private design preview for replacing WordPress Business with free static hosting. The live domain has not moved.
+The current public test host is https://sakkemoto.onrender.com/. The main domain still points to WordPress. Source is held in the private GitHub repository `sakkesakke/sakkemoto`.
 
-## Build
+## Build and validate
 
-Python 3, no third-party dependencies:
+Python 3 standard library; no package installation is needed:
 
 ```sh
 python3 scripts/art.py
@@ -12,41 +12,29 @@ python3 scripts/build.py
 python3 scripts/check.py
 ```
 
-Edit `content/articles.json` for the selected articles. Edit `assets/style.css` and `assets/app.js` for design and browser-local tools. The output is `dist/`. No database, paid plugin, API key or server runtime is required to read the site or use its calculators.
+The default is a **noindex preview**. The 52 rewritten guides retain original paths, publication dates and verified WordPress RSS identities. The site includes three main hubs, nine focused collections, 32 exact redirects, two printable PDF workbooks and browser-local calculators. The build contains 78 HTML pages.
 
-The default build is a **noindex preview**. Forty-eight rewritten articles and three topic hubs are included. This is a working migration preview, not a completed editorial audit, full backup, legal review or AdSense-approved site.
+Edit `content/articles.json`, `content/topics.json`, `content/collections.json` and `content/publisher.json`. The public publisher details supplied by the owner are **Sakkemoto, Morocco, info@sakkemoto.com**. The proposed hello address was not created and is not published.
 
-For the eventual public launch, confirm the operator details, review privacy/advertising configuration and the URL mapping, preserve all content being retained, and validate assets and redirects before changing DNS. Use the production mode only after these checks:
+`content/migration.json` records the outcomes of 804 inventoried original paths. Every build checks 68 retained paths, 31 redirects in that original inventory and 705 paths outside this selected release. The separate `/feed/` rule brings total redirects to 32. Outside-release content remains in WordPress and separate snapshots; it was not deleted or judged universally unsuitable. Such addresses would intentionally return 404 on this static edition, rather than redirecting to unrelated material.
 
-```sh
-SITE_MODE=production SITE_ORIGIN=https://sakkemoto.com python3 scripts/build.py
-```
+The output is `dist/`; raw source, migration data and original snapshots are not copied into it. No database, API key, paid plugin, external font or active advertising/analytics script is required for the authored site. The calculators do not transmit or persist entries.
 
 ## Hosting
 
-Upload `dist/` to a compatible static host. `_headers` and `_redirects` use Cloudflare Pages / Netlify format; other hosts need equivalent configuration. The archive can be moved to another provider without WordPress. The Site manifest is for the private design preview only.
+See `HOSTING.md` for the exact deployment state, pending domain plan and DNS rollback records. `_headers` and `_redirects` support compatible static hosts; Render requires equivalent native settings. The private older Sites preview is not the current edition.
 
-The portable source is mirrored in the private repository `sakkesakke/sakkemoto`. The private Sites preview retains its own project identity. A static test site is live at https://sakkemoto.onrender.com/ in preview mode. The main domain has not moved; see `HOSTING.md` for the service and verified settings.
+The production build is:
 
-## Migration status
+```sh
+SITE_MODE=production SITE_ORIGIN=https://sakkemoto.com python3 scripts/build.py
+SITE_MODE=production python3 scripts/check.py
+```
 
-- Original editable text/HTML for all 401 posts and 18 pages was retrieved to a separate snapshot outside this project.
-- Original images, downloads, comments, drafts, plugin settings and redirects have not been fully exported.
-- Forty-eight articles have been rewritten for the preview while preserving their original URL paths and first-publication dates.
-- `/financial-freedom-calculator/` has a candidate permanent redirect to `/tools/` on hosts supporting `_redirects`.
-- The other original URLs are **not** mapped by this preview. Never point sakkemoto.com here until the complete URL disposition is resolved.
-- Contact email is carried over from the existing public privacy page: `info@sakkemoto.com`. Mail delivery has not been tested.
-- No ad or analytics scripts have been added. See `ADVERTISING.md` before any activation.
+Do not switch indexing or DNS merely because a production build passes. The custom-domain plan is prepared but unapplied; current free-domain capacity and HTTPS must be verified first. WordPress, the domain registration and Titan mail have not been cancelled.
 
-## Verification
+## Publication and advertising
 
-The static checker verifies internal links/assets, one main heading, labels on input controls, absence of active remote scripts, preview indexing controls, sitemap destinations and absence of raw snapshot files in the deploy output. Browser QA additionally checks mobile and desktop layouts, search/filter behaviour and calculator edge cases.
+The site is a curated educational publication, not a full WordPress clone. Real income, rankings and ad-network approval are not promised. `ADVERTISING.md` records remaining network-specific requirements. No ad account, contract, bank setup or tax submission has been completed.
 
-
-The original `/free-e-books/` route now provides two original three-page printable PDFs. The standard-library build copies committed PDFs from `downloads/`; optional `scripts/workbooks.py` regeneration requires ReportLab and DejaVu fonts and is not part of the hosting build.
-
-
-The collection now includes 52 rewritten articles. Four historic routes were restored with current educational content: `/passive-income-2/`, `/10-ways-to-make-money-online/`, `/side-hustles-for-students/` and `/how-to-get-more-traffic/`. Original dates and paths are preserved; fabricated first-person earnings stories and old promotional links were not carried into these rewrites.
-
-
-Public publisher details supplied on 5 December 2026: Sakkemoto, Morocco. `content/publisher.json` holds these details and the currently active contact address. The requested hello alias is pending mail-provider setup; do not publish it as a working contact until configuration has been verified.
+Optional regeneration of the committed printable PDFs uses `scripts/workbooks.py`, ReportLab and DejaVu fonts. Hosting builds only copy the existing PDFs and need none of those dependencies.

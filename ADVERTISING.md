@@ -1,6 +1,6 @@
 # Advertising preparation — not activated
 
-The existing WordAds record is `rejected`, reason `removed`. That is separate from the user's reported historic AdSense refusal. Moving hosts does not remove a publisher-account restriction. Obtain the actual decision before another application.
+The existing WordAds record is `rejected`, reason `removed`. No actual AdSense refusal decision has been verified. Moving hosts does not remove a publisher-account restriction; inspect the real provider decision before another application.
 
 ## Before a network application
 
@@ -25,7 +25,7 @@ No application, ad activation, advertising contract, tax submission or bank oper
 
 ## Public transparency and current checks
 
-`/advertising/` states the implemented edition has no active display advertising, sponsorship or affiliate tracking. It describes the intended labelling and editorial approach without claiming approval. Privacy and cookie text now identify the public Render test host; an absence of tracking in authored code is not a claim about all infrastructure processing. Publisher identity and applicable arrangements are still unconfirmed for the main migration.
+`/advertising/` states the implemented edition has no active display advertising, sponsorship or affiliate tracking. It describes the intended labelling and editorial approach without claiming approval. Privacy and cookie text now identify the public Render test host; an absence of tracking in authored code is not a claim about all infrastructure processing. The owner supplied the public publisher name Sakkemoto, country Morocco and existing contact info@sakkemoto.com. These do not establish full legal identity, ad-account eligibility or the remaining applicable arrangements.
 
 Official sources checked 4 December 2026:
 - https://support.google.com/adsense/answer/9724?hl=en
@@ -33,3 +33,4 @@ Official sources checked 4 December 2026:
 - https://render.com/privacy
 
 Google’s guidance requires original, relevant content and usable navigation; meeting preparation checks does not guarantee approval. Any age-restricted account, agreement or payment setup must be handled by the eligible adult responsible; this project has made no application or account change.
+
