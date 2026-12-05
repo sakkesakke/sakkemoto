@@ -2,8 +2,20 @@ services:
   - type: web
     runtime: static
     name: sakkemoto
+    repo: https://github.com/sakkesakke/sakkemoto
+    branch: main
+    autoDeployTrigger: "off"
     buildCommand: python3 scripts/art.py && python3 scripts/build.py && python3 scripts/check.py
     staticPublishPath: dist
+    domains:
+      - sakkemoto.com
+    envVars:
+      - key: SITE_MODE
+        value: preview
+      - key: SITE_ORIGIN
+        value: https://sakkemoto.com
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
     headers:
       - path: /*
         name: X-Content-Type-Options
