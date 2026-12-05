@@ -7,8 +7,6 @@ services:
     autoDeployTrigger: "off"
     buildCommand: python3 scripts/art.py && python3 scripts/build.py && python3 scripts/check.py
     staticPublishPath: dist
-    domains:
-      - sakkemoto.com
     envVars:
       - key: SITE_MODE
         value: preview

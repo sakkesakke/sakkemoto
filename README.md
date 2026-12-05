@@ -1,6 +1,6 @@
 # Sakkemoto — portable static edition
 
-The current public test host is https://sakkemoto.onrender.com/. The main domain still points to WordPress. Source is held in the private GitHub repository `sakkesakke/sakkemoto`.
+The current edition is published at https://sakkemoto-renewal.basicminnow4.chatgpt.site/. The sakkemoto.com web DNS has been changed to Sites; domain certificate verification is in progress. The Render preview remains a reserve. Source is held in the private GitHub repository `sakkesakke/sakkemoto`.
 
 ## Build and validate
 
@@ -22,7 +22,7 @@ The output is `dist/`; raw source, migration data and original snapshots are not
 
 ## Hosting
 
-See `HOSTING.md` for the exact deployment state, pending domain plan and DNS rollback records. `_headers` and `_redirects` support compatible static hosts; Render requires equivalent native settings. The private older Sites preview is not the current edition.
+See `HOSTING.md` for deployment and DNS rollback details. Sites uses a separate synchronized deployment repository with a self-contained Worker. `_headers` and `_redirects` support compatible static hosts; Render requires equivalent native settings. The Render domain Blueprint remains unapplied.
 
 The production build is:
 
@@ -31,7 +31,7 @@ SITE_MODE=production SITE_ORIGIN=https://sakkemoto.com python3 scripts/build.py
 SITE_MODE=production python3 scripts/check.py
 ```
 
-Do not switch indexing or DNS merely because a production build passes. The custom-domain plan is prepared but unapplied; current free-domain capacity and HTTPS must be verified first. WordPress, the domain registration and Titan mail have not been cancelled.
+Production indexing is restricted to the canonical main domain by the Sites Worker; preview hosts retain noindex. Verify final domain certificate status before treating the domain migration as complete. WordPress, domain registration and Titan mail have not been cancelled. No additional Render domain fee has been accepted.
 
 ## Publication and advertising
 
