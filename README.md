@@ -47,3 +47,6 @@ The original `/free-e-books/` route now provides two original three-page printab
 
 
 The collection now includes 52 rewritten articles. Four historic routes were restored with current educational content: `/passive-income-2/`, `/10-ways-to-make-money-online/`, `/side-hustles-for-students/` and `/how-to-get-more-traffic/`. Original dates and paths are preserved; fabricated first-person earnings stories and old promotional links were not carried into these rewrites.
+
+
+Public publisher details supplied on 5 December 2026: Sakkemoto, Morocco. `content/publisher.json` holds these details and the currently active contact address. The requested hello alias is pending mail-provider setup; do not publish it as a working contact until configuration has been verified.

@@ -18,6 +18,7 @@ ARTICLES = json.loads((ROOT / 'content/articles.json').read_text())
 TOPICS = json.loads((ROOT / 'content/topics.json').read_text())
 REDIRECTS = json.loads((ROOT / 'content/redirects.json').read_text())
 COLLECTIONS = json.loads((ROOT / 'content/collections.json').read_text())
+PUBLISHER = json.loads((ROOT / 'content/publisher.json').read_text())
 TOPIC_BY_NAME = {topic['name']: topic for topic in TOPICS}
 H = html.escape
 TODAY = '2026-12-04'
@@ -38,6 +39,7 @@ def mark():
 
 
 def shell(title, description, body, path='/', active=''):
+    body = body.replace('info@sakkemoto.com', H(PUBLISHER['contactEmail'], quote=True))
     nav = ''.join(f'<a href="{url}"'+(' aria-current="page"' if key == active else '')+f'>{label}</a>' for key, url, label in [('guides', '/guides/', 'Guides'), ('tools', '/tools/', 'Free tools'), ('about', '/about/', 'Our story')])
     robots = 'index,follow' if PRODUCTION else 'noindex,nofollow'
     canonical = ORIGIN + path
@@ -151,12 +153,15 @@ def resources_page():
 
 
 def info_pages():
+    publisher_details = f'<p>Publisher: {H(PUBLISHER["name"])}. Publisher country: {H(PUBLISHER["country"])}.</p>'
     info_page('about', 'CURIOUS SINCE 2021', 'A clearer way forward.', 'Sakkemoto explores the everyday decisions behind money, independent work and a more considered life.', [
+        ('Publisher', publisher_details),
         ('Our starting point', '<p>Sakkemoto began in March 2021 as a place to explore financial freedom and online business. This new edition puts practical explanations, honest limits and useful next steps at the centre.</p>'),
         ('What you will find here', '<p>Guides about money habits, small online businesses and focused work, alongside simple tools you can use without an account. We aim to make a topic easier to understand rather than promise a particular outcome.</p>'),
         ('What a useful guide should do', '<p>Explain the task, distinguish examples from evidence, identify limitations and leave the reader with a manageable next action. Personal experiences should be real, and claims should be supported where support is needed.</p><p><a class="text-link" href="/editorial-policy/">Read our editorial approach</a></p>'),
         ('Get in touch', '<p>For a correction, question or topic suggestion, email <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. Please do not send bank details, identity documents or other sensitive information.</p>')])
     info_page('contact', 'KEEP THE CONVERSATION USEFUL', 'Get in touch.', 'Questions, corrections and considered ideas are welcome.', [
+        ('Publisher details', publisher_details),
         ('Email Sakkemoto', '<p><a class="contact-email" href="mailto:info@sakkemoto.com">info@sakkemoto.com</a></p><p>For a correction, include the article address, the section concerned and a reliable source if you have one. We do not offer personal financial advice.</p>'),
         ('Your privacy', '<p>Only include information needed to explain your question. Sending email uses your email provider and sends the message to our mailbox. Do not include passwords, account balances, identity documents or banking details.</p>')])
     info_page('editorial-policy', 'HOW WE APPROACH THE WORK', 'Useful. Clear. Considered.', 'The standards guiding this edition of Sakkemoto.', [
@@ -165,14 +170,15 @@ def info_pages():
         ('Tools and limits', '<p>Our calculators show their assumptions and perform arithmetic. They do not connect to a bank or assess financial suitability. Examples of business processes are suggestions to adapt, not guarantees of income.</p>'),
         ('Commercial relationships', '<p>Any future paid placement should be labelled as advertising. Recommendations with a commission relationship should disclose it near the recommendation. This preview has no active advertising or affiliate integrations.</p>'),
         ('This edition', f'<p>The {len(ARTICLES)} selected guides in this preview have been rewritten from existing Sakkemoto topics with AI assistance. They include original illustrative exercises; sources are linked where used. Publication details and the remaining content selection are still under review. The remainder of the original site is being reviewed separately; it has not been deleted from WordPress.</p>')])
-    info_page('privacy-policy', 'PRIVACY NOTICE · PREVIEW EDITION', 'Know what happens to your information.', 'This notice describes the features implemented in this preview, revised 4 December 2026.', [
-        ('Who to contact', '<p>The site is presented under the Sakkemoto name. Privacy questions can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. The operator’s full legal identity and applicable jurisdiction must be confirmed before the main domain migration. This public test edition is hosted by Render.</p>'),
+    info_page('privacy-policy', 'PRIVACY NOTICE · PREVIEW EDITION', 'Know what happens to your information.', 'This notice describes the features implemented in this preview, revised 5 December 2026.', [
+        ('Who to contact', publisher_details + '<p>The site is presented under the Sakkemoto name. Privacy questions can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. The publisher name and country shown here were supplied by the site owner. Any further legal identification and applicable arrangements must be confirmed before the main domain migration. This public test edition is hosted by Render.</p>'),
         ('The tools', '<p>Budget and milestone calculations happen in your browser. The site’s tool code does not transmit the entered figures or save them in cookies or local storage. If you download a CSV, that file contains your entries and is saved according to your browser settings.</p>'),
         ('Reading and hosting', '<p>The site’s own code includes no analytics, advertising tags, newsletter registration or account system. This public test site is hosted on Render and can be read without a Sakkemoto account. Delivering pages requires network requests to the hosting infrastructure. Hosting-related processing is separate from the site’s calculators; see <a href="https://render.com/privacy" rel="noopener noreferrer">Render’s privacy information</a>. The applicable hosting arrangements, retention and transfer safeguards still need to be confirmed for the operator’s final notice.</p>'),
         ('Email and external links', '<p>If you email us, your provider sends the information in your message to our mailbox. We use it to understand and respond to the request. External links take you to services with their own privacy practices. Avoid including sensitive information in messages.</p>'),
         ('Before advertising is activated', '<p>This notice will need to identify the actual advertising and consent services, information collected, purposes, applicable choices, retention and recipients before those services are enabled. No advertising network is connected in this preview.</p>'),
         ('Privacy requests', '<p>Contact us to ask about information you have provided or request its correction or deletion. The rights and response requirements applicable to the final site depend on the operator and relevant law; these must be confirmed before launch.</p>')])
     info_page('terms-of-service', 'PREVIEW TERMS · OPERATOR REVIEW PENDING', 'Using Sakkemoto.', 'An outline for the informational website. Final public terms require the operator’s review before migration.', [
+        ('Publisher', publisher_details),
         ('Information and examples', '<p>Sakkemoto provides general educational content and simple calculation tools. Illustrative scenarios are not promises of results. The content does not assess an individual’s circumstances or establish an advisory relationship.</p>'),
         ('Tools', '<p>Calculators use the figures entered and the assumptions shown. Check entries and results before relying on them. They do not connect to bank accounts, select investments or replace professional judgement.</p>'),
         ('Material and external resources', '<p>Rights in material remain with the relevant rights holders. External links are provided for context and are governed by the linked service’s own terms and practices.</p>'),
@@ -257,6 +263,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 
 
