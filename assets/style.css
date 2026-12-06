@@ -8,3 +8,9 @@
 @media print{body{background:white;color:#000}.site-header,.site-footer,.article-toc,.print-button,.hero-art,.related-links,.article-layout~.section,.article-cover{display:none}.wrap{width:100%;max-width:none}.article-layout{display:block}.article-heading h1{font-size:32pt}.article-body p{font-size:11pt;line-height:1.5}.article-body h2{font-size:18pt;break-after:avoid}.article-body section{break-inside:avoid}.takeaway{border:1px solid #000;background:none}.tools-layout{display:block}.tools-aside,.savings-panel button,.form-actions,.quiet-button{display:none}a{color:#000}}
 
 .topic-overview{max-width:1000px;color:var(--muted)}.topic-overview>p{max-width:780px}.topic-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px;margin-block:32px}.topic-steps h2{font-size:26px;color:var(--ink)}.topic-steps p{font-size:16px}.breadcrumb a{text-decoration:none}.breadcrumb a:hover{text-decoration:underline}
+
+
+/* Reading and controls remain usable on narrow screens and browser zoom. */
+.card-copy h2{font-family:var(--serif);font-size:28px;line-height:1.15;margin-bottom:14px}.card-copy h2 a{text-decoration:none}.card-copy h2 a:hover{text-decoration:underline}
+.filter-bar button,.quiet-button,.text-link,.print-button{min-height:44px}.breadcrumb a{display:inline-block;padding-block:8px}.article-toc a{padding-block:6px}.article-toc a:focus-visible{outline-offset:0}
+@media(max-width:760px){input[type=search],input[type=number]{font-size:16px}.article-toc{display:block;border:1px solid var(--line);padding:20px}.article-toc a{display:block}.card-copy h2{font-size:30px}.contact-email{overflow-wrap:anywhere}.input-pair{grid-template-columns:repeat(2,minmax(0,1fr))}.number-field,input{min-width:0;max-width:100%}}

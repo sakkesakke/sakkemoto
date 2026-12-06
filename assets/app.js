@@ -22,7 +22,7 @@ if (searchForm) {
     let visible = 0;
     for (const card of cards) {
       const matches = (topic === 'All' || card.dataset.category === topic)
-        && card.dataset.search.includes(query);
+        && query.split(/\s+/).every(term => card.dataset.search.includes(term));
       card.hidden = !matches;
       if (matches) visible += 1;
     }
@@ -157,3 +157,4 @@ if (milestoneForm) {
   [target, saved, contribution].forEach(input => input.addEventListener('input', updateMilestone));
   updateMilestone();
 }
+
