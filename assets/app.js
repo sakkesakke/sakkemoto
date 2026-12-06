@@ -158,3 +158,19 @@ if (milestoneForm) {
   updateMilestone();
 }
 
+
+// Copy only the public resource text selected by the reader.
+document.querySelectorAll('[data-copy-target]').forEach(button => {
+  button.addEventListener('click', async () => {
+    const field = document.getElementById(button.dataset.copyTarget);
+    const status = document.getElementById('copy-status');
+    try {
+      await navigator.clipboard.writeText(field.value);
+      status.textContent = 'Copied. You can paste it into your reading list or message.';
+    } catch {
+      field.focus();
+      field.select();
+      status.textContent = 'The text is selected. Use your device’s Copy command.';
+    }
+  });
+});
