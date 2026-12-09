@@ -24,14 +24,29 @@ Both public DNS resolution and GitHub's "DNS check successful" were verified.
 Titan MX, SPF, DKIM, DMARC and the existing verification records were preserved.
 Domain registration stays with Namecheap.
 
-## Remaining verification
+## HTTPS verification
 
-At 17:55 UTC on 9 December, GitHub had not enabled the Enforce HTTPS control.
-Certificate issuance and browser verification of the new origin remain pending.
-Do not claim the full HTTPS cutover has been verified yet. Once GitHub provisions
-the certificate, enable Enforce HTTPS and verify apex, www, all three planning
-tools, downloads, robots.txt, sitemap.xml, ads verification and unknown routes.
-GitHub documentation allows up to 24 hours for DNS and HTTPS availability.
+At 17:55 UTC on 9 December, GitHub had not issued a certificate and Enforce
+HTTPS was unavailable; https://sakkemoto.com/ returned a certificate name error.
+At about 18:30 UTC the custom domain was removed and saved again in
+Settings > Pages ("DNS check successful"). GitHub then provisioned the
+certificate and Enforce HTTPS was switched on.
+
+Verified in a browser at about 18:35 UTC on 9 December:
+
+- https://sakkemoto.com/ loads with a valid certificate
+- http://sakkemoto.com/money/ and http://www.sakkemoto.com/guides/ end on the
+  same https://sakkemoto.com/ page
+- all 80 sitemap URLs return 200, with a title of 60 characters or fewer and JSON-LD
+- the three planning tools, /downloads/clearer-money-plan.pdf, robots.txt,
+  sitemap.xml and llms.txt return 200; an unknown route returns 404
+- the legacy route /benefits-of-emergency-fund/ serves its HTML redirect page (200)
+- the google-adsense-account verification meta tag is present; ads.txt is
+  intentionally absent (see ADVERTISING.md)
+
+If the certificate ever lapses again: Settings > Pages > Custom domain > Remove,
+enter sakkemoto.com, Save, wait for provisioning (usually within 15 minutes)
+and enable Enforce HTTPS.
 
 ## Build and publish
 
