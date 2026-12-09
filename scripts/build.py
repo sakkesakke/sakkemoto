@@ -62,6 +62,21 @@ def shell(title, description, body, path='/', active='', social_type='website'):
 </body></html>'''
 
 
+def page_schema(page_type, name, path, description, crumbs=(), items=None):
+    """JSON-LD for hubs and info pages; links to the WebSite and Organization on the homepage."""
+    node = {'@type': page_type, '@id': ORIGIN+path+'#webpage', 'url': ORIGIN+path, 'name': name, 'description': description, 'inLanguage': 'en',
+            'isPartOf': {'@id': ORIGIN+'/#website'}, 'publisher': {'@id': ORIGIN+'/#publisher'}}
+    if items:
+        node['mainEntity'] = {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i+1, 'url': ORIGIN+url, 'name': label} for i, (url, label) in enumerate(items)]}
+    trail = [('Home', '/')] + list(crumbs) + [(name, path)]
+    breadcrumbs = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i+1, 'name': label, 'item': ORIGIN+url} for i, (label, url) in enumerate(trail)]}
+    return '<script type="application/ld+json">'+json.dumps({'@context': 'https://schema.org', '@graph': [node, breadcrumbs]}).replace('<', '\\u003c')+'</script>'
+
+
+def with_schema(page, schema):
+    return page.replace('</head>', schema+'</head>', 1)
+
+
 def card(article, featured=False, heading_level=3):
     words = len(' '.join(p for _, p in article['sections']).split())
     minutes = max(2, round(words / 200))
@@ -78,7 +93,9 @@ def guide_index():
     cards = ''.join(f'<div class="filter-card" data-category="{H(a["category"])}" data-search="{H((a["title"]+" "+a["description"]).lower(), quote=True)}">{card(a, heading_level=2)}</div>' for a in ARTICLES)
     filters = ''.join(f'<button type="button" data-filter="{x}" aria-pressed="{str(x == "All").lower()}">{x}</button>' for x in ['All', 'Money essentials', 'Online business', 'Work smarter'])
     body = f'''<section class="wrap page-intro"><p class="eyebrow">THE READING ROOM</p><h1>Practical guides for<br><em>money, business and focus.</em></h1><p>Choose a topic. Follow your curiosity. Leave with something you can use.</p><a class="text-link" href="/topics/">Browse focused topic collections</a></section><section class="wrap guide-library section-tight"><form id="search" role="search"><label for="guide-search">Search the guides</label><div class="search-field"><input type="search" id="guide-search" placeholder="Try budget, business or focus…" autocomplete="off"><button type="submit" class="button">Search</button></div></form><div class="filter-bar" role="group" aria-label="Filter guides by topic">{filters}</div><p id="result-count" class="muted" role="status">{len(ARTICLES)} guides</p><div class="card-grid">{cards}</div><div id="no-results" class="empty-state" hidden><h2>No guide matches that search.</h2><p>Try a shorter phrase or choose another topic.</p><button type="button" id="clear-search" class="button">Show all guides</button></div></section>'''
-    write('guides/index.html', shell('Guides for money, business and focused work', 'Browse practical Sakkemoto guides by topic, or search for a useful next step.', body, '/guides/', 'guides'))
+    description = 'Browse practical Sakkemoto guides by topic, or search for a useful next step.'
+    schema = page_schema('CollectionPage', 'Guides for money, business and focused work', '/guides/', description, items=[(link(a['slug']), a['title']) for a in ARTICLES])
+    write('guides/index.html', with_schema(shell('Guides for money, business and focused work', description, body, '/guides/', 'guides'), schema))
 
 
 def topic_pages():
@@ -101,10 +118,13 @@ def collection_pages():
         items = [by_id[id] for id in collection['articleIds']]
         steps = ''.join(f'<section><h2>{H(title)}</h2><p>{H(text)}</p></section>' for title, text in collection['steps'])
         body = f'<section class="wrap page-intro"><p class="eyebrow">A FOCUSED READING ROUTE</p><h1>{H(collection["title"])}</h1><p>{H(collection["description"])}</p></section><div class="wrap topic-overview"><p>{H(collection["intro"])}</p><div class="topic-steps">{steps}</div></div><section class="wrap section"><div class="section-heading"><h2>Choose a useful starting point.</h2><a class="text-link" href="/topics/">All topic collections</a></div><div class="card-grid">{''.join(card(a) for a in items)}</div></section>'
-        write(route.strip('/')+'/index.html', shell(collection['title'], collection['description'], body, route, 'guides'))
+        schema = page_schema('CollectionPage', collection['title'], route, collection['description'], [('Topic collections', '/topics/')], [(link(a['slug']), a['title']) for a in items])
+        write(route.strip('/')+'/index.html', with_schema(shell(collection.get('seoTitle', collection['title']), collection['description'], body, route, 'guides'), schema))
         entries.append(f'<article class="guide-card"><div class="card-copy"><p class="eyebrow">{len(items)} GUIDES</p><h2><a href="{H(route, quote=True)}">{H(collection["title"])}</a></h2><p>{H(collection["description"])}</p><a class="text-link" href="{H(route, quote=True)}">Explore the collection</a></div></article>')
     body = '<section class="wrap page-intro"><p class="eyebrow">FOLLOW ONE QUESTION</p><h1>A more focused<br><em>reading route.</em></h1><p>Curated collections connect related guides around one practical subject.</p></section><section class="wrap section-tight"><div class="card-grid">'+''.join(entries)+'</div></section>'
-    write('topics/index.html', shell('Topic collections for practical decisions', 'Browse focused collections on publishing, marketing, independent work and practical AI use.', body, '/topics/', 'guides'))
+    description = 'Browse focused collections on publishing, marketing, independent work and practical AI use.'
+    schema = page_schema('CollectionPage', 'Topic collections for practical decisions', '/topics/', description, items=[(c['path'], c['title']) for c in COLLECTIONS])
+    write('topics/index.html', with_schema(shell('Topic collections for practical decisions', description, body, '/topics/', 'guides'), schema))
 
 
 def related_articles(article):
@@ -150,14 +170,19 @@ def tools_page():
     body = '''<section class="wrap page-intro"><p class="eyebrow">A LITTLE CLARITY, ON THE HOUSE</p><h1>Plan your monthly budget.<br><em>See the numbers clearly.</em></h1><p>Simple tools for a considered plan. No sign-up, no stored figures.</p></section><section class="wrap tools-layout" id="budget-planner"><div class="tool-panel"><div class="tool-title"><span class="eyebrow">YOUR MONTH AT A GLANCE</span><h2>Budget planner</h2><p>Use the same currency and monthly period for every figure.</p></div><form id="budget-form"><label for="income">Monthly income</label><div class="number-field"><input id="income" name="income" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="2400" required></div><div class="input-pair"><div><label for="essentials">Essential costs</label><input id="essentials" name="essentials" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="1450" required></div><div><label for="flexible">Flexible costs</label><input id="flexible" name="flexible" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="450" required></div></div><label for="savings">Planned savings</label><input id="savings" name="savings" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="300" required><div class="form-actions"><button class="button" type="submit">Update my plan</button><button class="quiet-button" type="button" id="budget-clear">Clear figures</button></div><div class="budget-result" role="status" aria-live="polite"><span id="balance-label">Room in this plan</span><output id="balance">200.00</output><p id="balance-note">Illustrative starting figures. Change them to explore your own plan.</p></div><button class="text-link quiet-button" type="button" id="budget-download">Download this plan as CSV</button></form></div><aside class="tools-aside"><div class="advice-card"><span class="eyebrow">A PLAN, NOT A VERDICT</span><h2>Start with what<br>you know.</h2><p>Include bills and day-to-day costs. Label estimates. A negative result shows a gap in the entered figures; it does not assess your circumstances.</p><a class="text-link" href="/financial-freedom-habits/">Build a money-review habit</a></div><p class="privacy-note">These tools calculate in your browser. Entries are not saved or sent by the tools. Closing or refreshing clears your changes. A downloaded file contains the figures you chose.</p><a class="download-link" href="/downloads/monthly-budget.csv" download>Download a blank budget template</a><p><a href="/free-e-books/">Explore the printable workbooks</a></p></aside></section><section class="wrap section"><div class="savings-panel" id="savings-milestone"><div><p class="eyebrow">ONE MILESTONE AT A TIME</p><h2>Savings<br><em>milestone planner.</em></h2><p>Calculate how much remains and the number of contributions needed. No interest or investment return is assumed.</p><a class="text-link" href="/emergency-fund-importance-start/">Read the emergency fund guide</a></div><form id="milestone-form"><div class="input-pair"><div><label for="target">Target amount</label><input id="target" type="number" min="0" max="1000000000000" step="0.01" value="300" required></div><div><label for="saved">Already saved</label><input id="saved" type="number" min="0" max="1000000000000" step="0.01" value="0" required></div></div><label for="contribution">Amount per contribution</label><input id="contribution" type="number" min="0.01" max="1000000000000" step="0.01" value="25" required><button class="button" type="submit">Calculate contributions</button><p id="milestone-result" class="milestone-result" role="status" aria-live="polite">300.00 remaining · 12 contributions of 25.00</p></form></div></section>'''
     body = body.replace('<section class="wrap tools-layout"', tool_cards()+'<section class="wrap tools-layout"', 1)
     body = body.replace('Plan your monthly budget.<br><em>See the numbers clearly.</em>', 'Make a clearer plan.<br><em>For your money and your work.</em>').replace('Simple tools for a considered plan. No sign-up, no stored figures.', 'Five free tools: define a project, estimate the work, plan your week or explore a monthly budget. No sign-up.')
-    write('tools/index.html', shell('Free Planning Tools for Projects, Time and Budgets', 'Build a project brief, estimate project hours, check weekly capacity or calculate a monthly budget. Free browser-based tools with no account.', body, '/tools/', 'tools'))
+    title, description = 'Free Planning Tools for Projects and Budgets', 'Build a project brief, estimate project hours, check weekly capacity or calculate a monthly budget. Free browser-based tools with no account.'
+    write('tools/index.html', with_schema(shell(title, description, body, '/tools/', 'tools'), page_schema('CollectionPage', title, '/tools/', description)))
 
 
-def info_page(slug, eyebrow, title, intro, sections):
+INFO_PAGE_TYPES = {'about': 'AboutPage', 'contact': 'ContactPage', 'free-e-books': 'CollectionPage'}
+
+
+def info_page(slug, eyebrow, title, intro, sections, seo_title=None):
     resource_ids = {'A clearer money plan':'money-workbook', 'A small offer worth testing':'small-offer-workbook'} if slug == 'free-e-books' else {}
     content = ''.join(f'<section'+(f' id="{resource_ids[heading]}"' if heading in resource_ids else '')+f'><h2>{H(heading)}</h2>{text}</section>' for heading, text in sections)
     body = f'<section class="wrap page-intro"><p class="eyebrow">{H(eyebrow)}</p><h1>{H(title)}</h1><p>{H(intro)}</p></section><article class="wrap info-content">{content}</article>'
-    write(slug+'/index.html', shell(title, intro, body, link(slug), 'about' if slug == 'about' else ''))
+    schema = page_schema(INFO_PAGE_TYPES.get(slug, 'WebPage'), title, link(slug), intro)
+    write(slug+'/index.html', with_schema(shell(seo_title or title, intro, body, link(slug), 'about' if slug == 'about' else ''), schema))
 
 
 def resources_page():
@@ -168,7 +193,8 @@ def resources_page():
         ('Prefer a spreadsheet?', '<p><a href="/downloads/monthly-budget.csv" download>Download the blank monthly budget CSV</a>, or try the <a href="/tools/">browser-based planners</a>. The PDFs are designed for printing and writing by hand; they do not contain interactive form fields.</p>'),
         ('For a class, workshop or reading list', '<p>Use the money workbook to practise a monthly plan and payment timing, or the small-offer workbook to discuss a customer problem, delivery time and costs. These are general educational exercises, not an accredited course. Preview the files to decide whether the language and tasks suit your group.</p><p>You can link directly to this resource page without asking readers to create an account. For adaptations or redistribution of the files, <a href="/contact/">contact Sakkemoto</a>.</p>'),
         ('Share a useful starting point', '<div class="share-resource"><label for="resource-link">Resource page</label><input id="resource-link" type="text" readonly value="https://sakkemoto.com/free-e-books/"><button class="button" type="button" data-copy-target="resource-link">Copy resource link</button><label for="resource-citation">Suggested description for a reading list</label><textarea id="resource-citation" rows="4" readonly>Sakkemoto — free budget templates and business planning worksheets. Two three-page printable workbooks, a blank budget CSV and browser-based calculators. No sign-up required. https://sakkemoto.com/free-e-books/</textarea><button class="quiet-button" type="button" data-copy-target="resource-citation">Copy description</button><p id="copy-status" role="status" aria-live="polite"></p></div>'),
-        ('About this collection', '<p>These newly written Sakkemoto workbooks replace the earlier download collection in this edition. Older third-party files are still being checked and are not included here. Material is general education and does not promise financial or business outcomes.</p>')])
+        ('About this collection', '<p>These newly written Sakkemoto workbooks replace the earlier download collection in this edition. Older third-party files are still being checked and are not included here. Material is general education and does not promise financial or business outcomes.</p>')],
+        seo_title='Free Budget Templates and Business Worksheets')
 
 
 def info_pages():
@@ -241,6 +267,16 @@ def advertising_page():
         ('Contact and corrections', '<p>Questions about a commercial relationship or a possible missing disclosure can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. Read our <a href="/editorial-policy/">editorial approach</a> and <a href="/privacy-policy/">privacy notice</a> for the scope of this test edition. This page is a publication statement, not a promise of network approval or an offer of guaranteed placement.</p>')])
 
 
+def llms_txt():
+    lines = ['# Sakkemoto', '', '> Practical guides and free browser-based tools for beginners on money habits, small online businesses and focused independent work. '
+             'General education, not personal financial, tax or legal advice. Publisher: '+PUBLISHER['name']+', '+PUBLISHER['country']+'.', '',
+             f'- [All guides]({ORIGIN}/guides/)', f'- [Free tools]({ORIGIN}/tools/)'] + [f'  - [{t["title"]}]({ORIGIN}/tools/{t["slug"]}/): {t["description"]}' for t in PLANNING_TOOLS] + [f'- [Free workbooks]({ORIGIN}/free-e-books/)', f'- [Editorial approach]({ORIGIN}/editorial-policy/)', '']
+    for topic in TOPICS:
+        lines += [f'## {topic["title"]}', '', f'{topic["description"]} {ORIGIN}/{topic["slug"]}/', '']
+        lines += [f'- [{a["title"]}]({ORIGIN}{link(a["slug"])}): {a["description"]}' for a in ARTICLES if a['category'] == topic['name']] + ['']
+    write('llms.txt', '\n'.join(lines))
+
+
 def main():
     # Generated pages must reflect the current selection, including removals.
     if OUT.exists():
@@ -263,6 +299,7 @@ def main():
     resources_page()
     advertising_page()
     rss_feed()
+    llms_txt()
     write('404.html', shell('This page is not here', 'Find a useful guide or return to Sakkemoto.', '<section class="wrap page-intro"><p class="eyebrow">PAGE NOT FOUND</p><h1>A different<br><em>starting point.</em></h1><p>This address does not have a page in this edition.</p><a class="button" href="/guides/">Explore the guides</a></section>', '/404.html').replace('content="index,follow"', 'content="noindex,follow"'))
     write('robots.txt', 'User-agent: *\n'+('Allow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n' if PRODUCTION else 'Disallow: /\n'))
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'

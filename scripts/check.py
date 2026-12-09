@@ -3,6 +3,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+import html
 import json
 import re
 import os
@@ -100,6 +101,8 @@ for file, page in pages.items():
     if not page.title.strip() or page.title in titles:
         errors.append(f'{file}: empty or duplicate title')
     titles.add(page.title)
+    if len(html.unescape(page.title)) > 60 and file.name != '404.html':
+        errors.append(f'{file}: title longer than 60 characters ({len(html.unescape(page.title))})')
     if not page.description or not page.description.strip():
         errors.append(f'{file}: missing description')
     for data in page.schemas:
