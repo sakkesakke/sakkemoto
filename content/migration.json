@@ -1,6 +1,6 @@
 {
   "edition": "2026-12-05",
-  "selectedArticleCount": 52,
+  "selectedArticleCount": 53,
   "selectionNote": "The new edition contains 52 selected rewritten guides. Other original material remains preserved in WordPress and the separate snapshots; it is outside this static release. This is not a claim that every excluded page is low quality. Unselected paths intentionally return 404, not a homepage redirect.",
   "routes": [
     {
