@@ -97,3 +97,4 @@ b.lines('Keep, change or stop - and why?',2)
 b.para('Before sharing a sample: check that you may use the material, that factual claims match the brief, that no confidential information is included and that fictional work is labelled. A compliment is not a confirmed order. More context: https://sakkemoto.com/home-businesses/ and https://sakkemoto.com/project-online-success/',small=True)
 b.save()
 print('Created two original three-page printable workbooks')
+

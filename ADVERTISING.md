@@ -34,3 +34,13 @@ Official sources checked 4 December 2026:
 
 Google’s guidance requires original, relevant content and usable navigation; meeting preparation checks does not guarantee approval. Any age-restricted account, agreement or payment setup must be handled by the eligible adult responsible; this project has made no application or account change.
 
+
+## Verified account and ownership tag — 7 December 2026
+
+The owner selected the saved sakkemotovid@gmail.com Google account in the secure sign-in selector. The live AdSense site page for sakkemoto.com identifies publisher pub-6066876710578248 and reports Requires review, Linked with Site Kit by Google, and ads.txt Not found. The actual Google account and site relationship are now observed, rather than assumed.
+
+Production HTML now includes only the official google-adsense-account ownership meta tag for that publisher. This does not load ad scripts, display ads, accept new terms, configure payments or submit a review request. Ads remain disabled. Preview builds omit the ownership tag.
+
+Removal of the old AdSense site entry was attempted but not executed: automatic approval review rejected the confirmation because it also mentions related subsites whose scope is unverified. The dialog was cancelled. The old entry and account remain in place. Deleting this entry, including any related subsites, requires explicit approval of that scope before retrying. No alternative route was used to remove it.
+
+The existing verification panel offers Site Kit only. Completing the direct connection still depends on clearing the old platform relationship or Google recrawling the changed site, then verifying ownership and requesting review. Do not claim that verification, review submission or approval has occurred.

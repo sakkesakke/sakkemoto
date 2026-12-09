@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import shutil
 import xml.etree.ElementTree as ET
+from planning_pages import TOOLS as PLANNING_TOOLS, tool_cards, build_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist'
@@ -20,6 +21,10 @@ TOPICS = json.loads((ROOT / 'content/topics.json').read_text())
 REDIRECTS = json.loads((ROOT / 'content/redirects.json').read_text())
 COLLECTIONS = json.loads((ROOT / 'content/collections.json').read_text())
 PUBLISHER = json.loads((ROOT / 'content/publisher.json').read_text())
+ADSENSE = json.loads((ROOT / 'content/adsense.json').read_text())
+if ADSENSE.get('mode') != 'verification-only' or not re.fullmatch(r'pub-[0-9]{16}', ADSENSE.get('publisherId', '')):
+    raise ValueError('Expected a real AdSense publisher ID in verification-only mode')
+ADSENSE_META = ('<meta name="google-adsense-account" content="ca-'+ADSENSE['publisherId']+'">') if PRODUCTION else ''
 TOPIC_BY_NAME = {topic['name']: topic for topic in TOPICS}
 H = html.escape
 TODAY = '2026-12-04'
@@ -46,7 +51,7 @@ def shell(title, description, body, path='/', active='', social_type='website'):
     robots = 'index,follow' if PRODUCTION else 'noindex,nofollow'
     canonical = ORIGIN + path
     return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8">{ADSENSE_META}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{H(title)} · Sakkemoto</title><meta name="description" content="{H(description, quote=True)}"><meta name="robots" content="{robots}">
 <link rel="canonical" href="{H(canonical, quote=True)}"><link rel="alternate" type="application/rss+xml" title="Sakkemoto guides" href="/feed.xml"><meta property="og:title" content="{H(title, quote=True)}"><meta property="og:description" content="{H(description, quote=True)}"><meta property="og:type" content="{social_type}"><meta property="og:site_name" content="Sakkemoto"><meta property="og:url" content="{H(canonical, quote=True)}"><meta property="og:image" content="{H(ORIGIN)}/assets/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="600"><meta property="og:image:alt" content="Sakkemoto — make room for what comes next"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{H(title, quote=True)}"><meta name="twitter:description" content="{H(description, quote=True)}"><meta name="twitter:image" content="{H(ORIGIN)}/assets/social.png"><meta name="theme-color" content="#143e34">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css?v={ASSET_VERSION}"><script src="/assets/app.js?v={ASSET_VERSION}" defer></script></head>
@@ -66,7 +71,7 @@ def card(article, featured=False, heading_level=3):
 def homepage():
     template = (ROOT / 'content/landing.html').read_text()
     robots = 'index,follow' if PRODUCTION else 'noindex,nofollow'
-    write('index.html', template.replace('{{ROBOTS}}', robots).replace('{{ORIGIN}}', H(ORIGIN, quote=True)))
+    write('index.html', template.replace('{{ROBOTS}}', robots).replace('{{ORIGIN}}', H(ORIGIN, quote=True)).replace('</head>', ADSENSE_META+'</head>'))
 
 
 def guide_index():
@@ -126,11 +131,16 @@ def article_page(a):
     topic = TOPIC_BY_NAME[a['category']]
     breadcrumb = f'<div class="breadcrumb"><a href="/guides/">All guides</a> / <a href="/{topic["slug"]}/">{H(a["category"])}</a></div>'
     toc = ''.join(f'<a href="#section-{i}">{H(title)}</a>' for i, (title, _) in enumerate(a['sections']))
-    sections = ''.join(f'<section id="section-{i}"><h2>{H(title)}</h2><p>{H(text)}</p></section>' for i, (title, text) in enumerate(a['sections']))
+    contextual = {}
+    for item in a.get('sectionLinks', []):
+        contextual.setdefault(item['section'], []).append(f'<p>{H(item["before"])}<a href="{H(item["path"], quote=True)}">{H(item["text"])}</a>{H(item["after"])}</p>')
+    sections = ''.join(f'<section id="section-{i}"><h2>{H(title)}</h2><p>{H(text)}</p>{"".join(contextual.get(i, []))}</section>' for i, (title, text) in enumerate(a['sections']))
+    modified = a.get('modifiedDate', TODAY)
+    revised = dt.date.fromisoformat(modified).strftime('%-d %B %Y')
     refs = ''.join(f'<li><a href="{H(url, quote=True)}" rel="noopener noreferrer">{H(title)}</a></li>' for title, url in a['sources'])
     sources = f'<section class="article-sources"><h2>Further reading</h2><ul>{refs}</ul><p>External resources are provided for context. Availability and information may change.</p></section>' if refs else ''
-    body = f'''<header class="wrap article-heading">{breadcrumb}<h1>{H(a['title'])}</h1><p class="article-deck">{H(a['description'])}</p><div class="byline"><span class="author-mark">S</span><span>Sakkemoto editorial<br><span class="muted">Revised 4 December 2026 · First published {dt.date.fromisoformat(a['originalDate']).strftime('%-d %B %Y')}</span></span><button type="button" class="print-button" data-print>Print guide</button></div></header><div class="wrap article-layout"><aside class="article-toc" aria-label="In this guide"><p class="eyebrow">IN THIS GUIDE</p>{toc}<a class="toc-tools" href="/tools/">Explore the free tools</a></aside><article class="article-body"><img class="article-cover" src="/assets/{a['art']}.svg" alt="" width="640" height="400">{sections}<div class="takeaway"><span class="eyebrow">YOUR NEXT SMALL STEP</span><p>{H(a['takeaway'])}</p></div>{sources}<p class="article-note">This guide is general educational material. Examples are illustrative and do not promise results.</p></article></div><section class="wrap section"><div class="section-heading"><h2>Keep exploring.</h2><a class="text-link" href="/guides/">All guides</a></div><div class="related-links">{''.join(f'<a href="{link(b["slug"])}">{H(b["title"])}</a>' for b in related_articles(a))}</div></section>'''
-    schema = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'], 'description': a['description'], 'datePublished': a['originalDate'], 'dateModified': TODAY, 'inLanguage': 'en', 'image': ORIGIN+'/assets/social.png', 'author': {'@type': 'Organization', 'name': 'Sakkemoto editorial', 'url': ORIGIN+'/editorial-policy/'}, 'publisher': {'@type': 'Organization', 'name': 'Sakkemoto', 'url': ORIGIN+'/', 'logo': {'@type':'ImageObject', 'url': ORIGIN+'/assets/logo.svg'}}, 'mainEntityOfPage': ORIGIN + link(a['slug'])}
+    body = f'''<header class="wrap article-heading">{breadcrumb}<h1>{H(a['title'])}</h1><p class="article-deck">{H(a['description'])}</p><div class="byline"><span class="author-mark">S</span><span>Sakkemoto editorial<br><span class="muted">Revised {revised} · First published {dt.date.fromisoformat(a['originalDate']).strftime('%-d %B %Y')}</span></span><button type="button" class="print-button" data-print>Print guide</button></div></header><div class="wrap article-layout"><aside class="article-toc" aria-label="In this guide"><p class="eyebrow">IN THIS GUIDE</p>{toc}<a class="toc-tools" href="/tools/">Explore the free tools</a></aside><article class="article-body"><img class="article-cover" src="/assets/{a['art']}.svg" alt="" width="640" height="400">{sections}<div class="takeaway"><span class="eyebrow">YOUR NEXT SMALL STEP</span><p>{H(a['takeaway'])}</p></div>{sources}<p class="article-note">This guide is general educational material. Examples are illustrative and do not promise results.</p></article></div><section class="wrap section"><div class="section-heading"><h2>Keep exploring.</h2><a class="text-link" href="/guides/">All guides</a></div><div class="related-links">{''.join(f'<a href="{link(b["slug"])}">{H(b["title"])}</a>' for b in related_articles(a))}</div></section>'''
+    schema = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'], 'description': a['description'], 'datePublished': a['originalDate'], 'dateModified': modified, 'inLanguage': 'en', 'image': ORIGIN+'/assets/social.png', 'author': {'@type': 'Organization', 'name': 'Sakkemoto editorial', 'url': ORIGIN+'/editorial-policy/'}, 'publisher': {'@type': 'Organization', 'name': 'Sakkemoto', 'url': ORIGIN+'/', 'logo': {'@type':'ImageObject', 'url': ORIGIN+'/assets/logo.svg'}}, 'mainEntityOfPage': ORIGIN + link(a['slug'])}
     breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Guides','item':ORIGIN+'/guides/'},{'@type':'ListItem','position':2,'name':a['category'],'item':ORIGIN+'/'+topic['slug']+'/'},{'@type':'ListItem','position':3,'name':a['title'],'item':ORIGIN+link(a['slug'])}]}
     page = shell(a.get('seoTitle', a['title']), a['description'], body, link(a['slug']), 'guides', social_type='article').replace('</head>', '<script type="application/ld+json">'+json.dumps(schema).replace('<', '\\u003c')+'</script><script type="application/ld+json">'+json.dumps(breadcrumbs).replace('<', '\\u003c')+'</script></head>')
     write(a['slug']+'/index.html', page)
@@ -138,11 +148,14 @@ def article_page(a):
 
 def tools_page():
     body = '''<section class="wrap page-intro"><p class="eyebrow">A LITTLE CLARITY, ON THE HOUSE</p><h1>Plan your monthly budget.<br><em>See the numbers clearly.</em></h1><p>Simple tools for a considered plan. No sign-up, no stored figures.</p></section><section class="wrap tools-layout" id="budget-planner"><div class="tool-panel"><div class="tool-title"><span class="eyebrow">YOUR MONTH AT A GLANCE</span><h2>Budget planner</h2><p>Use the same currency and monthly period for every figure.</p></div><form id="budget-form"><label for="income">Monthly income</label><div class="number-field"><input id="income" name="income" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="2400" required></div><div class="input-pair"><div><label for="essentials">Essential costs</label><input id="essentials" name="essentials" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="1450" required></div><div><label for="flexible">Flexible costs</label><input id="flexible" name="flexible" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="450" required></div></div><label for="savings">Planned savings</label><input id="savings" name="savings" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="300" required><div class="form-actions"><button class="button" type="submit">Update my plan</button><button class="quiet-button" type="button" id="budget-clear">Clear figures</button></div><div class="budget-result" role="status" aria-live="polite"><span id="balance-label">Room in this plan</span><output id="balance">200.00</output><p id="balance-note">Illustrative starting figures. Change them to explore your own plan.</p></div><button class="text-link quiet-button" type="button" id="budget-download">Download this plan as CSV</button></form></div><aside class="tools-aside"><div class="advice-card"><span class="eyebrow">A PLAN, NOT A VERDICT</span><h2>Start with what<br>you know.</h2><p>Include bills and day-to-day costs. Label estimates. A negative result shows a gap in the entered figures; it does not assess your circumstances.</p><a class="text-link" href="/financial-freedom-habits/">Build a money-review habit</a></div><p class="privacy-note">These tools calculate in your browser. Entries are not saved or sent by the tools. Closing or refreshing clears your changes. A downloaded file contains the figures you chose.</p><a class="download-link" href="/downloads/monthly-budget.csv" download>Download a blank budget template</a><p><a href="/free-e-books/">Explore the printable workbooks</a></p></aside></section><section class="wrap section"><div class="savings-panel" id="savings-milestone"><div><p class="eyebrow">ONE MILESTONE AT A TIME</p><h2>Savings<br><em>milestone planner.</em></h2><p>Calculate how much remains and the number of contributions needed. No interest or investment return is assumed.</p><a class="text-link" href="/emergency-fund-importance-start/">Read the emergency fund guide</a></div><form id="milestone-form"><div class="input-pair"><div><label for="target">Target amount</label><input id="target" type="number" min="0" max="1000000000000" step="0.01" value="300" required></div><div><label for="saved">Already saved</label><input id="saved" type="number" min="0" max="1000000000000" step="0.01" value="0" required></div></div><label for="contribution">Amount per contribution</label><input id="contribution" type="number" min="0.01" max="1000000000000" step="0.01" value="25" required><button class="button" type="submit">Calculate contributions</button><p id="milestone-result" class="milestone-result" role="status" aria-live="polite">300.00 remaining · 12 contributions of 25.00</p></form></div></section>'''
-    write('tools/index.html', shell('Free Monthly Budget Planner and Savings Calculator', 'Calculate a monthly budget or savings milestone in your browser. No account or bank connection required.', body, '/tools/', 'tools'))
+    body = body.replace('<section class="wrap tools-layout"', tool_cards()+'<section class="wrap tools-layout"', 1)
+    body = body.replace('Plan your monthly budget.<br><em>See the numbers clearly.</em>', 'Make a clearer plan.<br><em>For your money and your work.</em>').replace('Simple tools for a considered plan. No sign-up, no stored figures.', 'Five free tools: define a project, estimate the work, plan your week or explore a monthly budget. No sign-up.')
+    write('tools/index.html', shell('Free Planning Tools for Projects, Time and Budgets', 'Build a project brief, estimate project hours, check weekly capacity or calculate a monthly budget. Free browser-based tools with no account.', body, '/tools/', 'tools'))
 
 
 def info_page(slug, eyebrow, title, intro, sections):
-    content = ''.join(f'<section><h2>{H(heading)}</h2>{text}</section>' for heading, text in sections)
+    resource_ids = {'A clearer money plan':'money-workbook', 'A small offer worth testing':'small-offer-workbook'} if slug == 'free-e-books' else {}
+    content = ''.join(f'<section'+(f' id="{resource_ids[heading]}"' if heading in resource_ids else '')+f'><h2>{H(heading)}</h2>{text}</section>' for heading, text in sections)
     body = f'<section class="wrap page-intro"><p class="eyebrow">{H(eyebrow)}</p><h1>{H(title)}</h1><p>{H(intro)}</p></section><article class="wrap info-content">{content}</article>'
     write(slug+'/index.html', shell(title, intro, body, link(slug), 'about' if slug == 'about' else ''))
 
@@ -234,7 +247,7 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir(exist_ok=True)
     (OUT/'assets').mkdir(exist_ok=True)
-    for name in ['style.css', 'app.js', 'social.png']:
+    for name in ['style.css', 'app.js', 'social.png', 'planning.mjs']:
         shutil.copy2(ROOT/'assets'/name, OUT/'assets'/name)
     for art in (ROOT/'assets').glob('*.svg'):
         shutil.copy2(art, OUT/'assets'/art.name)
@@ -245,6 +258,7 @@ def main():
     topic_pages()
     collection_pages()
     tools_page()
+    build_pages(shell, write, ORIGIN)
     info_pages()
     resources_page()
     advertising_page()
@@ -254,7 +268,7 @@ def main():
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', ns)
     urlset=ET.Element('{'+ns+'}urlset')
-    paths=['/', '/advertising/', '/topics/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]+[c['path'] for c in COLLECTIONS]
+    paths=['/', '/advertising/', '/topics/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]+[c['path'] for c in COLLECTIONS]+['/tools/'+t['slug']+'/' for t in PLANNING_TOOLS]
     for path in paths:
         url=ET.SubElement(urlset,'{'+ns+'}url')
         ET.SubElement(url,'{'+ns+'}loc').text=ORIGIN+path

@@ -5,7 +5,7 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
-from build import ARTICLES, TOPIC_BY_NAME, related_articles
+from build import ARTICLES, TOPIC_BY_NAME, related_articles, PLANNING_TOOLS
 
 ROOT=Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
@@ -35,8 +35,9 @@ for p in pages.values():
     for url in set(p.links):
         u=urlsplit(url)
         if not u.scheme and u.path in pages:incoming[u.path]+=1
-assert len(pages)==77
-assert len({p.meta['description'] for p in pages.values()})==77
+expected_pages=77+len(PLANNING_TOOLS)
+assert len(pages)==expected_pages
+assert len({p.meta['description'] for p in pages.values()})==expected_pages
 for route,p in pages.items():
     assert p.meta['og:image'].endswith('/assets/social.png'),route
     assert p.meta['twitter:card']=='summary_large_image',route
@@ -51,9 +52,9 @@ for a in ARTICLES:
     schema=next(x for x in p.schemas if x.get('@type')=='BlogPosting')
     assert schema['datePublished']==a['originalDate'],route
     assert p.meta['og:type']=='article',route
-    rows.append({'url':'https://sakkemoto.com'+route,'topic':a['category'],'focus_keyphrase':a['focusKeyphrase'],'search_intent':'Practical informational guide','seo_title':p.title,'heading':a['title'],'meta_description':p.meta['description'],'hub':'https://sakkemoto.com/'+TOPIC_BY_NAME[a['category']]['slug']+'/','related_guides':' | '.join('https://sakkemoto.com/'+b['slug']+'/' for b in related_articles(a)),'incoming_internal_pages':incoming[route],'search_volume':'Not measured','search_console_clicks':'Not connected / not verified'})
+    rows.append({'url':'https://sakkemoto.com'+route,'topic':a['category'],'focus_keyphrase':a['focusKeyphrase'],'search_intent':'Practical informational guide','seo_title':p.title,'heading':a['title'],'meta_description':p.meta['description'],'hub':'https://sakkemoto.com/'+TOPIC_BY_NAME[a['category']]['slug']+'/','related_guides':' | '.join('https://sakkemoto.com/'+b['slug']+'/' for b in related_articles(a)),'incoming_internal_pages':incoming[route],'contextual_links':' | '.join('https://sakkemoto.com'+x['path'] for x in a.get('sectionLinks',[])),'search_volume':'Not measured','search_console_clicks':'Not connected / not verified'})
 target=ROOT/'migration/seo-keywords-52.csv'
 with target.open('w',newline='') as f:
-    w=csv.DictWriter(f,fieldnames=rows[0]);w.writeheader();w.writerows(rows)
-print('PASS: 77 unique descriptions, social metadata, heading hierarchy and no orphan pages; 52 unique keyword targets, article and breadcrumb schemas, original publication dates.')
+    w=csv.DictWriter(f,fieldnames=rows[0],lineterminator="\n");w.writeheader();w.writerows(rows)
+print(f'PASS: {expected_pages} unique descriptions, social metadata, heading hierarchy and no orphan pages; 52 unique keyword targets, article and breadcrumb schemas, original publication dates.')
 print('Keyword map:',target.relative_to(ROOT))

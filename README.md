@@ -1,5 +1,14 @@
 # Sakkemoto — portable static edition
 
+## GitHub Pages migration — 9 December 2026
+
+Source has been synchronized from the latest published Sites source (version
+14, commit `32d28a7`). The production build contains 81 HTML pages, including
+the three planning tools. A GitHub Actions publishing workflow is prepared in
+`.github/workflows/pages.yml`; the static adapter is `scripts/prepare_pages.py`.
+The domain is still served by Sites until Pages eligibility and DNS cutover are
+completed. See the current status and redirect tradeoff in `HOSTING.md`.
+
 The current edition is published at https://sakkemoto-renewal.basicminnow4.chatgpt.site/. The main domain https://sakkemoto.com/ and its www redirect are live on Sites with active TLS certificates, verified in the browser on 5 December 2026. The Render preview remains a reserve. Source is held in the private GitHub repository `sakkesakke/sakkemoto`.
 
 ## Build and validate
@@ -12,7 +21,7 @@ python3 scripts/build.py
 python3 scripts/check.py
 ```
 
-The default is a **noindex preview**. The 52 rewritten guides retain original paths, publication dates and verified WordPress RSS identities. The site includes three main hubs, nine focused collections, 32 exact redirects, two printable PDF workbooks and browser-local calculators. The build contains 78 HTML pages.
+The default is a **noindex preview**. The 52 rewritten guides retain original paths, publication dates and verified WordPress RSS identities. The site includes three main hubs, nine focused collections, 32 exact redirects, two printable PDF workbooks and browser-local calculators. The build contains 81 HTML pages, including three independent-work tools.
 
 Edit `content/articles.json`, `content/topics.json`, `content/collections.json` and `content/publisher.json`. The public publisher details supplied by the owner are **Sakkemoto, Morocco, info@sakkemoto.com**. The proposed hello address was not created and is not published.
 
@@ -38,3 +47,7 @@ Production indexing is restricted to the canonical main domain by the Sites Work
 The site is a curated educational publication, not a full WordPress clone. Real income, rankings and ad-network approval are not promised. `ADVERTISING.md` records remaining network-specific requirements. No ad account, contract, bank setup or tax submission has been completed.
 
 Optional regeneration of the committed printable PDFs uses `scripts/workbooks.py`, ReportLab and DejaVu fonts. Hosting builds only copy the existing PDFs and need none of those dependencies.
+
+## Independent-work planning tools (7 December 2026)
+
+Three new browser-local tools live under `/tools/`: a project brief builder, project time estimator and weekly capacity planner. Source and methodology are in `scripts/planning_pages.py` and `assets/planning.mjs`. The pure arithmetic is checked by `node scripts/check_planning.mjs`. The site now has 80 public HTML pages plus its 404 page; the 52 selected guides and all legacy migration decisions are retained. No entries are stored or sent by the tools.

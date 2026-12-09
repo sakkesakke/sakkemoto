@@ -44,3 +44,4 @@ save('favicon', '<path fill="#2d6348" d="M38 6H21a11 11 0 0 0 0 22h6a3 3 0 0 1 0
 save('social', '<text x="65" y="90" font-family="Arial,sans-serif" font-weight="bold" font-size="36" fill="#235e48">sakkemoto.</text><text x="65" y="220" font-family="Georgia,serif" font-size="62" fill="#18342d">Make room for</text><text x="65" y="292" font-family="Georgia,serif" font-style="italic" font-size="62" fill="#235e48">what comes next.</text>', '#e4eddc', 900, 450)
 
 print('Created 9 original SVG assets')
+

@@ -1,4 +1,33 @@
-# Sakkemoto hosting — 5 December 2026
+# Sakkemoto hosting — GitHub Pages migration prepared, 9 December 2026
+
+The current live deployment remains Sites version 14, source commit
+`32d28a7c0fbb5977d39949e78b8e6a2302844643`. The current source has been
+recovered from that deployment repository, including all three planning tools,
+the newer article text and AdSense verification-only metadata.
+
+`.github/workflows/pages.yml` builds and validates production output on main,
+then publishes `dist/` using GitHub Pages. No package installation or external
+build service is needed. `scripts/prepare_pages.py` adds `.nojekyll` and 32
+HTML redirect pages. GitHub Pages cannot apply `_headers` or `_redirects`:
+these redirects are HTML refreshes with canonical links, not HTTP 301 responses.
+The existing 404 page remains the unknown-path response. Worker-only security
+headers and origin-specific preview noindex behavior cannot be reproduced by
+static GitHub Pages configuration.
+
+Migration is NOT complete. GitHub Settings > Pages currently says "Upgrade or
+make this repository public to enable Pages". The repository remains private
+pending the owner's explicit decision. Do not change visibility automatically.
+
+After Pages is available, select GitHub Actions as the publishing source,
+configure custom domain `sakkemoto.com`, and publish the workflow. For DNS,
+replace only web A/AAAA/CNAME records with the current official GitHub Pages
+targets. Preserve MX, SPF, DKIM, DMARC and other ownership-verification records.
+Do not remove the working Sites custom domains until the replacement is ready.
+Verify apex, www, HTTPS, key pages, downloads, 404s and legacy redirect pages
+before considering the cutover complete. Enforce HTTPS once the certificate
+is provisioned. Keep the old Sites deployment available for rollback.
+
+The following section records the previous verified hosting state.
 
 Verified live: https://sakkemoto.com/. Both apex and www custom domains have status active, with active TLS certificates. The main homepage displays the new edition and www redirects to apex in the browser. On the public Sites host, all 103 HTTP checks passed, including every retained legacy path and all 32 redirects. DNS propagation can still vary by resolver.
 

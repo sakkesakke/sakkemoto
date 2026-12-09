@@ -42,7 +42,24 @@
     ],
     "editorialTitle": "Start small. Build something useful.",
     "focusKeyphrase": "how to start a home business",
-    "originalGuid": "https://sakkemoto.com/?p=36747"
+    "originalGuid": "https://sakkemoto.com/?p=36747",
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "For a paper version of this exercise, use the ",
+        "path": "/free-e-books/#small-offer-workbook",
+        "text": "small-offer planning workbook",
+        "after": ". It includes space for the deliverable, inputs and review limits."
+      },
+      {
+        "section": 5,
+        "before": "Turn the offer into a discussion note with the ",
+        "path": "/tools/project-brief-builder/",
+        "text": "project brief builder",
+        "after": ". Keep the assumptions open to review."
+      }
+    ],
+    "modifiedDate": "2026-12-07"
   },
   {
     "id": 30458,
@@ -87,7 +104,17 @@
     ],
     "editorialTitle": "Give unexpected expenses a place in your plan.",
     "focusKeyphrase": "how to start an emergency fund",
-    "originalGuid": "https://sakkemoto.com/?p=30458"
+    "originalGuid": "https://sakkemoto.com/?p=30458",
+    "sectionLinks": [
+      {
+        "section": 2,
+        "before": "To check the arithmetic for a practice milestone, try the ",
+        "path": "/tools/#savings-milestone",
+        "text": "savings milestone calculator",
+        "after": ". It assumes no interest or investment return."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 46597,
@@ -127,7 +154,24 @@
     "sources": [],
     "editorialTitle": "A workday with room to think.",
     "focusKeyphrase": "time management for entrepreneurs",
-    "originalGuid": "https://sakkemoto.com/?p=46597"
+    "originalGuid": "https://sakkemoto.com/?p=46597",
+    "sectionLinks": [
+      {
+        "section": 2,
+        "before": "If interruptions make the first session hard to define, the ",
+        "path": "/pomodoro-technique/",
+        "text": "Pomodoro planning guide",
+        "after": " shows how to choose a bounded task and keep an interruption note."
+      },
+      {
+        "section": 5,
+        "before": "Compare your task list with the time actually available using the ",
+        "path": "/tools/weekly-capacity-planner/",
+        "text": "weekly capacity planner",
+        "after": ". Keep the assumptions open to review."
+      }
+    ],
+    "modifiedDate": "2026-12-07"
   },
   {
     "id": 63553,
@@ -167,7 +211,17 @@
     "sources": [],
     "editorialTitle": "Make your money review a small, repeatable habit.",
     "focusKeyphrase": "weekly money review",
-    "originalGuid": "https://sakkemoto.com/?p=63553"
+    "originalGuid": "https://sakkemoto.com/?p=63553",
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "For a consistent monthly view alongside this review, use the ",
+        "path": "/tools/#budget-planner",
+        "text": "monthly budget planner",
+        "after": ". Use one currency and label estimates in your own notes."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 28610,
@@ -291,7 +345,24 @@
     "slug": "project-online-success",
     "originalDate": "2023-06-29",
     "focusKeyphrase": "project management for solo entrepreneurs",
-    "originalGuid": "https://sakkemoto.com/?p=29496"
+    "originalGuid": "https://sakkemoto.com/?p=29496",
+    "sectionLinks": [
+      {
+        "section": 4,
+        "before": "Before assigning dates, use the ",
+        "path": "/time-management-tips-2/",
+        "text": "time management guide",
+        "after": " to include preparation, messages and review in the schedule."
+      },
+      {
+        "section": 5,
+        "before": "Include administration and review time with the ",
+        "path": "/tools/project-time-estimator/",
+        "text": "project time estimator",
+        "after": ". Keep the assumptions open to review."
+      }
+    ],
+    "modifiedDate": "2026-12-07"
   },
   {
     "id": 29641,
@@ -413,7 +484,17 @@
     "slug": "email-for-blog-growth",
     "originalDate": "2023-04-28",
     "focusKeyphrase": "email marketing for bloggers",
-    "originalGuid": "https://sakkemoto.com/?p=26973"
+    "originalGuid": "https://sakkemoto.com/?p=26973",
+    "sectionLinks": [
+      {
+        "section": 4,
+        "before": "Check the destination as well as the email: the ",
+        "path": "/optimizing-website-speed/",
+        "text": "small website performance guide",
+        "after": " explains how to test a real reader task before and after a change."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 30555,
@@ -613,7 +694,24 @@
     "slug": "pomodoro-technique",
     "originalDate": "2023-06-02",
     "focusKeyphrase": "how to use the pomodoro technique",
-    "originalGuid": "https://sakkemoto.com/?p=28612"
+    "originalGuid": "https://sakkemoto.com/?p=28612",
+    "sectionLinks": [
+      {
+        "section": 4,
+        "before": "When the same task keeps overrunning, revisit the ",
+        "path": "/time-management-tips-2/",
+        "text": "weekly work-planning approach",
+        "after": " and change the scope or time estimate."
+      },
+      {
+        "section": 5,
+        "before": "Check how the sessions fit alongside other commitments in the ",
+        "path": "/tools/weekly-capacity-planner/",
+        "text": "weekly capacity planner",
+        "after": ". Keep the assumptions open to review."
+      }
+    ],
+    "modifiedDate": "2026-12-07"
   },
   {
     "id": 38828,
@@ -652,7 +750,17 @@
     "slug": "goal-setting-for-entrepreneurs",
     "originalDate": "2024-04-05",
     "focusKeyphrase": "goal setting for entrepreneurs",
-    "originalGuid": "https://sakkemoto.com/?p=38828"
+    "originalGuid": "https://sakkemoto.com/?p=38828",
+    "sectionLinks": [
+      {
+        "section": 4,
+        "before": "For a practical way to record what became easier after practice, see the ",
+        "path": "/continuous-learning-for-entrepreneurs/",
+        "text": "continuous learning guide",
+        "after": " and its distinction between finishing material and using a skill."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 42135,
@@ -774,7 +882,17 @@
     "slug": "budgeting-plan-for-beginners-2025",
     "originalDate": "2025-02-03",
     "category": "Money essentials",
-    "originalGuid": "https://sakkemoto.com/?p=44768"
+    "originalGuid": "https://sakkemoto.com/?p=44768",
+    "sectionLinks": [
+      {
+        "section": 3,
+        "before": "You can reproduce this comparison in the ",
+        "path": "/tools/#budget-planner",
+        "text": "browser-based monthly budget planner",
+        "after": ". A negative balance describes the entered figures; it does not assess your circumstances."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 30419,
@@ -818,7 +936,17 @@
     "slug": "effective-money-management-strategies",
     "originalDate": "2023-07-26",
     "category": "Money essentials",
-    "originalGuid": "https://sakkemoto.com/?p=30419"
+    "originalGuid": "https://sakkemoto.com/?p=30419",
+    "sectionLinks": [
+      {
+        "section": 4,
+        "before": "For blank tables that separate totals from payment timing, download the ",
+        "path": "/free-e-books/#money-workbook",
+        "text": "printable money-planning workbook",
+        "after": ". The worked figures are illustrative."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 41642,
@@ -1100,7 +1228,17 @@
     ],
     "takeaway": "Test a four-row file with three expenses and one refund, and verify its total by hand.",
     "sources": [],
-    "originalGuid": "https://sakkemoto.com/?p=41249"
+    "originalGuid": "https://sakkemoto.com/?p=41249",
+    "sectionLinks": [
+      {
+        "section": 0,
+        "before": "For a simple starting file, download the ",
+        "path": "/downloads/monthly-budget.csv",
+        "text": "blank monthly budget CSV",
+        "after": ". Keep a separate entry record if you need transaction-level detail."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 42790,
@@ -1281,7 +1419,24 @@
     ],
     "takeaway": "Write one bounded offer and compare its preparation, delivery and administration with the time actually available.",
     "sources": [],
-    "originalGuid": "https://sakkemoto.com/?p=41612"
+    "originalGuid": "https://sakkemoto.com/?p=41612",
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "Use the ",
+        "path": "/free-e-books/#small-offer-workbook",
+        "text": "small-offer worksheet",
+        "after": " to write down the deliverable, inputs, boundaries and question a limited trial should answer."
+      },
+      {
+        "section": 4,
+        "before": "Make the trial boundaries explicit with the ",
+        "path": "/tools/project-brief-builder/",
+        "text": "project brief builder",
+        "after": ". Keep the assumptions open to review."
+      }
+    ],
+    "modifiedDate": "2026-12-07"
   },
   {
     "id": 36304,
@@ -1584,7 +1739,24 @@
     "takeaway": "Create one clearly labelled fictional sample and record the checking work required to make it usable.",
     "sources": [],
     "originalGuid": "https://sakkemoto.com/?p=44756",
-    "seoTitle": "AI Side Hustles for Beginners: Test a Useful Service"
+    "seoTitle": "AI Side Hustles for Beginners: Test a Useful Service",
+    "sectionLinks": [
+      {
+        "section": 3,
+        "before": "Before introducing real client material, work through the ",
+        "path": "/ethical-ai-in-business/",
+        "text": "responsible AI checklist",
+        "after": " for permissions, review and a manual fallback."
+      },
+      {
+        "section": 4,
+        "before": "Compare the full effort range with the ",
+        "path": "/tools/project-time-estimator/",
+        "text": "project time estimator",
+        "after": ". Keep the assumptions open to review."
+      }
+    ],
+    "modifiedDate": "2026-12-07"
   },
   {
     "id": 31675,
@@ -1624,7 +1796,17 @@
         "https://web.dev/articles/optimize-lcp/"
       ]
     ],
-    "originalGuid": "https://sakkemoto.com/?p=31675"
+    "originalGuid": "https://sakkemoto.com/?p=31675",
+    "sectionLinks": [
+      {
+        "section": 4,
+        "before": "For the wider route from a useful answer to a working destination, see the ",
+        "path": "/how-to-get-more-traffic/",
+        "text": "website traffic guide",
+        "after": ". Loading measurements and meaningful reader actions answer different questions."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 41261,
@@ -1991,7 +2173,17 @@
     "takeaway": "Write one practice brief, two available work sessions and a stop date. Keep the first goal about learning, not promised income.",
     "sources": [],
     "focusKeyphrase": "student side projects",
-    "originalGuid": "https://sakkemoto.com/?p=62921"
+    "originalGuid": "https://sakkemoto.com/?p=62921",
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "To choose a practice task and review whether you can use the skill, try the ",
+        "path": "/digital-skills-2025/",
+        "text": "digital skills guide",
+        "after": ". A labelled practice sample does not need to claim client experience."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   },
   {
     "id": 2538,
@@ -2039,6 +2231,16 @@
       ]
     ],
     "focusKeyphrase": "how to get more website traffic",
-    "originalGuid": "https://sakkemoto.com/?p=2538"
+    "originalGuid": "https://sakkemoto.com/?p=2538",
+    "sectionLinks": [
+      {
+        "section": 2,
+        "before": "If a reader cannot use the page or download, follow the ",
+        "path": "/optimizing-website-speed/",
+        "text": "website speed and task-checking guide",
+        "after": " before expanding distribution."
+      }
+    ],
+    "modifiedDate": "2026-12-06"
   }
 ]
