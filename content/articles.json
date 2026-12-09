@@ -2272,5 +2272,94 @@
     ],
     "modifiedDate": "2026-12-06",
     "seoTitle": "How to Get More Website Traffic"
+  },
+  {
+    "id": 70001,
+    "slug": "ai-policy-client-data",
+    "title": "AI Policy for a Small Business: Keep Client Data out of Chatbots",
+    "description": "Five practical steps to use AI chatbots at work without leaking client data: approved tools, a no-go list, settings, a safety net and a breach plan.",
+    "category": "Online business",
+    "art": "plan",
+    "originalDate": "2026-12-09",
+    "modifiedDate": "2026-12-09",
+    "focusKeyphrase": "AI policy for small business",
+    "seoTitle": "Small Business AI Policy: Keep Client Data Safe",
+    "sections": [
+      [
+        "What the risk looks like in a small business",
+        "AI chatbots are useful for drafting emails, summarising notes and tidying up text. The risk starts when someone pastes real client information into a public chatbot to save a few minutes. In 2024 the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) published examples of reported data breaches: an employee at a GP practice had entered patients’ medical details into an AI chatbot, and an employee at a telecom company had entered a file that included customer addresses. In many such cases staff acted on their own initiative, against their employer’s rules. In late 2025 the authority said reports of this kind were increasing. A small business rarely has an IT department to catch this. That is why a short, written policy plus one or two simple safeguards matters more than a long document nobody reads."
+      ],
+      [
+        "Step 1: Decide which AI tools are allowed",
+        "Start with a list, not a ban. Write down which AI tools people may use for work, under which account, and for which kinds of tasks. A short list is easier to follow: for example, one chatbot under a business account for drafting and summarising, and nothing else for client work. Also write down who decides when someone wants to try a new tool. If the answer is “ask first”, name the person. Unapproved tools are not automatically dangerous, but you cannot check their settings, contracts or data handling if you do not know they are being used."
+      ],
+      [
+        "Step 2: Write down what never goes into a chatbot",
+        "The most useful part of an AI policy is a plain no-go list. A practical starting point: full names combined with personal details, bank account numbers (IBANs), ID or social security numbers, health information, passwords and access codes, unsigned contracts, and anything covered by a confidentiality agreement. Give people an alternative instead of only a rule. Replace names with roles (“the client”, “supplier A”), remove numbers that identify someone, and summarise the question in your own words. Example: instead of pasting a client’s complaint email, describe the situation in two sentences without names and ask for a polite reply structure. Keep the list on one page, so it can be printed and pinned next to the screen."
+      ],
+      [
+        "Step 3: Check the settings of the tools you allow",
+        "Every chatbot handles data differently, and settings change. Check them for each approved tool and write down what you chose and when. For ChatGPT, OpenAI says that content from its services for individuals may be used to train its models. You can switch this off under Settings, Data controls, “Improve the model for everyone”. Temporary chats are not used for training while they stay temporary. For its business plans (ChatGPT Business, Enterprise and Edu), OpenAI says it does not use prompts, responses or files to train its models unless the organisation has agreed otherwise. Switching off training does not mean the provider never receives the data. Under the GDPR you still need a lawful reason to share personal data, and for business use you should check whether the provider offers a data processing agreement for your plan. The safest rule remains: client data stays out unless the tool and contract are approved for it."
+      ],
+      [
+        "Step 4: Add a simple technical safety net",
+        "A policy works best when the computer also helps people remember it. Options for a small business include business accounts with admin controls, managed browser settings, and blocking unapproved AI websites on company devices or the office network. Another option is a warning at the moment of pasting. Disclosure: Mindveto, a free browser extension and app, is made by the same owner as Sakkemoto. It can allow only the AI tools you approve and show a warning before text such as IBANs, ID numbers or words you choose is pasted into an AI chat. It has clear limits: it only works on the browsers and devices where it is installed, a person with full control of a device can remove it, and a warning does not replace judgement or a contract. Compare it with the controls your existing software already offers before you choose."
+      ],
+      [
+        "Step 5: Explain it, and know what to do when something goes wrong",
+        "A policy only works if people understand why it exists. Spend ten minutes going through it with everyone who works for you, including freelancers who handle client files. In the EU, the AI Act asks organisations that use AI systems to take measures for AI literacy among their staff. The rule applies since February 2025 and was amended in 2026, so check the European Commission’s current questions and answers for what it means for you. Agree in advance what happens after a mistake: who is told, how the chat is deleted, and who decides whether it is a personal data breach. Under the GDPR, a breach that is likely to put people at risk must generally be reported to the data protection authority within 72 hours of becoming aware of it, and recorded either way. Review the policy every few months, because AI tools and their settings keep changing."
+      ]
+    ],
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "To think through one specific AI task before you allow it, use the ",
+        "path": "/ethical-ai-in-business/",
+        "text": "responsible AI review sheet",
+        "after": "."
+      },
+      {
+        "section": 2,
+        "before": "To write the one-page version in your browser, you can use the ",
+        "path": "https://mindveto.app/ai-policy-template/",
+        "text": "free AI policy generator on mindveto.app",
+        "after": " (made by the same owner as Sakkemoto; nothing you type is sent)."
+      },
+      {
+        "section": 4,
+        "before": "Read how the paste warning works and its limits on the ",
+        "path": "https://mindveto.app/offices/",
+        "text": "Mindveto page for offices",
+        "after": "."
+      }
+    ],
+    "takeaway": "Write one page with your approved AI tools and the data that never goes into them, and go through it with everyone who works for you.",
+    "sources": [
+      [
+        "DutchNews: Dutch privacy watchdog warns firms that use AI chatbots (2024)",
+        "https://dutchnews.nl/2024/08/dutch-privacy-watchdog-warns-firms-that-use-ai-chatbots"
+      ],
+      [
+        "Accountant.nl: AP slaat alarm over datalekken door AI (December 2025, Dutch)",
+        "https://www.accountant.nl/nieuws/2025/12/ap-slaat-alarm-over-datalekken-door-ai/"
+      ],
+      [
+        "OpenAI: How your data is used to improve model performance",
+        "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+      ],
+      [
+        "OpenAI: Data Controls FAQ",
+        "https://help.openai.com/en/articles/7730893-data-controls-faq"
+      ],
+      [
+        "European Commission: AI Literacy – Questions & Answers",
+        "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers"
+      ],
+      [
+        "GDPR (Regulation (EU) 2016/679), including Article 33 on breach notification",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ]
+    ],
+    "originalGuid": "https://sakkemoto.com/ai-policy-client-data/"
   }
 ]

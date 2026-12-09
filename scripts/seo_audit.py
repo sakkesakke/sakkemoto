@@ -35,7 +35,7 @@ for p in pages.values():
     for url in set(p.links):
         u=urlsplit(url)
         if not u.scheme and u.path in pages:incoming[u.path]+=1
-expected_pages=77+len(PLANNING_TOOLS)
+expected_pages=25+len(ARTICLES)+len(PLANNING_TOOLS)  # 25 hub, info and tool-index pages
 assert len(pages)==expected_pages
 assert len({p.meta['description'] for p in pages.values()})==expected_pages
 for route,p in pages.items():
@@ -44,7 +44,7 @@ for route,p in pages.items():
     assert incoming[route]>0,('Orphan page',route)
     assert all(b<=a+1 for a,b in zip(p.headings,p.headings[1:])),('Skipped heading level',route)
 rows=[]
-assert len({a['focusKeyphrase'].lower() for a in ARTICLES})==52
+assert len({a['focusKeyphrase'].lower() for a in ARTICLES})==len(ARTICLES)
 for a in ARTICLES:
     route='/'+a['slug']+'/';p=pages[route]
     types={x.get('@type') for x in p.schemas}
@@ -52,9 +52,9 @@ for a in ARTICLES:
     schema=next(x for x in p.schemas if x.get('@type')=='BlogPosting')
     assert schema['datePublished']==a['originalDate'],route
     assert p.meta['og:type']=='article',route
-    rows.append({'url':'https://sakkemoto.com'+route,'topic':a['category'],'focus_keyphrase':a['focusKeyphrase'],'search_intent':'Practical informational guide','seo_title':p.title,'heading':a['title'],'meta_description':p.meta['description'],'hub':'https://sakkemoto.com/'+TOPIC_BY_NAME[a['category']]['slug']+'/','related_guides':' | '.join('https://sakkemoto.com/'+b['slug']+'/' for b in related_articles(a)),'incoming_internal_pages':incoming[route],'contextual_links':' | '.join('https://sakkemoto.com'+x['path'] for x in a.get('sectionLinks',[])),'search_volume':'Not measured','search_console_clicks':'Not connected / not verified'})
+    rows.append({'url':'https://sakkemoto.com'+route,'topic':a['category'],'focus_keyphrase':a['focusKeyphrase'],'search_intent':'Practical informational guide','seo_title':p.title,'heading':a['title'],'meta_description':p.meta['description'],'hub':'https://sakkemoto.com/'+TOPIC_BY_NAME[a['category']]['slug']+'/','related_guides':' | '.join('https://sakkemoto.com/'+b['slug']+'/' for b in related_articles(a)),'incoming_internal_pages':incoming[route],'contextual_links':' | '.join((x['path'] if x['path'].startswith('http') else 'https://sakkemoto.com'+x['path']) for x in a.get('sectionLinks',[])),'search_volume':'Not measured','search_console_clicks':'Not connected / not verified'})
 target=ROOT/'migration/seo-keywords-52.csv'
 with target.open('w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=rows[0],lineterminator="\n");w.writeheader();w.writerows(rows)
-print(f'PASS: {expected_pages} unique descriptions, social metadata, heading hierarchy and no orphan pages; 52 unique keyword targets, article and breadcrumb schemas, original publication dates.')
+print(f'PASS: {expected_pages} unique descriptions, social metadata, heading hierarchy and no orphan pages; {len(ARTICLES)} unique keyword targets, article and breadcrumb schemas, original publication dates.')
 print('Keyword map:',target.relative_to(ROOT))
