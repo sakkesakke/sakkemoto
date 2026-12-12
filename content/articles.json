@@ -3,41 +3,61 @@
     "id": 36747,
     "slug": "home-businesses",
     "title": "How to Start a Home Business",
-    "description": "Start a home business with one clear offer. Learn how to identify a customer problem, test a small idea and understand the work before spending more.",
+    "description": "Start a home business step by step: turn an idea into a specific offer, test demand cheaply, check permits, insurance and taxes, count the hidden work and set up simple routines that keep work and home apart.",
     "category": "Online business",
     "art": "build",
     "originalDate": "2024-02-16",
     "sections": [
       [
         "An idea is a starting point",
-        "A home business begins with a problem you can help someone solve. Before choosing a name or building a website, write down the work you can already do, who needs it and what a useful result would look like. Keep the first version small enough to deliver yourself."
+        "Home businesses are more common than many people think. The US Small Business Administration’s Office of Advocacy has reported that about half of all firms are home-based. They range from bookkeeping, design and tutoring to baking, repairs and online shops. An idea alone, though, does not tell you whether anyone will pay, how much work it takes or what rules apply. Treat the idea as a question to test, not a plan to execute. The rest of this guide turns that question into a few small, cheap steps."
       ],
       [
         "Make the offer specific",
-        "Compare ‘I help with marketing’ with ‘I turn a café’s weekly menu into four ready-to-post images.’ The second offer tells a customer what they receive. Specify the deliverable, the information you need, the delivery time and what is outside the scope. A clear offer makes it easier to discuss whether the work is a fit."
+        "Describe what you would sell in one sentence that names the customer, the result and the format: “weekly meal prep for two busy households in my neighbourhood” is easier to test than “cooking services”. Decide what is included and what is not, how it is delivered and roughly what it costs. A specific offer helps people understand it quickly, helps you price it and stops the work from expanding into everything a customer might ask for. You can broaden later once one version works."
       ],
       [
         "Learn before spending",
-        "The U.S. Small Business Administration treats customer demand, alternatives and pricing as questions to investigate during market research. For a first test, ask potential customers how they handle the task today. Listen for the problem in their words. A compliment about an idea is different from a request to use it."
+        "Before buying equipment, stock or a website, talk to potential customers. Ask how they solve the problem today, what they pay for it and what annoys them about current options. Look at competitors and their prices. Many home businesses can start with tools you already own and a simple page or message describing the offer. Keep a short list of what you learned and which assumptions changed. Spending money comes after you have evidence that people want the offer, not before."
+      ],
+      [
+        "Check the rules that apply at home",
+        "Running a business from home can bring rules that do not apply to a hobby. Depending on where you live, you may need to register the business, declare the income to the tax authority, check local zoning or permit rules, tell your landlord or mortgage lender, and arrange business insurance, because home insurance often does not cover business equipment, stock or visiting clients. Food, childcare, beauty and similar services usually have extra requirements. Your local government or business support office can tell you what applies. Checking first is much cheaper than fixing it later."
       ],
       [
         "A small test you can run",
-        "Imagine offering menu graphics to local cafés. Prepare one clearly labelled sample using invented business details. Show it to a few relevant owners and ask which part would save them time. Keep a note of the responses. If nobody has the problem, adjust the offer before buying tools or running adverts. This is an illustrative exercise, not a claim about likely sales."
+        "Here is a fictional example. Mira bakes sourdough and wonders whether neighbours would buy it weekly. Instead of buying a second oven, she offers ten pre-ordered loaves for four Saturdays, asks for payment in advance and records ingredient costs and hours. After four weeks she has sold 34 of 40 loaves, spent about 9 hours a week and earned less per hour than she hoped once costs were counted. That is a useful result: demand is there, but the price or process needs to change before she grows. The test cost little and answered real questions."
       ],
       [
         "Count the work behind the work",
-        "Include preparation, messages, revisions and administration when estimating effort. Write down direct costs as well. Decide how many revisions the offer includes and what happens if the customer changes the brief. Before taking paid work, check the registration, tax, payment and other requirements that apply where you operate."
+        "Making the product or delivering the service is only part of running a business. There is marketing, answering messages, ordering supplies, packing, delivering, invoicing, bookkeeping and tax. These tasks often take as much time as the paid work, especially at the start. Track your hours for a few weeks, including the unpaid ones, and use them when setting prices. If the numbers show the business only works when you ignore your own time, adjust the offer, the price or the process before it grows."
+      ],
+      [
+        "Keep work and home apart",
+        "Working at home blurs boundaries. Set working hours you can share with clients and family, and keep a dedicated space or at least a box or shelf for business things. Use a separate bank account or card for business money from the first sale; it makes bookkeeping, tax returns and seeing whether you are profitable much easier. Think about privacy too: you may not want your home address on your website or invoices, so check whether a business address or a P.O. box is an option where you live."
+      ],
+      [
+        "Get paid and keep records from day one",
+        "Decide how customers will pay before the first sale: bank transfer, a card reader, a payment link or an invoice with clear terms. Keep every receipt and record every sale with the date, customer, amount and what was sold. A simple spreadsheet is enough at the start; the point is that you can see income, costs and profit at any time and complete a tax return without searching through a year of messages. Set aside a percentage of each payment for tax in a separate account, based on your tax authority’s guidance or an accountant’s estimate."
       ],
       [
         "Keep the next step manageable",
-        "Your first task is to write a one-paragraph offer and show a sample to someone who has the problem. After a test, decide what to keep, what to change and what you still need to learn. A simple record of real feedback is more useful than an elaborate plan built around assumptions."
+        "After the first test, choose one change at a time: a new price, a clearer offer, a second customer group or a better process. Review monthly with three numbers: income, costs and hours. Growth that keeps those in balance is sustainable; growth that only adds hours is not. Many home businesses stay small on purpose, as a second income or a flexible job, and that is a valid goal. Decide what you want the business to be for you, and let that guide the next step."
       ]
     ],
-    "takeaway": "Write one offer: who it helps, the result you deliver, what it includes and the next step.",
+    "takeaway": "Make the offer specific, test it with a few paying customers before spending, check local rules and insurance, and track income, costs and hours from the first sale.",
     "sources": [
       [
-        "U.S. Small Business Administration: plan your business",
+        "U.S. Small Business Administration: Plan your business",
         "https://www.sba.gov/counseling/plan-your-business/"
+      ],
+      [
+        "SBA Office of Advocacy: Frequently asked questions about small business (2019)",
+        "https://advocacy.sba.gov/wp-content/uploads/2019/09/Frequently-Asked-Questions-Small-Business-2019-1.pdf"
+      ],
+      [
+        "U.S. Small Business Administration: Apply for licenses and permits",
+        "https://www.sba.gov/business-guide/launch-your-business/apply-licenses-permits"
       ]
     ],
     "editorialTitle": "Start small. Build something useful.",
@@ -46,20 +66,34 @@
     "sectionLinks": [
       {
         "section": 1,
-        "before": "For a paper version of this exercise, use the ",
+        "before": "To shape one clear offer, use the ",
         "path": "/free-e-books/#small-offer-workbook",
-        "text": "small-offer planning workbook",
-        "after": ". It includes space for the deliverable, inputs and review limits."
+        "text": "small-offer workbook",
+        "after": "."
+      },
+      {
+        "section": 8,
+        "before": "Before taking on a larger project, write the scope down with the ",
+        "path": "/tools/project-brief-builder/",
+        "text": "project brief builder",
+        "after": "."
       },
       {
         "section": 5,
-        "before": "Turn the offer into a discussion note with the ",
-        "path": "/tools/project-brief-builder/",
-        "text": "project brief builder",
-        "after": ". Keep the assumptions open to review."
+        "before": "To turn your hours and costs into a minimum price, try the ",
+        "path": "/tools/freelance-rate-calculator/",
+        "text": "rate calculator",
+        "after": "."
+      },
+      {
+        "section": 6,
+        "before": "When you bill a client, the ",
+        "path": "/tools/invoice-generator/",
+        "text": "free invoice maker",
+        "after": " creates a clean PDF."
       }
     ],
-    "modifiedDate": "2026-12-07"
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 30458,
@@ -162,153 +196,268 @@
     "id": 46597,
     "slug": "time-management-tips-2",
     "title": "Time Management for Entrepreneurs",
-    "description": "Plan a more focused workday with one useful priority, realistic work blocks and a clear stopping point. Practical examples for independent workers.",
+    "description": "Time management for entrepreneurs who juggle everything: choose the result that matters, give it a protected block, reduce switching between tasks, batch small work and close each day with a short review.",
     "category": "Work smarter",
     "art": "time",
     "originalDate": "2025-03-30",
     "sections": [
       [
         "Start with the result",
-        "A long task list can mix important work with small requests. Before opening your inbox, describe one result that would make the day useful. ‘Work on the website’ leaves the finish line unclear. ‘Write and check the contact page’ gives the work a boundary. This is a planning exercise, not a promise that every interruption can be controlled."
+        "When you run your own business, everything feels urgent: clients, email, admin, marketing, ideas. Time management starts with deciding which result matters most this week, for example sending a proposal, finishing a client deliverable or publishing a sales page. Write it in one sentence that describes a finished outcome, not an activity: “proposal sent to the bakery” rather than “work on proposal”. Most days, one or two results like this are realistic. Everything else either supports them or can wait."
       ],
       [
         "Give that result a place",
-        "Look at the time you actually have after appointments, care responsibilities and other fixed commitments. Reserve a manageable block for the main task. Leave space around it. A plan that fills every minute has no room for a delayed call, a problem that takes longer than expected or a break."
+        "A task without a time slot competes with everything else and usually loses to whatever is loudest. Block a specific period in your calendar for the main result, ideally when your energy is highest, and treat it like a client meeting. Ninety minutes of protected time often achieves more than a whole day of scattered effort. Plan fewer hours than you have: meetings run over, clients call and tasks take longer than expected. A plan with some space in it survives the week; a plan filled to the minute breaks on Monday."
+      ],
+      [
+        "Reduce switching between tasks",
+        "Constant switching is expensive. In research by Gloria Mark at the University of California, Irvine, knowledge workers who were observed at work switched between projects on average about every ten and a half minutes, and spent only about three minutes on a single activity before switching. People interrupted themselves almost as often as others did. During your focus block, close email and chat, silence your phone and keep a notepad for thoughts that pop up, so you can write them down and return to the task instead of acting on them."
       ],
       [
         "Make starting easy",
-        "Write the first physical action before the block begins: open the document, gather the notes or list the questions. Put unrelated ideas in a separate note rather than switching tasks immediately. If a timer helps you begin, use a length that suits the task; a popular interval is not a requirement."
+        "Many tasks are hard not because they are difficult but because the first step is unclear. End each work session by writing the very next action for tomorrow, as concretely as possible: “open the proposal file and write the price section”. Keep the files and tools you need ready. If a task feels too big, define a first step that takes ten minutes. Starting is often the hardest part; once you are moving, continuing is easier."
       ],
       [
         "An example afternoon",
-        "Suppose an independent designer has two hours between appointments. One possible plan is 15 minutes to gather client feedback, 60 minutes to revise a draft, a break and 30 minutes to check and send it. The remaining time is a buffer. This is an example to adapt, not a productivity benchmark or a schedule everyone should follow."
+        "Here is a fictional example. Noor, a freelance translator, has a deadline on Friday, a quote to send and twenty unread emails. She blocks 13:00 to 14:30 for the translation, with notifications off. At 14:30 she spends twenty minutes on emails, answering the quick ones and turning the rest into tasks. At 15:00 she writes and sends the quote in a second, shorter block. At 16:30 she reviews the day and writes tomorrow’s first step. The translation moved forward, the quote went out and email did not take over the afternoon."
       ],
       [
         "Batch the small work",
-        "Messages, invoices and file organisation need time too. Give them a place in the day instead of assuming they will fit around everything else. Check which messages really need an immediate reply. If a client expects a rapid response, agree on an approach that is compatible with the focused work you need to do."
+        "Small tasks such as email, invoices, bookkeeping, social media and scheduling are necessary but fragment the day when done whenever they appear. Group them into one or two fixed slots, for example thirty minutes late morning and late afternoon. Let clients know when you usually respond, so quick replies are not expected every minute. Use templates for messages you send often and automate repetitive steps where it is safe. Batching does not remove the work; it stops it from interrupting the work that matters most."
+      ],
+      [
+        "Know your real capacity",
+        "Entrepreneurs often plan as if every hour were available for client work. In reality, admin, sales, learning and breaks take a large share. Track your time for one or two ordinary weeks and look at how many hours went to paid work, business tasks and interruptions. Use that real figure when you promise deadlines and take on projects. Saying no, or “yes, but from the 15th”, is part of time management, not a failure of it."
+      ],
+      [
+        "Protect your energy, not only your hours",
+        "Time management for entrepreneurs is partly energy management. Notice when in the day you think most clearly and protect that period for the main result; put admin and routine tasks in the lower-energy hours. Take real breaks, eat properly and keep a clear end to the working day, because there is no manager to tell you to stop. Working longer usually produces diminishing returns and more mistakes. A sustainable pace that you can keep for months is worth more than heroic weeks followed by exhaustion."
       ],
       [
         "Close the loop",
-        "At the end of the day, note what you finished, what is waiting on someone else and the next action for unfinished work. Compare the plan with reality without turning it into a score of personal worth. When the same task repeatedly overruns, change the estimate or reduce its scope. The purpose is a usable routine, not a perfectly filled calendar."
+        "Finish each day with a five-minute review: what moved forward, what got stuck and what is tomorrow’s main result and first step? Once a week, look back at the results you planned and those you achieved, and adjust next week’s plan to your real pace. Over time this review becomes the most valuable habit, because it turns each week into information about how you work best rather than a list of things you did not finish."
       ]
     ],
-    "takeaway": "Choose one useful result, reserve a realistic block and write the first action before you start.",
-    "sources": [],
+    "takeaway": "Choose one finished result per day, give it a protected block, batch small tasks into fixed slots, plan with your real capacity and end each day by writing tomorrow’s first step.",
+    "sources": [
+      [
+        "Gallup Business Journal: Too many interruptions at work? Interview with Gloria Mark",
+        "https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx"
+      ]
+    ],
     "editorialTitle": "A workday with room to think.",
     "focusKeyphrase": "time management for entrepreneurs",
     "originalGuid": "https://sakkemoto.com/?p=46597",
     "sectionLinks": [
       {
         "section": 2,
-        "before": "If interruptions make the first session hard to define, the ",
+        "before": "For structured focus blocks, read ",
         "path": "/pomodoro-technique/",
-        "text": "Pomodoro planning guide",
-        "after": " shows how to choose a bounded task and keep an interruption note."
+        "text": "how to use the Pomodoro technique thoughtfully",
+        "after": "."
       },
       {
-        "section": 5,
-        "before": "Compare your task list with the time actually available using the ",
+        "section": 6,
+        "before": "See how many hours you really have with the free ",
         "path": "/tools/weekly-capacity-planner/",
         "text": "weekly capacity planner",
-        "after": ". Keep the assumptions open to review."
+        "after": "."
+      },
+      {
+        "section": 0,
+        "before": "For defining the result well, see ",
+        "path": "/goal-setting-for-entrepreneurs/",
+        "text": "goal setting for entrepreneurs",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-07"
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 63553,
     "slug": "financial-freedom-habits",
     "title": "A Weekly Money Review for a Clearer Budget",
-    "description": "Build a weekly money review around recorded spending, current funds and upcoming costs. Includes a worked budget example and a free monthly planner.",
+    "description": "A 20-minute weekly money review: look back at spending, check what is available now and what is due next, fix one thing, and keep the habit going with a simple routine and a worked example.",
     "category": "Money essentials",
     "art": "plan",
     "originalDate": "2026-03-16",
     "sections": [
       [
-        "Choose a review you can repeat",
-        "A useful budget is a record you can return to. Pick a regular moment to look at what came in, what went out and what is due next. The review does not need an elaborate dashboard. A sheet of paper or a simple table can hold the same basic information."
+        "Why a weekly review works",
+        "Most money problems grow quietly between the moments we look at them. A bill is forgotten, a subscription renews, a few small purchases add up, and by the end of the month the plan no longer matches reality. A short weekly review catches these things while they are still small and easy to fix. It also keeps a budget alive: plans that are only looked at once a month tend to drift away from what actually happens. Twenty minutes a week is usually enough, and the habit becomes faster as your records improve."
       ],
       [
-        "Use the same period",
-        "Mixing weekly income with monthly bills makes totals difficult to interpret. Label the period beside each number. When income changes from week to week, distinguish money already received from money you expect. Do not let an optimistic estimate silently become the figure used to pay for commitments."
+        "Choose a fixed moment",
+        "Pick a day and time that you can keep, such as Sunday morning with coffee or the evening after payday, and put it in your calendar as a recurring appointment. Keep everything you need in one place: banking app, your budget sheet or notebook and a list of upcoming bills. If you share finances with a partner, decide whether you review together or one person reviews and shares a short summary. Consistency matters more than length. A ten-minute review every week does more than a two-hour session every few months."
       ],
       [
-        "Keep three views",
-        "Look backward at recorded spending, at the current amount available and forward to upcoming costs. Each view answers a different question. A positive balance today does not mean every bill due later is covered. A previous expensive month does not automatically describe the next one."
+        "Look back: what happened this week",
+        "Start by going through the week’s transactions in your bank and card accounts. Check that each payment is one you recognise and record it in your budget categories. Mark anything unusual: an unexpectedly high bill, a duplicate charge, a refund still pending. Compare spending so far in the month with what you planned for each category. The point is not to judge yourself but to see the facts while you still remember why each payment happened."
+      ],
+      [
+        "Look at today: what is really available",
+        "Next, check your balances and work out what is actually available. Subtract money that is already reserved, such as savings for a goal, a tax reserve or a bill that leaves tomorrow. A positive balance today does not mean you can spend it; part of it may already belong to next week’s rent. Writing down the available amount, not just the balance, prevents the most common budgeting surprise."
+      ],
+      [
+        "Look ahead: what is coming next",
+        "Finally, look at the next two weeks. Which bills, renewals, birthdays or irregular costs are due? When does income arrive? If a large payment falls before payday, you will see it now instead of when the account is already empty. Add any new yearly costs you discover to your list of irregular expenses, so they are planned next time. This forward view is what turns a review from bookkeeping into planning."
       ],
       [
         "A worked example",
-        "In an illustrative monthly plan, income of 2,400 minus essential costs of 1,450, flexible costs of 450 and planned savings of 300 leaves 200 unassigned. This is a demonstration of subtraction, not a suggested allocation. Change any entry and the result changes. Our planner uses this same transparent calculation and lets you enter your own figures without sending them to a server."
+        "Here is a fictional review. Monthly income is 2,400. Planned essentials are 1,450, flexible spending 450 and savings 300, leaving 200 unassigned. In week two, the review shows flexible spending already at 310 of 450, mainly because of two takeaway meals and a gift. Looking ahead, a 90 car insurance renewal is due next week and was not in the plan. Two decisions follow: the renewal comes out of the 200 unassigned, leaving 110, and flexible spending is capped at the remaining 140 for the rest of the month. Nothing dramatic, but the month stays under control."
+      ],
+      [
+        "Keep it short with a simple checklist",
+        "A review is easier to repeat when it follows the same steps every time. A checklist of five questions works for most people: Did I record this week’s transactions? Is anything unusual or unrecognised? How much is truly available after reserved money? What is due in the next two weeks? What is my one action? Keep the checklist at the top of your budget sheet or notebook. On busy weeks, answer only the last three questions; a short review still beats none."
       ],
       [
         "Record exceptions rather than hiding them",
-        "If a bill is unusually high, add a note. If a number is an estimate, label it. If an expense is shared, record only the share that belongs in the plan. These small details make the next review more useful because you can see why a figure changed instead of trying to remember."
+        "If a bill is unusually high, add a short note explaining why. If a figure is an estimate, label it. If a cost is shared, record only your share. These notes make the next review faster and help you see patterns over time, such as an energy bill that is higher every winter or a category that is always underestimated. A budget with honest notes is far more useful than a tidy one that no longer matches reality."
       ],
       [
         "End with one practical action",
-        "A review can finish with a modest task: check a bill, record an annual expense, correct an estimate or prepare a question for a service provider. If essentials exceed income, the arithmetic is showing a gap; it is not a judgement about your effort. Priorities and sources of support depend on your circumstances and location."
+        "Finish every review with one specific action for the coming week: cancel an unused subscription, call a provider about a high bill, move money to savings, or adjust next month’s food budget. One action is enough; a long list tends to be ignored. Write it down where you will see it. Over a year, fifty small actions add up to a much clearer and calmer financial life than one big resolution in January."
+      ],
+      [
+        "When the numbers show a real gap",
+        "Sometimes the review shows that essential costs are simply higher than income, week after week. That is important information, not a personal failure, and cutting small treats will not close a large gap. Use the review to prepare: list the gap, the bills at risk and your income dates, and contact a free debt advice service or the relevant providers early. The weekly habit then helps you follow the plan you agree with them."
       ]
     ],
-    "takeaway": "Use one period, distinguish estimates from actual amounts and finish the review with one clear action.",
-    "sources": [],
+    "takeaway": "Once a week, look back at spending, work out what is truly available, check the next two weeks of bills and choose one practical action.",
+    "sources": [
+      [
+        "Consumer Financial Protection Bureau: Budgeting, how to create a budget and stick with it",
+        "https://www.consumerfinance.gov/about-us/blog/budgeting-how-to-create-a-budget-and-stick-with-it"
+      ],
+      [
+        "Consumer Financial Protection Bureau: Creating a cash flow budget (PDF)",
+        "https://files.consumerfinance.gov/f/documents/cfpb_creating-cash-flow-budget_tool_2021-08.pdf"
+      ]
+    ],
     "editorialTitle": "Make your money review a small, repeatable habit.",
     "focusKeyphrase": "weekly money review",
     "originalGuid": "https://sakkemoto.com/?p=63553",
     "sectionLinks": [
       {
-        "section": 1,
-        "before": "For a consistent monthly view alongside this review, use the ",
+        "section": 5,
+        "before": "You can reproduce this example in the free ",
         "path": "/tools/#budget-planner",
         "text": "monthly budget planner",
-        "after": ". Use one currency and label estimates in your own notes."
+        "after": ". A negative result describes the figures entered; it does not assess your circumstances."
+      },
+      {
+        "section": 8,
+        "before": "Subscriptions are a quick place to start. The ",
+        "path": "/tools/subscription-cost-calculator/",
+        "text": "subscription cost checker",
+        "after": " shows their monthly and yearly total."
+      },
+      {
+        "section": 4,
+        "before": "For a calendar view of bills and income, read ",
+        "path": "/effective-money-management-strategies/",
+        "text": "how to track monthly expenses and bill dates",
+        "after": "."
+      },
+      {
+        "section": 9,
+        "before": "If money regularly runs out before payday, see ",
+        "path": "/escape-paycheck-trap/",
+        "text": "living paycheck to paycheck: map the gap first",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-06"
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 28610,
     "slug": "avoiding-common-affiliate-marketing-mistakes",
     "title": "Affiliate Marketing Mistakes to Avoid",
-    "description": "Avoid common affiliate marketing mistakes: unsupported claims, unclear disclosures and incomplete comparisons. Write reviews that help readers decide.",
+    "description": "Ten common affiliate marketing mistakes, from hidden disclosures and copied product text to unfair comparisons and outdated pages, and how to fix each one so readers and search engines trust your recommendations.",
     "category": "Online business",
     "art": "compare",
     "originalDate": "2023-04-29",
     "sections": [
       [
-        "Begin with the reader's task",
-        "A comparison should help someone make sense of a choice. Define the job the product is meant to do before listing features. A simple tool may suit a small task better than a product with many options. The useful question is what the reader needs, rather than which link pays the highest commission."
+        "Mistake 1: Starting with the product, not the reader",
+        "Many affiliate pages begin with a product and its features. Readers arrive with a task: choosing a tool for a small shop, a laptop for video editing, a course for a career change. Start with that task, explain what matters for it and only then compare options. A simple tool may suit a small task better than one with many features. If a product does not fit the reader’s situation, say so, even if it pays a commission."
       ],
       [
-        "Separate experience from research",
-        "If you have tested a product, explain the task, the version and the conditions. If you have only read documentation, say so. A screenshot of a sales page is not evidence of hands-on use. Avoid first-person claims about results you have not actually achieved."
+        "Mistake 2: Hiding the commercial relationship",
+        "Readers have a right to know when you earn from a recommendation. In the US, the FTC’s endorsement guidance expects disclosures to be clear and close to the recommendation, in plain language, not hidden in a footer or a separate page. Similar rules apply in many other countries. Put a short sentence near the top of the page and next to important links, and mark affiliate links with rel=\"sponsored\" so search engines can identify them."
       ],
       [
-        "Choose fair comparison criteria",
-        "Use the same criteria for every option: the task it handles, limitations, cost assumptions, accessibility and how someone can leave or export their work. Note the date of information that can change. A free trial and an ongoing free plan are different things; so are a monthly price and an annual price expressed per month."
+        "Mistake 3: Claiming experience you do not have",
+        "If you tested a product, describe what you did: which version, for how long, for what task and with what result. If you only read the documentation or reviews, say that. A screenshot of a sales page is not evidence of use. Readers and reviewers notice when first-person claims are vague, and invented experience damages trust in everything else on the site."
       ],
       [
-        "Keep commercial relationships visible",
-        "Tell readers when a link is connected to a commission or another benefit, in language they can understand near the recommendation. Use the required sponsored relationship on relevant links. Check the rules of the affiliate programme and the disclosure requirements that apply to the audience before publication."
+        "Mistake 4: Copying the seller’s description",
+        "Google’s spam policies describe thin affiliation as pages with affiliate links where product descriptions and reviews are copied from the merchant without original content or added value. Such pages can lose visibility in search, and Google AdSense requires publishers to follow the same policies. Add something only you can provide: your own testing, photos, measurements, a comparison against clear criteria or a worked example of the product in use."
       ],
       [
-        "Write the limitations",
-        "A product description becomes more useful when it says who may find the product unsuitable. Include costs beyond the headline price when they affect the task. If a feature has not been checked, label that uncertainty. Do not turn an unknown into a positive claim just to complete a comparison table."
+        "Mistake 5: Unfair comparison criteria",
+        "Use the same criteria for every option: the task it handles, limitations, total cost, accessibility, support and how easy it is to leave or export your data. Include at least one option that does not pay you, such as a free tool or doing without. Note the date of information that changes, such as prices and plans. A free trial is not the same as a free plan; make the difference clear."
       ],
       [
-        "Maintain the page",
-        "Prices, plans and products change. Keep a note of what was checked and revisit the page when an important detail changes. Fix broken links and remove claims that no longer hold. If you no longer recommend something, explain the change. An article can remain useful even when it stops producing affiliate revenue."
+        "Mistake 6: Leaving out the limitations",
+        "Every product has drawbacks and people it does not suit. Mention them: extra costs after the introductory price, missing features, learning curve, contract terms. If something has not been checked, label that uncertainty. Pages that only list positives look like advertising and are less useful. Honest limitations often increase conversions, because readers trust the recommendation more."
+      ],
+      [
+        "Mistake 7: Too many links and offers",
+        "A page with dozens of links, banners and buttons feels like an advert and distracts from the decision. Link where it helps the reader act: next to the recommendation and in a clear summary. Promote a small number of products you genuinely recommend rather than every programme that pays. Fewer, better recommendations are easier to keep up to date."
+      ],
+      [
+        "Mistake 8: Ignoring programme terms",
+        "Each affiliate programme has rules about where and how you may promote it, such as no bidding on brand keywords, no misleading coupon claims, required disclosures and payment thresholds. Breaking them can mean lost commissions or a closed account. Read the terms before joining and check them again when the programme updates them."
+      ],
+      [
+        "Mistake 9: Never updating the page",
+        "Prices, plans, features and products change. Keep a note of what you checked and when, review important pages every few months and after major product changes, fix broken links and remove recommendations you no longer stand behind. If you change a recommendation, explain why. An outdated page frustrates readers who act on old information."
+      ],
+      [
+        "A quick pre-publish checklist",
+        "Before publishing an affiliate page, check it against a short list. Does the introduction name the reader’s task? Is the disclosure visible before the first link? Are links marked as sponsored? Is there something original, such as testing, photos or a reasoned comparison? Does at least one option not pay you? Are limitations and total costs mentioned? Is the date of checked information shown? If any answer is no, fix it first. Five minutes of checking prevents most of the mistakes above."
+      ],
+      [
+        "Mistake 10: Measuring only clicks",
+        "Clicks and commissions matter, but they are not the whole picture. Look at whether readers stay on the page, return to the site and come back with questions. A page that earns a little but builds trust may be worth more over time than one that earns quickly by overselling."
       ]
     ],
-    "takeaway": "Describe what you checked, state the limitations and disclose any commercial relationship clearly.",
+    "takeaway": "Start from the reader’s task, disclose clearly and mark links as sponsored, add original testing, compare fairly, show limitations, follow programme terms and keep pages up to date.",
     "sources": [
       [
-        "Federal Trade Commission: endorsement and affiliate disclosure guidance",
+        "FTC: FTC’s Endorsement Guides, what people are asking",
         "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+      ],
+      [
+        "Google Search Central: Spam policies (thin affiliation)",
+        "https://developers.google.com/search/docs/essentials/spam-policies"
+      ],
+      [
+        "Google AdSense Help: Spam policies for Google web search",
+        "https://support.google.com/adsense/answer/1348737?hl=en-GB"
       ]
     ],
     "editorialTitle": "A useful review comes before an affiliate link.",
     "focusKeyphrase": "affiliate marketing mistakes",
-    "originalGuid": "https://sakkemoto.com/?p=28610"
+    "originalGuid": "https://sakkemoto.com/?p=28610",
+    "sectionLinks": [
+      {
+        "section": 0,
+        "before": "For the basics of how affiliate marketing works, start with ",
+        "path": "/affiliate-marketing/",
+        "text": "affiliate marketing for beginners",
+        "after": "."
+      },
+      {
+        "section": 10,
+        "before": "For other ways a site can earn, see ",
+        "path": "/using-blogs-to-make-money/",
+        "text": "how to monetize a blog",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 29491,
@@ -353,58 +502,89 @@
   {
     "id": 29496,
     "title": "Project Management for Solo Entrepreneurs",
-    "description": "Turn a one-person project into clear deliverables, a realistic plan and a simple record of decisions. Includes an example launch checklist.",
+    "description": "Project management for solo entrepreneurs: define what finished means, plan backwards from the deadline with a buffer, keep a decision record, protect your capacity and close each project with a short review.",
     "category": "Online business",
     "art": "plan",
     "sections": [
       [
         "Define what finished means",
-        "A project is easier to manage when its result can be described and checked. Replace ‘improve my website’ with a bounded deliverable such as ‘publish a service page with a working contact route.’ Write down what the result includes, what it excludes and who needs to accept it. This gives later decisions a reference point."
+        "Projects without a clear finish line tend to grow. Before starting, write down exactly what will be delivered, in what form and by when, and what is not included. “A five-page website with contact form, delivered and live on the client’s domain, including one round of changes” is a finish line; “a website” is not. Share this definition with the client and get agreement in writing. It becomes your reference when new requests appear halfway through."
+      ],
+      [
+        "Expect your estimate to be optimistic",
+        "People are consistently too optimistic about their own deadlines. In a well-known 1994 study by Roger Buehler and colleagues, students predicted they would finish their theses in about 34 days on average; the actual average was about 56 days, and only around 30% finished within their own estimate. Solo entrepreneurs are not immune. Base estimates on how long similar projects actually took, break work into smaller parts, and add a buffer, for example 20 to 30% for familiar work and more for anything new."
       ],
       [
         "Work backward from the handover",
-        "List the things that must be true before the result can be used. For a service page, those might include agreed copy, permission to use an image, a tested email link and a check on a phone. Group the work into small actions. Put tasks that depend on something else after that dependency rather than scheduling everything together."
+        "Start from the delivery date and plan backwards: final checks, client review, revisions, main work, preparation. Put each step in your calendar with its own date, and leave the buffer before the deadline rather than after it. Note which steps depend on the client, such as content, feedback or approvals, and give them clear dates too. Many projects slip because client input arrives late, not because the work took longer than planned."
       ],
       [
         "Keep a short decision record",
-        "A simple table can hold the action, its next step, its status and any dependency. Separate ‘working on it’ from ‘waiting for a reply.’ When a decision changes, add a short explanation. A record of why a service was removed or a deadline changed can prevent you reopening the same discussion next week."
+        "In a solo project, decisions are made in emails, calls and messages, and are easily forgotten. Keep one document per project with dated notes of decisions and changes: “12 March: client chose the blue design; extra page agreed at 150”. It takes a minute per entry and prevents disputes, helps you invoice extra work and makes it easier to pick up a project after a break. Send important decisions back to the client in writing to confirm them."
       ],
       [
         "An illustrative launch plan",
-        "Imagine a freelance editor preparing a service page. On the first work session, they write the offer and collect questions. In the next, they revise the copy and check links. A final session covers mobile reading and a test message. These are example stages, not a standard delivery time. If the test fails, the page is still unfinished."
+        "Here is a fictional example. Sara is launching a small online course in six weeks. Week 1: outline and sales page draft. Weeks 2 and 3: record six lessons, one per working day plus editing. Week 4: upload, test the checkout and email sequence. Week 5: buffer and beta feedback from three people. Week 6: launch emails and live Q&A. During week 2 she sees that editing takes twice as long as planned. Because the buffer exists, she uses part of week 5 instead of moving the launch, and notes the real editing time for next time."
       ],
       [
         "Review capacity before adding scope",
-        "A new idea creates new work even if it sounds small. Record it separately, then decide whether it replaces something, changes the deadline or belongs in a later project. Leave room for checking and fixing. A plan containing only creation tasks can look complete while omitting the work needed to make the result reliable."
+        "When a client asks for something extra, or a new opportunity appears, check your calendar before saying yes. Add up the hours already committed this week and next, including admin and buffer, and compare them with the hours you really have. If the new work does not fit, you have three honest options: move the deadline, reduce the scope or say no. Write the agreed change in your decision record and update the quote if needed. Protecting capacity is what keeps quality and deadlines reliable."
+      ],
+      [
+        "Use simple tools",
+        "A solo project rarely needs complex software. A calendar with deadlines, a task list per project and the decision record usually cover it. Use a simple board with columns such as to do, doing, waiting for client and done if you run several projects at once. Whatever you use, keep everything for one project in one place, and look at it at the start of each working day. A tool you actually open beats a powerful one you avoid."
+      ],
+      [
+        "Handle change requests calmly",
+        "Change requests are normal; problems arise when they are handled informally. When a client asks for something outside the agreed scope, thank them, describe the change in one or two sentences, state the extra time and cost and ask for confirmation before starting. Small changes can sometimes be absorbed, but say so explicitly so the client knows it was extra. Clear, friendly handling of changes protects the relationship as well as your schedule, because nobody is surprised by the final invoice or a later delivery date."
       ],
       [
         "Close the project deliberately",
-        "Compare the delivered result with the original definition. Record unresolved issues, the location of the final files and who maintains them. Keep one short lesson for the next project. You do not need a complex management system; you need a clear way to see what remains, what is blocked and what is actually done."
+        "When the work is delivered, finish properly: send the final files, confirm the client is satisfied, send the invoice and archive the project folder. Then spend ten minutes on a review. How long did each phase really take compared with the estimate? What caused delays? What would you put in the next quote or contract? Ask the client for a short testimonial if the project went well. These notes make every future estimate more accurate and every future project calmer."
       ]
     ],
-    "takeaway": "Write the deliverable, its acceptance checks and the first action before choosing a project-management tool.",
-    "sources": [],
+    "takeaway": "Agree a written finish line, estimate from past projects with a buffer, plan backwards from delivery, record decisions and check capacity before accepting extra scope.",
+    "sources": [
+      [
+        "Buehler, Griffin and Ross (1994): Exploring the planning fallacy, Journal of Personality and Social Psychology",
+        "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf"
+      ]
+    ],
     "slug": "project-online-success",
     "originalDate": "2023-06-29",
     "focusKeyphrase": "project management for solo entrepreneurs",
     "originalGuid": "https://sakkemoto.com/?p=29496",
     "sectionLinks": [
       {
-        "section": 4,
-        "before": "Before assigning dates, use the ",
-        "path": "/time-management-tips-2/",
-        "text": "time management guide",
-        "after": " to include preparation, messages and review in the schedule."
+        "section": 1,
+        "before": "Turn your phases into a realistic range with the free ",
+        "path": "/tools/project-time-estimator/",
+        "text": "project time estimator",
+        "after": "."
+      },
+      {
+        "section": 0,
+        "before": "Write the scope and finish line down with the ",
+        "path": "/tools/project-brief-builder/",
+        "text": "project brief builder",
+        "after": "."
       },
       {
         "section": 5,
-        "before": "Include administration and review time with the ",
-        "path": "/tools/project-time-estimator/",
-        "text": "project time estimator",
-        "after": ". Keep the assumptions open to review."
+        "before": "For planning the hours themselves, read ",
+        "path": "/time-management-tips-2/",
+        "text": "time management for entrepreneurs",
+        "after": "."
+      },
+      {
+        "section": 8,
+        "before": "For the final invoice, use the ",
+        "path": "/tools/invoice-generator/",
+        "text": "free invoice maker",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-07"
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 29641,
@@ -487,40 +667,64 @@
   {
     "id": 26973,
     "title": "Email Marketing for Bloggers: Start with a Useful Promise",
-    "description": "Plan a small, purposeful newsletter with a clear reader benefit, honest subject lines and manageable publishing commitments.",
+    "description": "Start an email newsletter for a blog: make a clear promise, collect subscribers with proper consent, write a first issue, send on a sustainable schedule and measure what matters to readers.",
     "category": "Online business",
     "art": "plan",
     "sections": [
       [
-        "Give the email a reason to exist",
-        "A newsletter should offer something a reader can recognise before subscribing. Define the audience, the subject and what the email will help them do. ‘Get updates’ says little. ‘One practical guide to running a small online business each month’ is more specific, provided you can deliver that promise consistently."
+        "Why email matters for a blog",
+        "Search rankings and social media reach can change overnight because of decisions you do not control. An email list of readers who asked to hear from you is different: it is a direct line to the people most interested in your work. For a small blog, even a few hundred engaged subscribers can mean steady visits to new articles, useful feedback and the first customers for any product or service you launch later."
       ],
       [
-        "Set a manageable scope",
-        "Choose a format that fits the time available. A short introduction, one useful example and a relevant article link may be enough. Decide what belongs on the website and what belongs in the email. Repeating an entire archive in every message makes the purpose harder to see and creates more maintenance work."
+        "Give the email a reason to exist",
+        "A newsletter needs a promise a reader can recognise before subscribing. “Get updates” says little. “One practical guide a month to running a small online business, with a worksheet” tells people what they get, how often and why it is useful. Define the audience, the subject and the outcome. A clear promise attracts the right subscribers and makes every issue easier to write, because you know what belongs in it."
       ],
       [
         "Build permission and exit into the plan",
-        "Check the rules that apply to the sender and recipients before collecting addresses or sending marketing. The U.S. FTC's CAN-SPAM guide explains requirements including truthful message information and an effective opt-out. Other places may impose different consent requirements. Using a newsletter provider does not automatically establish that your collection and sending practices comply."
+        "Email marketing is regulated. In the US, the FTC’s CAN-SPAM guide requires truthful sender information and subject lines, a physical address and an easy way to opt out that is honoured promptly. In the UK and EU, you generally need consent before sending marketing emails to individuals; the UK regulator, the ICO, explains that pre-ticked boxes do not give valid consent and recommends unticked opt-in boxes. Use a double opt-in, where subscribers confirm by clicking a link, and keep a record of when and how each person signed up."
+      ],
+      [
+        "Choose a manageable format and schedule",
+        "Pick a format you can sustain for a year, not just a month. A short personal introduction, one useful idea or example, and one link to a relevant article is often enough. Monthly or every two weeks is realistic for most solo bloggers; weekly works only if you have the time. Being consistent matters more than being frequent. Decide what belongs in the email and what stays on the website, so the newsletter adds something rather than repeating the archive."
+      ],
+      [
+        "Make signing up easy and honest",
+        "Place a simple sign-up form at the end of your most useful articles and on an about or newsletter page, with one sentence describing the promise and how often you send. A free, genuinely useful extra, such as a checklist or template connected to the article, can encourage sign-ups, as long as the newsletter that follows matches what you promised. Avoid aggressive pop-ups that interrupt reading; they may raise sign-ups briefly but annoy the readers you most want to keep."
       ],
       [
         "Draft one complete issue first",
-        "For an illustrative newsletter about independent work, the promise might be a monthly planning exercise. An issue could describe one common planning problem, show a clearly labelled example and link to a relevant worksheet. Write that first issue before promising a complicated schedule. This tests whether the proposed format actually helps you communicate something useful."
+        "Before collecting addresses, write one full issue to test the format. For a newsletter about independent work, it might describe one common planning problem, show a clearly labelled example and link to a worksheet. Write a welcome email too, which new subscribers receive immediately: thank them, repeat the promise, link to two or three of your best articles and tell them when the next issue arrives. If writing the first issue feels hard, simplify the format now."
+      ],
+      [
+        "Grow the list slowly and honestly",
+        "Growth comes mostly from the quality of your articles and the clarity of your promise. Mention the newsletter at the end of your best posts, on your about page and when you are interviewed or write elsewhere. Never buy lists or import contacts who did not sign up: it breaks the rules in many countries, damages your sender reputation and fills the list with people who do not want your emails. A small list of interested readers is worth far more than a large list of strangers."
       ],
       [
         "Check the reader experience",
-        "Use an accurate subject line and a recognisable sender. Check the message on a phone, verify the links and make it clear how to stop receiving it. Do not add unrelated contacts to a list simply because you have their address. Keep the information collected proportionate to the purpose and review the provider's current privacy and security arrangements."
+        "Use an accurate subject line and a recognisable sender name. Check every issue on a phone, test the links and make the unsubscribe link easy to find. Use plain, readable formatting rather than heavy designs. Never add people to the list just because you have their address, for example from a business card or a comment. Remove addresses that bounce and consider removing people who have not opened anything for a long time."
+      ],
+      [
+        "Choose a tool that fits a small list",
+        "Most email services offer a free or low-cost plan for small lists, with sign-up forms, double opt-in, an automatic welcome email and unsubscribe handling built in. Choose one that stores data in line with the privacy rules that apply to your readers, lets you export your list if you switch later and shows clear pricing as the list grows. Avoid sending newsletters from your personal email account: it lacks unsubscribe handling and is more likely to end up in spam folders."
       ],
       [
         "Measure what matters to the promise",
-        "Reader questions, useful replies and completed tasks can help you assess the format. Opens and clicks have measurement limitations and should not be treated as perfect records of attention. Compare the results with the purpose you chose. Change the promise if needed, and explain a substantial change to existing subscribers rather than silently changing what they signed up for."
+        "Open rates have become unreliable because many email apps load images automatically or block tracking. Clicks, replies, unsubscribes and the number of people who use what you shared are better signals. Ask readers a simple question now and then, such as what they would like the next issue to cover. Compare the results with the promise you made, and adjust the format when something consistently does not land."
       ]
     ],
-    "takeaway": "Write the reader promise and a complete sample issue before collecting subscriber addresses.",
+    "takeaway": "Write a clear promise, collect subscribers with real consent and double opt-in, send a sustainable format consistently and judge success by replies and clicks rather than opens.",
     "sources": [
       [
         "FTC: CAN-SPAM compliance guide for businesses",
         "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"
+      ],
+      [
+        "ICO: How do we comply with the PECR electronic mail marketing rules?",
+        "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/how-do-we-comply-with-the-pecr-electronic-mail-marketing-rules/"
+      ],
+      [
+        "ICO: Electronic and telephone marketing",
+        "https://ico.org.uk/for-organisations/guide-to-pecr/electronic-and-telephone-marketing"
       ]
     ],
     "slug": "email-for-blog-growth",
@@ -530,13 +734,20 @@
     "sectionLinks": [
       {
         "section": 4,
-        "before": "Check the destination as well as the email: the ",
+        "before": "Fast, readable pages also help sign-ups. See ",
         "path": "/optimizing-website-speed/",
-        "text": "small website performance guide",
-        "after": " explains how to test a real reader task before and after a change."
+        "text": "how to improve a small business website’s speed",
+        "after": "."
+      },
+      {
+        "section": 0,
+        "before": "For the bigger picture of earning from a blog, read ",
+        "path": "/using-blogs-to-make-money/",
+        "text": "how to monetize a blog",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-06",
+    "modifiedDate": "2026-12-12",
     "seoTitle": "Email Marketing for Bloggers: A Useful Promise"
   },
   {
@@ -700,40 +911,60 @@
   {
     "id": 28612,
     "title": "How to Use the Pomodoro Technique Thoughtfully",
-    "description": "Use a defined focus interval to observe your work, notice interruptions and improve estimates. Understand the method beyond the timer.",
+    "description": "Use the Pomodoro technique as more than a timer: choose a task you can start, handle interruptions, review each session, adapt the intervals to your work and know what the research does and does not show.",
     "category": "Work smarter",
     "art": "time",
     "sections": [
       [
         "More than a countdown",
-        "Francesco Cirillo's Pomodoro Technique combines focused work intervals with planning, interruption management and review. A 25-minute timer is its familiar starting point, but the creator describes observation and learning as part of the method. Completing more intervals is not, by itself, proof that the work is useful or that the approach suits every task."
+        "The Pomodoro technique was developed by Francesco Cirillo in the late 1980s. In its classic form you work on one task for 25 minutes, take a 5-minute break, and after four rounds take a longer break of 15 to 30 minutes. The name comes from the tomato-shaped kitchen timer he used. Many people know only the timer, but Cirillo stresses that the method is also about planning, tracking and reviewing: deciding in advance what you will work on, noting interruptions and using the record to improve how you estimate and plan."
       ],
       [
         "Choose a task you can start",
-        "Describe the activity before starting the timer. ‘Prepare the introduction to the report’ is easier to act on than ‘be productive.’ Gather the material needed and write down the first step. If the task depends on a missing decision, resolve that dependency rather than spending the interval trying to work around an unanswered question."
+        "A Pomodoro works best on a task that is clear enough to begin immediately. “Write the introduction of the client report” works; “do the report” is too vague. At the start of the day, list the tasks for your focus sessions and estimate how many rounds each will take. Large tasks can be broken into several rounds, and very small ones can be grouped into one. The estimate does not have to be right; comparing it with what actually happened is one of the most useful parts of the method."
       ],
       [
         "Keep an interruption note",
-        "When another thought or request appears, record what happened in a brief note if doing so is appropriate. Some interruptions require an immediate response; others can wait. The note gives you something to review later. It is not a score of willpower or a reason to ignore a person who needs timely help."
+        "When something comes up during a round, such as an idea, a task you remember or the urge to check email, write it on a note and return to the task. If someone else interrupts, you can often agree to get back to them after the round. Count the interruptions with a simple mark. Many people discover that most interruptions come from themselves rather than from others, which matches research on how people switch tasks at work. If an interruption cannot wait, stop the round and start a fresh one afterwards rather than pretending it was a full session."
+      ],
+      [
+        "Take the breaks seriously",
+        "The breaks are part of the method, not a reward you can skip when busy. Stand up, look away from the screen, drink water or stretch, and avoid starting a new task such as checking messages, which tends to stretch the break and pull your attention elsewhere. After about four rounds, take a longer break. Breaks help you return with more attention, and a short planned pause is easier to end than an unplanned one."
+      ],
+      [
+        "What the research shows",
+        "Evidence is encouraging but limited. In a 2023 study with university students, those who took self-regulated breaks studied in longer stretches and reported more fatigue and distraction and lower concentration and motivation than students who took fixed breaks, such as 6 minutes after every 24 minutes of study; task completion was similar. A 2025 study comparing Pomodoro, Flowtime and self-regulated breaks found faster increases in fatigue with fixed Pomodoro breaks, without overall differences in results. Most studies are small and involve students, so treat the technique as a useful structure to test on yourself rather than a proven formula."
       ],
       [
         "An illustrative work session",
-        "Imagine drafting a service-page introduction. Before a focus interval, write the audience, the result to explain and the material available. Afterward, note whether you produced a draft, found missing information or spent time on another task. Take a break, then decide what the next useful action is. This example illustrates a planning practice, not an official certification exercise."
+        "Here is a fictional morning. Tom plans three rounds for a website update and one for email. Round one: rewriting the home page text, two interruptions noted. Round two: the text is finished after 15 minutes, so he uses the rest to proofread. Round three: image updates take longer than planned and need a fourth round. The email round handles 18 messages. In his review he sees that image work took twice his estimate and that most interruptions were his own urge to check messages. Next time he plans more time for images and turns notifications off before starting."
       ],
       [
         "Use the review to change the plan",
-        "Compare the time you expected with what happened. A recurring interruption may suggest a different time of day, a clearer brief or a conversation about availability. If an estimate was too small, change the estimate. The record is useful when it improves the next plan, rather than becoming another set of numbers you feel obliged to maximise."
+        "At the end of the day, compare planned and actual rounds for each task. Over a week, patterns appear: which kinds of work you underestimate, at what time of day you focus best and how many full rounds you realistically manage. That information is valuable for planning and for promising deadlines to clients. If you only ever complete four or five rounds a day, plan for that instead of for eight."
+      ],
+      [
+        "Common mistakes",
+        "A few habits undermine the technique. Working through the breaks because you are in flow feels productive but often leads to fatigue later in the day; if you skip one, take the next one. Using the break to check email or social media pulls your attention into new tasks. Planning too many rounds sets you up to feel behind by lunch. And treating the method as a test you can fail misses the point: the record of rounds and interruptions is there to help you plan better, not to judge you. If a day goes badly, note why and start fresh the next morning."
       ],
       [
         "Adapt with care",
-        "Timed work is one option for organising attention. Different tasks, responsibilities and access needs can require a different approach. Keep breaks and recovery in the plan, and stop using a method if it creates unnecessary strain. Consult the creator's material for the complete technique; this guide is an introductory explanation with an illustrative exercise."
+        "Twenty-five minutes is a starting point, not a rule. Some work, such as writing or programming, may benefit from longer rounds of 45 or 50 minutes; tasks that are hard to start may work better with shorter ones. Change one thing at a time and keep the core: one task per round, a clear end, a real break and a review. If the timer makes you anxious or constantly breaks a productive flow, use it only to start difficult tasks and let yourself continue when work is going well."
       ]
     ],
-    "takeaway": "Try one clearly defined task, record what happened and use that observation to improve the next estimate.",
+    "takeaway": "Plan clear tasks for each round, note interruptions instead of acting on them, take real breaks and use the daily review to learn how long your work really takes.",
     "sources": [
       [
-        "Francesco Cirillo: the technique beyond the timer",
+        "Francesco Cirillo: The Pomodoro Technique was never just a timer",
         "https://www.francescocirillo.com/blog/pomodoro-technique-was-never-just-a-timer/"
+      ],
+      [
+        "Biwer et al. (2023): Comparing Pomodoro breaks and self-regulated breaks (PubMed)",
+        "https://pubmed.ncbi.nlm.nih.gov/36859717/"
+      ],
+      [
+        "Self-regulated, Pomodoro and Flowtime breaks: effects on study experience (2025, PMC)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12292963/"
       ]
     ],
     "slug": "pomodoro-technique",
@@ -742,56 +973,77 @@
     "originalGuid": "https://sakkemoto.com/?p=28612",
     "sectionLinks": [
       {
-        "section": 4,
-        "before": "When the same task keeps overrunning, revisit the ",
+        "section": 6,
+        "before": "For planning the whole day, read ",
         "path": "/time-management-tips-2/",
-        "text": "weekly work-planning approach",
-        "after": " and change the scope or time estimate."
+        "text": "time management for entrepreneurs",
+        "after": "."
       },
       {
-        "section": 5,
-        "before": "Check how the sessions fit alongside other commitments in the ",
+        "section": 8,
+        "before": "To check how many focus hours your week really has, try the ",
         "path": "/tools/weekly-capacity-planner/",
         "text": "weekly capacity planner",
-        "after": ". Keep the assumptions open to review."
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-07"
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 38828,
     "title": "Goal Setting for Entrepreneurs: Define a Useful Result",
-    "description": "Turn a broad business ambition into a bounded goal, a practical next action and a review that distinguishes effort from outcomes.",
+    "description": "Set business goals that lead to action: describe the result, separate it from activity, set a test period and limits, plan with if-then rules, choose one measure and review the goal as well as your effort.",
     "category": "Work smarter",
     "art": "plan",
     "sections": [
       [
         "Describe the change you want to see",
-        "A goal is more useful when someone can understand what would be different if it were achieved. ‘Grow the business’ leaves many choices open. ‘Test whether local cafés need a menu-update service’ creates a question you can investigate. Choose a level of detail that fits the decision you actually need to make."
+        "Many business goals are wishes: grow the business, get more clients, be more consistent. They feel motivating but do not tell you what to do on Monday. A useful goal describes a change you could observe: “five new paying clients for the bookkeeping service by the end of March” or “the online course sells ten copies a month for three months in a row”. If two people could disagree about whether the goal was reached, it needs to be more specific."
       ],
       [
         "Separate the result from the activity",
-        "Writing a service page is an activity. Learning whether the offer is understood is a result you may investigate through responses and conversations. Keeping the two separate helps you notice when you have completed work without answering the original question. It also prevents an outcome outside your control becoming the only measure of effort."
+        "Results depend partly on things you do not control, such as client budgets, seasons or the market. Activities are what you do: sending proposals, publishing articles, calling past clients. Good goal setting links the two. For the goal of five new clients, the activities might be twenty personal emails to past contacts, two helpful posts a week and one networking event a month. Track both. If you complete the activities and the result does not come, that is information about the plan, not about your discipline."
       ],
       [
         "Set boundaries for the test",
-        "Write the time available, the resources you can use and what would make you pause. Include responsibilities that the goal must fit around. A plan based on unlimited evenings or unrecorded expenses is difficult to evaluate honestly. Boundaries can change, but note the change so you understand what was actually tested."
+        "A goal is also a test of a business idea, so give it a period and limits. Decide how long you will try, typically six to twelve weeks for a small business goal, what you will spend in money and hours, and what you will not do. Limits keep one goal from taking over everything else and make the result easier to judge. At the end of the period you can continue, change course or stop, based on what happened."
+      ],
+      [
+        "Plan for the moments that usually go wrong",
+        "Most goals fail not at the start but in ordinary weeks when something else is more urgent. Research on implementation intentions, plans in the form “if situation X occurs, then I will do Y”, found a medium-to-large positive effect on reaching goals across 94 independent tests in a meta-analysis by Peter Gollwitzer and Paschal Sheeran. Use the same idea: “If it is Tuesday at 9, then I send three emails to past clients before opening my inbox.” “If a client asks for extra work, then I send a quote before starting.” Concrete if-then rules make the right action easier to choose under pressure."
       ],
       [
         "A worked planning example",
-        "A hypothetical freelance designer wants to test a new service. The goal is to learn which parts of the offer are unclear. The actions are to prepare a sample, arrange a few relevant conversations and record the questions asked. An example review date can provide a stopping point, without implying that a particular number of conversations proves market demand."
+        "Here is a fictional plan. Lina runs a small illustration studio and wants more corporate clients. Goal: three corporate projects started by the end of April. Activities: update the portfolio with two business examples by mid-February, contact five agencies a week, publish one case study per month. Limits: maximum six hours a week and 200 for portfolio printing. If-then rules: if Monday is full of client work, then agency contacts move to Tuesday morning, not to “later”. Measure: number of conversations started and projects signed, checked every Friday."
+      ],
+      [
+        "Choose fewer goals",
+        "Solo entrepreneurs often set too many goals at once: more clients, a new product, a better website, social media growth and fewer working hours, all this quarter. Each goal needs time and attention, and they compete for the same limited week. Choose one main business goal per period and at most one or two supporting ones. Write the others on a later list rather than deleting them. Finishing one goal well usually moves the business further than making a little progress on five, and it gives you clearer evidence about what works."
       ],
       [
         "Choose a record that answers the question",
-        "If the goal concerns understanding, record confusing terms and questions. If it concerns delivery, record the time and steps involved. Avoid collecting numbers simply because a tool makes them available. Explain what a measure represents, how it was collected and what it leaves out before treating it as evidence for a major decision."
+        "Pick one or two numbers that show whether the plan is working, and record them weekly in the same place. More metrics feel thorough but are rarely read. For a sales goal, track conversations started and offers accepted; for content, track pieces published and sign-ups or enquiries they produced. A simple table or a note in your calendar is enough. The point is to notice early whether you are on track, not to produce a report."
+      ],
+      [
+        "Share the goal with someone",
+        "Telling a peer, mentor or accountability partner about your goal and checking in briefly each week can help you keep going, especially when working alone. Choose someone who will ask about the activities and the evidence, not just cheer you on. Agree on a short format, such as three lines every Friday: what I did, what happened, what I will do next week. The value is not in the pressure but in having to put your progress into words, which often reveals a wrong assumption sooner than working on your own would."
       ],
       [
         "Review the goal, not only yourself",
-        "At the review, ask what you learned, what remains uncertain and whether the original question still matters. You may continue, narrow the scope or stop. Write one next action that follows from the evidence available. A planning framework can organise these choices, but it cannot guarantee revenue or make uncertainty disappear."
+        "At the midpoint and the end of the test period, ask three questions. Did I do the planned activities? Did they produce the expected result? If not, which assumption was wrong: the target group, the offer, the price, the channel or the time I had? Adjust the plan accordingly. Sometimes the right outcome is a different goal altogether. Reviewing this way keeps goal setting practical and kind: the aim is to learn how your business works, not to judge your character."
       ]
     ],
-    "takeaway": "Write the question, the observable result, the boundaries and the review date in one short note.",
-    "sources": [],
+    "takeaway": "Write a result you could observe, link it to weekly activities, set a test period and limits, add if-then rules for busy weeks and review the plan as well as the effort.",
+    "sources": [
+      [
+        "Gollwitzer and Sheeran (2006): Implementation intentions and goal achievement, a meta-analysis",
+        "https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f"
+      ],
+      [
+        "National Cancer Institute: Implementation intentions (research construct overview)",
+        "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions"
+      ]
+    ],
     "slug": "goal-setting-for-entrepreneurs",
     "originalDate": "2024-04-05",
     "focusKeyphrase": "goal setting for entrepreneurs",
@@ -799,13 +1051,27 @@
     "sectionLinks": [
       {
         "section": 4,
-        "before": "For a practical way to record what became easier after practice, see the ",
+        "before": "Keep building the skills your goals need with ",
         "path": "/continuous-learning-for-entrepreneurs/",
-        "text": "continuous learning guide",
-        "after": " and its distinction between finishing material and using a skill."
+        "text": "continuous learning for entrepreneurs",
+        "after": "."
+      },
+      {
+        "section": 2,
+        "before": "To see whether a goal fits your week, try the ",
+        "path": "/tools/weekly-capacity-planner/",
+        "text": "weekly capacity planner",
+        "after": "."
+      },
+      {
+        "section": 8,
+        "before": "For turning goals into a daily plan, read ",
+        "path": "/time-management-tips-2/",
+        "text": "time management for entrepreneurs",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-06",
+    "modifiedDate": "2026-12-12",
     "seoTitle": "Goal Setting for Entrepreneurs: A Useful Result"
   },
   {
@@ -1071,37 +1337,79 @@
     "id": 41642,
     "slug": "save-money-on-groceries",
     "title": "How to Save Money on Groceries: Compare What You Will Use",
-    "description": "Compare unit costs, usable quantities and the whole shopping basket with a worked example. A practical grocery-planning exercise without promised savings.",
+    "description": "Save money on groceries by planning around what you will actually eat: check what you have, plan meals, compare unit prices correctly, reduce food waste and review one receipt at a time.",
     "category": "Money essentials",
     "art": "compare",
     "originalDate": "2024-09-05",
     "focusKeyphrase": "how to save money on groceries",
     "sections": [
       [
+        "Waste is often the biggest leak",
+        "The cheapest food is the food you do not throw away. In the United States, the Department of Agriculture estimates that between 30 and 40 percent of the food supply is wasted, and that the average family of four loses about 1,500 dollars a year to food that is bought but not eaten. Figures differ by country, but the pattern is common everywhere. That is why this guide starts with using what you buy, not with chasing discounts. A bargain that ends up in the bin is not a saving."
+      ],
+      [
         "Start with the food you already have",
-        "Before making a shopping list, choose a few meals you expect to prepare and check the ingredients already available. Note quantities, storage space and what needs using first. This is a planning exercise, not a prescribed diet. Allergies, dietary requirements and access needs take priority over a cheaper label. A useful list reflects what your household can actually prepare and eat, rather than an ideal week that rarely happens."
+        "Before making a shopping list, check the fridge, freezer and cupboards. Note what needs using first, such as vegetables close to their best, opened packs and leftovers, and plan meals around those. Keep a simple inventory on the fridge door or in your phone for things you tend to forget. This takes five minutes and prevents buying a second jar of something you already have, which is one of the most common sources of waste."
+      ],
+      [
+        "Plan a few meals, not a perfect week",
+        "You do not need a detailed menu for every day. Plan three to five main meals for the week, leaving room for leftovers, eating out or evenings when you are too tired to cook. Choose recipes that share ingredients, so a bunch of herbs or a pack of mince is used across two meals instead of half of it spoiling. Write the shopping list from those meals and stick to it as a default, not a strict rule."
       ],
       [
         "Compare like with like",
-        "Here is an invented price comparison. A 500-gram pack costs 2.40 units and a 750-gram pack costs 3.30. Dividing each price by its weight gives 4.80 and 4.40 per kilogram respectively. The larger pack has the lower unit cost, but it also requires more money at checkout. Use the same unit and comparable products; a price per litre cannot be compared directly with a price per kilogram."
+        "Shelf prices can mislead. Use the unit price, the price per kilogram or litre, which many shops show on the label. Here is an invented comparison: a 500-gram pack costs 2.40 and a 750-gram pack costs 3.30. That is 4.80 and 4.40 per kilogram. The larger pack has the lower unit price. Check unit prices especially for multi-packs and promotions, which are not always cheaper per unit than the regular product."
       ],
       [
         "Include the quantity you can use",
-        "Suppose you can use only 500 grams before the larger pack spoils, and cannot safely store the remainder. In that example, paying 3.30 for the usable amount costs more than the smaller 2.40 pack. A lower shelf unit price is therefore only part of the decision. Check storage instructions and realistic portions. Buying more is not automatically a saving, especially when money or suitable storage is limited."
+        "A lower unit price only saves money if you use the whole pack. Suppose in the example above you can only use 500 grams before the larger pack spoils, and you cannot freeze the rest. Then you pay 3.30 for the amount you use, more than the 2.40 small pack. Buy larger packs for things that keep, such as rice, pasta, tins or frozen vegetables, or for food you can portion and freeze. For fresh food, buy what you will eat."
       ],
       [
         "Compare the basket, not one promotion",
-        "Imagine a usual basket costs 30 units at a nearby shop. An alternative saves 2 on one item but adds 3 in travel costs. The combined purchase and travel total would be 31, assuming everything else stays equal. Include extra trips and delivery charges where relevant. A promotion can still suit the plan, but record what changed rather than treating every discounted item as a reduction in total spending."
+        "Switching shops or chasing offers can cost more than it saves. Imagine your usual basket costs 30 at a nearby shop. Another shop saves 2 on one item but adds 3 in travel costs and twenty minutes. The total is 31, plus your time. Compare the whole basket and include travel. Own-brand products are often worth trying for staples; if you do not like one, switch back. Shopping with a list and not hungry also helps more than most coupons."
+      ],
+      [
+        "Store and use food well",
+        "Good storage makes food last longer. Keep the fridge cold, store fruit and vegetables as recommended, freeze bread, leftovers and meat you will not use in time, and label containers with the date. Understand date labels: in many countries “use by” is about safety and should be followed, while “best before” is about quality, and food is often fine after that date if stored correctly. Plan a leftovers meal each week to use what is left."
+      ],
+      [
+        "A worked weekly example",
+        "Here is a fictional week for two people. They check the fridge and find spinach, half a block of cheese and eggs. They plan four dinners: a spinach and cheese omelette, a pasta bake, a curry made in a double batch and the curry leftovers. The shopping list has fourteen items and comes to 48, compared with their usual unplanned shop of around 65. Nothing is thrown away at the end of the week. The savings come from planning and using food, not from extreme couponing."
       ],
       [
         "Review one ordinary shop",
-        "Keep one receipt and compare it with the list. Mark an item already at home, an unexpected substitution and anything left unused. Choose one adjustment for the next shop, such as checking cupboard quantities or comparing a frequently purchased pack size. The goal is useful information about your own basket. This exercise cannot promise a particular saving, and it does not assume that every household has cheaper alternatives available."
+        "Keep one receipt and compare it with your list and what you actually used by the end of the week. Mark items you already had at home, unplanned extras and anything thrown away. Choose one change for the next shop, such as checking the cupboard before writing the list or switching one staple to own-brand. Repeating this small review for a few weeks shows where your money really goes and which changes are worth keeping."
       ]
     ],
-    "takeaway": "Compare two sizes of one regularly used product, then check whether the larger quantity would actually be used.",
-    "sources": [],
+    "takeaway": "Shop from what you have and a few planned meals, compare unit prices for the amount you will actually use, store food well and review one receipt a week.",
+    "sources": [
+      [
+        "U.S. Department of Agriculture: Food loss and waste",
+        "https://www.usda.gov/about-food/food-safety/food-loss-and-waste"
+      ],
+      [
+        "USDA: Food loss and waste (household cost)",
+        "https://usda.gov/foodlossandwaste"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=41642",
-    "seoTitle": "How to Save Money on Groceries"
+    "seoTitle": "How to Save Money on Groceries",
+    "sectionLinks": [
+      {
+        "section": 8,
+        "before": "To see how food fits into your whole month, use the ",
+        "path": "/tools/#budget-planner",
+        "text": "monthly budget planner",
+        "after": "."
+      },
+      {
+        "section": 2,
+        "before": "For a weekly routine that includes food spending, read ",
+        "path": "/financial-freedom-habits/",
+        "text": "a weekly money review",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 41627,
@@ -1192,7 +1500,7 @@
     "id": 26564,
     "slug": "long-term-financial-goals",
     "title": "Long-Term Financial Goals: Turn an Ambition into a Planning Question",
-    "description": "Separate a future goal into purpose, cost estimates, timing and assumptions. Includes an illustrative no-return planning calculation.",
+    "description": "Turn a long-term financial ambition into a plan: describe the purpose, estimate the cost with sources, calculate the monthly amount, consider where the money is held and review the assumptions every year.",
     "category": "Money essentials",
     "art": "plan",
     "originalDate": "2023-07-07",
@@ -1200,35 +1508,88 @@
     "sections": [
       [
         "Describe the future use",
-        "A long-term financial goal should say more than “be better with money.” Describe what the money would make possible, who is involved and the approximate time horizon. For example, “replace essential work equipment in three years” gives you a planning question. Keep several goals separate so their deadlines and assumptions remain visible. This exercise does not assess whether a particular goal is financially suitable or achievable for you."
+        "A long-term goal is anything more than a year or two away: a home deposit, a career change, a child’s education, replacing a car, retiring earlier. Ambitions such as “be financially free” are motivating but hard to plan. Describe what the money would make possible, who is involved and roughly when: “a 20,000 deposit for a flat in about five years” or “six months of living costs to change careers within three years”. A clear description makes every later step easier."
       ],
       [
         "Separate known costs from estimates",
-        "For an equipment goal, a written quotation may provide one cost, while delivery, installation or future prices remain uncertain. Give every figure a source and a date. A price observed today is not a promise about a purchase years away. Rather than adding an unexplained buffer, describe what the estimate includes and what still needs checking. Update the estimate when you obtain better information."
+        "Give each figure a source and a date. A quote, a published price or a current fee is evidence; a figure from memory is an estimate. For goals years away, prices will change, so note which figures are most uncertain. Where possible, add a range instead of a single number: for example, a deposit of 18,000 to 22,000 depending on location. This makes the plan honest and shows which assumptions matter most."
       ],
       [
         "Work through a simple timeline",
-        "Imagine a goal currently estimated at 1,800 units, with 300 already reserved and 30 months available. The remaining 1,500 divided by 30 is 50 per month, assuming no withdrawals, fees, price changes or earnings. If the estimate rises to 2,100, the remaining amount becomes 1,800 and the same calculation gives 60. The comparison shows how an assumption changes the plan; it does not forecast a real outcome."
+        "Here is a fictional example. A goal is estimated at 1,800, with 300 already reserved and 30 months available. The remaining 1,500 divided by 30 is 50 a month, assuming no withdrawals, fees, price changes or earnings. If the estimate rises to 2,100, the monthly amount becomes 60, or the date moves. Doing this arithmetic early shows whether a goal fits your budget now, or needs a different date, a smaller target or a bigger contribution."
+      ],
+      [
+        "Decide where the money is held",
+        "Where you keep money for a long-term goal changes the result. Savings accounts are stable but may grow more slowly than prices. Investments can grow more over long periods but can also fall in value, which matters if you need the money on a fixed date. A common approach is to take more risk only for goals that are many years away and move money to safer places as the date approaches. These are personal decisions; check official guidance in your country or speak to a regulated adviser before investing."
+      ],
+      [
+        "Watch the costs that compound",
+        "Fees look small but add up over many years. The US Securities and Exchange Commission’s investor site shows an example of 100,000 invested for 20 years at a 4% yearly return: with a 0.25% yearly fee it grows to about 208,000, with a 1% fee to about 179,000, nearly 30,000 less. Whatever you choose, compare total yearly costs, not just headline returns, and ask what each fee pays for."
       ],
       [
         "Make competing goals visible",
-        "Suppose another known expense is due much sooner. Listing both goals in the same plan reveals that they depend on the same available money. Do not allocate one unassigned balance to both purposes. Discuss shared goals with the people concerned and write down what is agreed. If the proposed contribution does not fit, the options to examine may include the scope, timing and available resources, rather than assuming a higher return will close the gap."
+        "Most people have several goals at once: an emergency buffer, debt repayment, a holiday, a deposit, retirement. List them together with their amounts and dates, so the same money is not mentally assigned to two purposes. Decide an order. Many people build a basic emergency buffer and pay off expensive debt before saving heavily for long-term goals, because both protect the long-term plan from being interrupted. Discuss shared goals with the people involved."
       ],
       [
-        "Review the assumptions, not just the balance",
-        "At each review, check the goal’s purpose, current cost evidence and remaining time. Record why anything changed. Product choices, investments, tax treatment and borrowing introduce questions beyond this introductory worksheet and may require qualified local guidance. Keep this exercise focused on describing the decision and its uncertainties. Progress can include discovering that a goal needs changing, rather than continuing toward an outdated target simply because it was written down."
+        "Account for inflation",
+        "Prices usually rise over time, so a goal that costs 20,000 today may cost more when you reach it. For goals several years away, it helps to increase your estimate each year in line with general price rises, or to review the estimate annually against current prices. This is one reason why money for long-term goals is sometimes invested rather than only saved, and one reason to revisit the target regularly rather than setting it once."
+      ],
+      [
+        "Automate and protect the plan",
+        "Set up a standing transfer for each long-term goal just after payday, into an account or investment kept separate from everyday money. Give each one a name that reminds you of its purpose. Decide in advance what would justify using the money early, so a tempting offer or a stressful month does not quietly empty a goal that took years to build."
+      ],
+      [
+        "A worked example with two goals",
+        "Here is a fictional household. They want a 6,000 emergency buffer within two years and a 15,000 home deposit within five years, and can put 400 a month towards both. The buffer needs 250 a month for 24 months, leaving 150 for the deposit. After the buffer is complete, the full 400 goes to the deposit. After five years the deposit fund holds about 3,600 + 14,400 = 18,000 before any interest, more than the target. Writing both goals down shows the order works without either one being forgotten."
+      ],
+      [
+        "Review the assumptions every year",
+        "Once a year, check each goal: is the purpose still right, has the cost estimate changed, is the date still realistic and are contributions on track? Record why anything changed. Life events, such as a new job, a move or a child, are good moments for an extra review. Adjusting a long-term plan is normal; abandoning it because one year went differently is what to avoid."
       ]
     ],
-    "takeaway": "Choose one future expense and list its estimated cost, evidence date, amount reserved and next review point.",
-    "sources": [],
+    "takeaway": "Describe the purpose and date, give each cost a source, calculate the monthly amount, keep fees and risk in view, automate the transfer and review the assumptions yearly.",
+    "sources": [
+      [
+        "Investor.gov (SEC): Understanding fees",
+        "https://www.investor.gov/introduction-investing/getting-started/understanding-fees"
+      ],
+      [
+        "Consumer Financial Protection Bureau: My new money goal worksheet (PDF)",
+        "https://files.consumerfinance.gov/f/documents/cfpb_my-new-money-goal-planning_worksheet.pdf"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=26564",
-    "seoTitle": "Long-Term Financial Goals: A Planning Guide"
+    "seoTitle": "Long-Term Financial Goals: A Planning Guide",
+    "sectionLinks": [
+      {
+        "section": 2,
+        "before": "Check your own figures with the free ",
+        "path": "/tools/#savings-milestone",
+        "text": "savings milestone calculator",
+        "after": ". It assumes no interest or investment return."
+      },
+      {
+        "section": 5,
+        "before": "For the first goal in the list, read ",
+        "path": "/emergency-fund-importance-start/",
+        "text": "how to start an emergency fund",
+        "after": "."
+      },
+      {
+        "section": 4,
+        "before": "For contributions, costs and patience over decades, see ",
+        "path": "/slow-wealth-strategy/",
+        "text": "slow wealth building",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 38891,
     "slug": "spending-habits-psychology-of-spending-control",
     "title": "How to Identify Spending Triggers without Judging Yourself",
-    "description": "Use a short observation log to distinguish the situation, purchase and result. An original exercise for understanding optional spending decisions.",
+    "description": "Find the situations that lead to spending you later regret, using a simple observation log, practical tests such as a waiting list, and changes to your environment, without shame or strict rules.",
     "category": "Money essentials",
     "art": "compare",
     "originalDate": "2024-03-29",
@@ -1236,29 +1597,78 @@
     "sections": [
       [
         "Observe a decision before labelling it",
-        "A spending trigger is a useful everyday description for something that prompts a purchase; this guide does not diagnose behaviour or explain an individual’s psychology. Start with one optional buying decision you can remember clearly. Record what you were doing, what information you saw and what you expected the purchase to help with. Describe the event in neutral language instead of turning it into a judgement about your character."
+        "A spending trigger is simply a situation that makes a purchase more likely: a stressful day, a sale notification, scrolling late at night, shopping with certain friends, payday. Everyone has them, and not every triggered purchase is a problem. This guide is not about diagnosing behaviour or explaining anyone’s psychology. It is a practical way to notice patterns in your own spending, so you can decide which ones you want to change. Start with one recent purchase you remember clearly and think you would not repeat."
       ],
       [
         "Use a small observation log",
-        "Try four columns: situation, intended benefit, decision and later observation. An illustrative entry could read: “Saw a limited-time desk organiser advert after a busy afternoon; expected a tidier workspace; placed it in the basket; later noticed an unused box already did the job.” The example is invented. The useful detail is the gap between the expected benefit and what was already available, not a claim that advertisements explain all purchases."
+        "For two to four weeks, note optional purchases in four columns: the situation (time, place, mood, what you were doing), what you hoped the purchase would do, the decision and, a few days later, how you feel about it. A fictional entry: “Tuesday 22:30, tired after a long day, saw an advert for a desk organiser; hoped for a tidier workspace; bought it for 34; a week later, still in the box.” Do not change anything yet. The aim is to collect honest examples, not to be perfect."
+      ],
+      [
+        "Look for patterns, not one-offs",
+        "After a few weeks, read the log and look for repetition. Do regretted purchases cluster at certain times, such as late evenings or the days after payday? In certain apps or shops? After certain feelings, such as boredom, stress or celebration? With certain people? Mark the two or three patterns that appear most often or cost the most. Often one or two situations explain most of the spending you would like to change, which makes the problem far more manageable than “I spend too much”."
       ],
       [
         "Distinguish a prompt from a need",
-        "A reminder can draw attention to a genuine need. Seeing an offer for replacement shoes may be relevant if an existing pair is worn out. The question is what evidence supports this particular purchase, at this time and price. Write a brief answer before deciding. Do not apply an optional-shopping exercise to necessary food, healthcare or urgent responsibilities, and do not use it to judge another person’s needs."
+        "A reminder can point to a genuine need: an advert for running shoes may be relevant if your current pair is worn out. The useful question is what evidence supports this purchase, at this time and price. Is the need current or imagined? Would you buy it at full price? Do you already own something that does the job? Asking these questions turns an automatic decision into a conscious one, without forbidding anything."
       ],
       [
-        "Test one change you can evaluate",
-        "If repeated browsing leads to purchases you later regret, one possible experiment is to keep a written list of wanted items and review it at a chosen time. Record what you expected the change to do and whether it was practical. This is a personal observation exercise, not a proven treatment or a guaranteed saving method. Keep access needs and essential reminders intact when changing notifications or shopping routines."
+        "Test a waiting list",
+        "One of the simplest experiments is a waiting list. When you want something that is not essential, write it down with the price and the date, and wait a set period, for example 48 hours for small items and 30 days for larger ones. When the time is up, decide again. Many people find that a large share of the list no longer appeals, while the things they still want are bought with more confidence. Record the results in your log so you can see whether the experiment helps you."
       ],
       [
-        "Know when a worksheet is insufficient",
-        "After a few observations, look for a specific recurring situation rather than inventing a broad explanation. A difficult money situation may involve income, prices, caring responsibilities or distress that cannot be solved by shopping habits. If spending feels out of control or causes significant distress, consider appropriate qualified support. The purpose of this log is to make a decision clearer, not to replace financial or mental-health help."
+        "Change the environment",
+        "It is often easier to change your surroundings than to rely on willpower. Unsubscribe from shop newsletters, turn off sale notifications, remove saved card details from shopping sites, delete apps you browse out of habit, and use a list in the supermarket. If late-night scrolling is a pattern, put the phone out of reach after a certain time. Each change adds a small pause between the urge and the purchase, which is often all that is needed."
+      ],
+      [
+        "Plan for what the purchase was meant to do",
+        "Look at the second column of your log: what you hoped the purchase would do. If shopping is a way to relax after work, a reward or a way to feel in control, it helps to plan other ways to meet that need, such as a walk, a call with a friend or a cheaper treat you budget for on purpose. A realistic personal spending budget is part of this: money you can spend without guilt makes the rest of the plan easier to keep."
+      ],
+      [
+        "Review progress without perfectionism",
+        "After a month, compare the new log with the first one. Are there fewer regretted purchases? Is the waiting list helping, or are you simply buying later? Keep what works and drop what does not. Expect setbacks: a stressful week or a big sale can bring old habits back. One impulsive purchase does not cancel a month of progress. The goal is fewer purchases you regret, not zero spending on things you enjoy."
+      ],
+      [
+        "Know when a worksheet is not enough",
+        "Some spending patterns are linked to serious financial pressure, distress or compulsive behaviour that a log and a waiting list cannot solve. If you feel unable to stop despite wanting to, if spending is causing debt you cannot manage, or if it is tied to low mood or anxiety, talk to someone you trust and seek professional support, such as a doctor, a counselling service or a free debt advice service. Asking for help is a practical step, not a sign of failure."
       ]
     ],
-    "takeaway": "Write one neutral observation about a recent optional purchase: what prompted it, what you expected and what happened.",
-    "sources": [],
+    "takeaway": "Log regretted purchases for a few weeks, find the two or three situations behind most of them, test a waiting list and change your environment before relying on willpower.",
+    "sources": [
+      [
+        "Consumer Financial Protection Bureau: Consumer tips for managing spending (PDF)",
+        "https://files.consumerfinance.gov/f/documents/201702_cfpb_Consumer-Tips-on-Managing-Spending.pdf"
+      ],
+      [
+        "Consumer Financial Protection Bureau: Spending tracker (PDF)",
+        "https://files.consumerfinance.gov/f/documents/cfpb_spending-tracker_tool_2021-08.pdf"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=38891",
-    "seoTitle": "How to Spot Your Spending Triggers"
+    "seoTitle": "How to Spot Your Spending Triggers",
+    "sectionLinks": [
+      {
+        "section": 5,
+        "before": "Recurring charges are part of the picture too. The ",
+        "path": "/tools/subscription-cost-calculator/",
+        "text": "subscription cost checker",
+        "after": " shows what they add up to per year."
+      },
+      {
+        "section": 6,
+        "before": "For a plan that makes your priorities visible, read ",
+        "path": "/mindful-spending-plan/",
+        "text": "a mindful spending plan",
+        "after": "."
+      },
+      {
+        "section": 2,
+        "before": "To see the patterns in numbers, try the ",
+        "path": "/tools/#budget-planner",
+        "text": "monthly budget planner",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 41647,
@@ -1396,7 +1806,7 @@
     "id": 42716,
     "slug": "financial-freedom-for-families-2024",
     "title": "Family Budget Planning: One Shared Picture, Clear Responsibilities",
-    "description": "Build a household planning conversation around shared costs, dates and decisions while keeping personal privacy and safety in view.",
+    "description": "Plan a family budget together: agree what the shared plan covers, keep one cost list, assign clear responsibilities, involve children in age-appropriate ways and handle unequal contributions fairly.",
     "category": "Money essentials",
     "art": "plan",
     "originalDate": "2024-11-02",
@@ -1404,81 +1814,169 @@
     "sections": [
       [
         "Agree what the shared plan covers",
-        "A family budget can become confusing when people assume it includes different things. Start by listing the costs being discussed: housing, food, transport, care or another agreed responsibility. State which period the plan covers and who needs to be involved. Shared planning does not mean everyone must disclose every personal transaction or surrender control of an account. Only include information needed for the decision, with appropriate consent."
+        "Family budgets get confusing when each person assumes it covers different things. Start by agreeing which costs are shared, such as housing, energy, food, childcare, transport and insurance, and which remain personal. Decide the period, usually a month, and the currency. Write it down in two or three sentences at the top of the plan. This small agreement prevents many arguments later, because everyone is talking about the same budget."
+      ],
+      [
+        "Choose a way to combine money",
+        "Couples and families organise money in different ways. Some pool all income in one joint account. Others keep separate accounts and each pays a share into a joint account for shared costs. Some split shared costs equally; others in proportion to income. There is no single right model. What matters is that everyone understands and agrees with it, and that each adult keeps some money they can spend without needing to explain it."
       ],
       [
         "Use one cost list, not competing totals",
-        "Imagine two adults both include the same 80-unit utility bill in separate household summaries. Adding their summaries would count 160 for a cost of 80. Give shared costs one agreed entry and, if useful, a separate note about who pays which part. Keep a household expense distinct from a transfer between the people involved. This invented bookkeeping example does not prescribe how a particular family should divide responsibilities."
+        "Keep one shared list of household costs. Imagine two adults each include the same 80 utility bill in their own summary: adding the summaries counts 160 for a cost of 80. Give each shared cost one entry with its amount, due date and how it is paid. A shared spreadsheet, a notebook on the kitchen table or a simple app all work, as long as there is one version everyone looks at."
       ],
       [
         "Add dates and a named responsibility",
-        "For each shared bill, record the amount or estimate, due date and who has agreed to check it. “Someone will deal with it” leaves the next action unclear. If a bill changes, note who will update the shared record. A planning document does not provide authority to access another person’s account or make a payment. Keep passwords and financial identifiers out of a shared worksheet or group conversation."
+        "For each bill, record who checks it and who pays it. “Someone will deal with it” usually means nobody does. Split tasks in a way that suits your household, for example one person checks energy and insurance renewals and another handles school costs and subscriptions. Agree who updates the shared list when a bill changes. Clear responsibilities reduce mental load and stop bills from being forgotten or paid twice."
       ],
       [
-        "Discuss one trade-off at a time",
-        "Suppose an illustrative household needs 120 units for a planned school-related expense in four months. With nothing yet reserved, that is 30 per month under a no-return assumption. Place that allocation beside existing costs rather than treating it as free money. Discuss which assumptions can change and whether the plan is realistic. Children can participate in age-appropriate planning without being made responsible for adult financial problems or pressured to disclose private information."
+        "Plan for children’s costs",
+        "Children bring regular costs, such as food, clothes and childcare, and irregular ones, such as school trips, birthdays, sports equipment and growth spurts. List the irregular costs you can foresee for the year and divide them over the months. A fictional example: a 120 school expense in four months means 30 a month, set aside now rather than found at the last minute. Review the list at the start of each school year."
+      ],
+      [
+        "Involve children in age-appropriate ways",
+        "Children learn about money largely by watching the adults around them. The US Consumer Financial Protection Bureau notes that most people get their money habits and skills from their parents and caregivers, and its Money as You Grow resources suggest age-appropriate activities, from waiting and saving with young children to budgeting and earning with teenagers. You do not need to share every worry, but explaining choices, such as why you compare prices or save for a holiday, teaches more than any lecture. Pocket money can be a practical way for children to practise decisions with real money."
+      ],
+      [
+        "Hold a short monthly family money meeting",
+        "Once a month, sit down for fifteen or twenty minutes. Look at last month’s spending against the plan, upcoming costs and any shared goals, such as a holiday or a new appliance. Keep it practical and calm: one or two decisions per meeting is enough. Rotating who leads it can help everyone feel involved. If emotions run high, pause and come back to it; money conversations go better when nobody feels ambushed."
+      ],
+      [
+        "Prepare for changes together",
+        "Family finances change with new jobs, a new baby, illness, separation or caring for older relatives. Talk early about how the household would cope with a drop in income, and build a shared emergency buffer. Check that both adults know where important documents and accounts are, and how bills are paid, so either one could manage if needed. These conversations are easier in calm times than in a crisis."
       ],
       [
         "Make room for unequal circumstances",
-        "People may contribute different amounts of money, time or care. The worksheet cannot decide what is fair, and a shared budget should not be used to control or intimidate someone. If discussing finances creates a safety concern, seek suitable confidential local support rather than insisting on a joint meeting. For an ordinary review, choose one upcoming decision, check the evidence together and record the agreement and next review date."
+        "Adults in a household often contribute differently: more money, more unpaid care, more time on household tasks. A fair plan considers all of these, not only income. Discuss openly what feels fair to each person and revisit it when circumstances change, for example after a new job, a birth or one partner reducing hours. A shared budget should never be used to control or intimidate someone. If discussing money feels unsafe, or one person controls all access to money, seek confidential support from a trusted organisation."
       ]
     ],
-    "takeaway": "Choose one shared expense and agree its amount, date, responsible person and the information actually needed.",
-    "sources": [],
+    "takeaway": "Agree what is shared and how money is combined, keep one cost list with named responsibilities, plan children’s irregular costs and meet monthly for a short, calm review.",
+    "sources": [
+      [
+        "Consumer Financial Protection Bureau: Money as You Grow",
+        "https://consumerfinance.gov/consumer-tools/money-as-you-grow"
+      ],
+      [
+        "CFPB Money as You Grow: Money milestones for school-age children and preteens",
+        "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/school-age-children-preteens/money-milestones/"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=42716",
-    "seoTitle": "Family Budget Planning: Build One Shared Plan"
+    "seoTitle": "Family Budget Planning: Build One Shared Plan",
+    "sectionLinks": [
+      {
+        "section": 2,
+        "before": "Enter your shared costs in the free ",
+        "path": "/tools/#budget-planner",
+        "text": "monthly budget planner",
+        "after": " to see what is left each month."
+      },
+      {
+        "section": 4,
+        "before": "Calculate the monthly amount for a planned cost with the ",
+        "path": "/tools/#savings-milestone",
+        "text": "savings milestone calculator",
+        "after": "."
+      },
+      {
+        "section": 6,
+        "before": "For a quick weekly version, see ",
+        "path": "/financial-freedom-habits/",
+        "text": "a weekly money review",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 41249,
     "slug": "digital-budgeting",
     "title": "How to Make a Digital Budget without Connecting Your Bank",
-    "description": "Create a simple spreadsheet with clear categories, a reconciliation check and a useful export. No app subscription or bank connection required.",
+    "description": "Build a simple digital budget in a spreadsheet, without connecting your bank: set up income, plan and transactions sheets, use clear rules for refunds and transfers, check totals and keep your data safe.",
     "category": "Money essentials",
     "art": "build",
     "originalDate": "2024-07-28",
     "focusKeyphrase": "how to make a digital budget",
     "sections": [
       [
+        "Why a spreadsheet can be enough",
+        "Budgeting apps can be convenient, but many ask for access to your bank account, show advertising or charge a subscription. A spreadsheet in a program you already use, such as Excel, LibreOffice or Google Sheets, does the same core job: it shows what comes in, what goes out and what is left. You keep control of your data, you can adapt it to your situation and it costs nothing. The trade-off is that you enter or import transactions yourself, which is also the moment you actually look at them."
+      ],
+      [
         "Choose a small structure you understand",
-        "A digital budget can be a spreadsheet rather than a specialised financial app. Create separate areas for planned income, planned costs and actual transactions. Put the month and currency at the top. Keep instructions short enough that you can understand the file again later. The aim is a transparent calculation, not a complex dashboard. You can practise with invented numbers before entering any real information."
+        "Start with three areas, either on one sheet or three tabs. Plan: expected income and planned spending per category for the month. Transactions: every actual payment and receipt. Summary: per category, planned versus actual and the difference. Put the month and currency at the top. Use eight to twelve categories at most; you can split them later if needed. A structure you understand at a glance will be used. A complex template you copied from someone else usually will not."
       ],
       [
         "Keep entries separate from totals",
-        "For a transaction sheet, use date, description, category and amount columns. Enter one transaction per row and keep a clear convention for refunds or negative amounts. Put calculations in a summary area rather than typing a replacement total into the transaction list. If you import a file, first check its date format and decimal separator. A value that looks correct on screen may have been imported as text rather than a number."
+        "On the transactions sheet, use one row per transaction with date, description, category and amount. Never type a total over a formula; let the summary calculate it, for example with SUMIF per category. Use a drop-down list for categories so spelling stays consistent. Decide how to record money going out and coming in, for example negative and positive amounts or two separate columns, and write that rule at the top of the sheet."
       ],
       [
-        "Build a tiny reconciliation example",
-        "Imagine three costs of 12.50, 8.00 and 4.50 units. Their total is 25.00. Add a confirmed 5.00 refund using the convention chosen for the sheet: net spending becomes 20.00. Compare the calculated result with that manual example before using a larger file. Then deliberately change one amount and check that the summary updates. This simple exercise can reveal a missing row or a formula that covers the wrong range."
+        "Handle refunds, transfers and cards",
+        "Three situations cause most spreadsheet errors. A refund is recorded as its own line linked to the original purchase. A transfer between your own accounts gets a category of its own, such as Transfer, and is excluded from spending and income totals. A credit card payment is not new spending; the purchases on the card are. Write these rules down and apply them every month."
       ],
       [
-        "Protect access and keep an export",
-        "Choose where the file will be stored and who, if anyone, can access it. Do not include account passwords or identity documents. Before sharing, create a copy containing only the information required. Cloud storage and budgeting providers have their own security and privacy practices; review the actual service rather than assuming a spreadsheet is automatically private. Keep a readable export and check that you can open it with the tools available to you."
+        "Build a tiny check before trusting the totals",
+        "Before relying on your formulas, test them with numbers you can calculate in your head. Imagine three costs of 12.50, 8.00 and 4.50: the total is 25.00. Add a 5.00 refund with your chosen convention and the net should be 20.00. If the summary shows something else, fix the formula before entering a real month. Each month, also compare the ending balance in your sheet with your bank balance; a difference points to a missing or duplicated entry."
+      ],
+      [
+        "Importing transactions safely",
+        "Most banks let you download transactions as a CSV file, which you can paste into your sheet instead of typing every line. Download directly from the bank’s own website or app, not from a link in an email. Before pasting, remove columns you do not need, such as full account numbers. Check for duplicates when an import overlaps a previous one. Importing saves time, but still read the transactions as you categorise them; that is where you notice mistakes and patterns."
+      ],
+      [
+        "Protect access and keep a backup",
+        "A budget file contains personal information. Store it in a place protected with a strong password and two-step verification if it is online. Never put account passwords, PINs or copies of identity documents in the sheet. If you share it with a partner, share only that file and decide who can edit. Make a backup copy at the end of each month, so one mistake or a lost device does not erase your history."
+      ],
+      [
+        "A simple monthly routine",
+        "At the start of each month, copy last month’s sheet, clear the transactions and adjust the plan for known changes, such as a yearly renewal or a birthday. During the month, add transactions once or twice a week. At the end, compare plan and actual per category, write one sentence about the biggest difference and adjust next month’s plan. This routine keeps the sheet useful without turning it into a second job."
       ],
       [
         "Review the method when it grows",
-        "After a month, check for duplicated imports, uncategorised entries and transfers counted as new income. Write down any correction so the rule remains consistent. If the workbook becomes difficult to maintain, simplify it before adding charts or extra automation. This guide proposes an original practice file, not a verified financial software product. A digital format can organise records, but it cannot establish that an incomplete budget is accurate or affordable."
+        "After a month or two, look at what works and what does not. Are there categories you never use, or one huge “other” category? Do transfers sometimes end up counted as income? Is updating the sheet taking too long? Simplify before adding features. A budget sheet is a tool, not a hobby; if it takes more than fifteen minutes a week to keep up, it is probably doing too much."
       ]
     ],
-    "takeaway": "Test a four-row file with three expenses and one refund, and verify its total by hand.",
-    "sources": [],
+    "takeaway": "Use three areas (plan, transactions, summary), keep entries separate from formulas, write rules for refunds and transfers, test the totals and back the file up monthly.",
+    "sources": [
+      [
+        "Consumer Financial Protection Bureau: Spending tracker (PDF)",
+        "https://files.consumerfinance.gov/f/documents/cfpb_spending-tracker_tool_2021-08.pdf"
+      ],
+      [
+        "Consumer Financial Protection Bureau: Budgeting, how to create a budget and stick with it",
+        "https://www.consumerfinance.gov/about-us/blog/budgeting-how-to-create-a-budget-and-stick-with-it"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=41249",
     "sectionLinks": [
       {
-        "section": 0,
-        "before": "For a simple starting file, download the ",
+        "section": 1,
+        "before": "Start from a blank template: download the ",
         "path": "/downloads/monthly-budget.csv",
-        "text": "blank monthly budget CSV",
-        "after": ". Keep a separate entry record if you need transaction-level detail."
+        "text": "monthly budget CSV",
+        "after": " and open it in any spreadsheet program."
+      },
+      {
+        "section": 4,
+        "before": "Or skip the spreadsheet and use the browser-based ",
+        "path": "/tools/#budget-planner",
+        "text": "monthly budget planner",
+        "after": "."
+      },
+      {
+        "section": 8,
+        "before": "A routine that keeps the sheet up to date is described in ",
+        "path": "/financial-freedom-habits/",
+        "text": "a weekly money review",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-06",
+    "modifiedDate": "2026-12-12",
     "seoTitle": "Digital Budget without Connecting Your Bank"
   },
   {
     "id": 42790,
     "slug": "freelancer-financial-resilience",
     "title": "Budgeting for Freelancers with Irregular Income",
-    "description": "Separate expected work, invoices and received money, then compare a lower-income month with known obligations. Includes a worked scenario.",
+    "description": "Budget on an irregular freelance income: separate invoiced, received and available money, plan from a cautious baseline month, pay yourself a steady amount, set aside tax and build a buffer for quiet months.",
     "category": "Money essentials",
     "art": "compare",
     "originalDate": "2024-10-12",
@@ -1486,33 +1984,84 @@
     "sections": [
       [
         "Keep three different amounts distinct",
-        "Freelance work can involve an offer under discussion, an invoice issued and money actually received. Give each a separate status in the planning record. A full calendar does not establish when a payment will arrive, and an invoice total is not automatically the amount available for personal spending. This guide is a general planning exercise; business structure, tax rules and payment rights depend on the actual circumstances and location."
+        "Freelance income is confusing because the same project shows up as three different numbers. Invoiced is what clients owe you. Received is what has actually arrived in your account. Available is what you can spend after setting aside tax, business costs and savings. Mixing them up is how many freelancers end up short: an invoice is not money yet, and money received is not all yours. Keep a simple list with these three columns for every month, and budget only from the third one."
       ],
       [
-        "Compare a cautious month",
-        "MoneyHelper’s irregular-income guide advises examining a lower-income month rather than planning as if every month will be strong. For your own exercise, list confirmed costs separately from possible future work. Label any estimate and the evidence behind it. An average can describe past income while still hiding a difficult month. A cautious scenario is information to examine, not a guarantee that essential costs will be covered."
+        "Find your cautious baseline",
+        "Look at your received income for the last six to twelve months and find a low but realistic month, not the worst disaster and not the best. That figure is your baseline. Build your personal budget around it: essential costs first, then a modest amount for everything else. The UK’s MoneyHelper service suggests a similar approach for irregular income, working out your essential spending and planning around the lower months. Anything above the baseline is a bonus that goes to tax, buffer, savings or debt first."
+      ],
+      [
+        "Pay yourself a steady salary",
+        "A practical system is to use two accounts. All client payments go into a business or holding account. Once a month, you transfer a fixed amount, your baseline salary, to your personal account and live on that. In good months the holding account grows; in quiet months it covers the salary. This turns an irregular income into a predictable one for your household, and it makes it obvious when the holding account is shrinking for several months in a row, which is an early warning to look for work or reduce costs."
       ],
       [
         "An illustrative received-income example",
-        "Imagine 1,400 units received this month, 300 of business operating costs and 950 of personal essential costs. That leaves 150 before any other obligations. A further 600-unit invoice is still unpaid and therefore not included as money received. If another 200-unit cost has been omitted, the received-money scenario is 50 short. The point is to expose the missing or uncertain item, not to recommend a universal division of freelance income."
+        "Here is a fictional year. A freelancer receives 4,800 in January, 1,200 in February, 3,500 in March and nothing in April because a client pays late. Over four months she received 9,500, an average of 2,375. Setting aside 25% for tax leaves about 1,780 a month on average. She pays herself 1,600 a month from the holding account. After four months she has drawn 6,400, set aside 2,375 for tax and still has about 725 in the holding account, despite a month with no income. Without the system, April would have been a crisis."
       ],
       [
-        "Reserve obligations without inventing a tax rate",
-        "Keep amounts reserved for known obligations visible instead of treating the entire account balance as unassigned. Obtain appropriate local accounting or tax guidance to establish what applies; a percentage found in a general article may be wrong for your situation. Similarly, check actual contract and provider terms before relying on a payment date. A private worksheet does not change a client’s obligation or guarantee collection of an unpaid invoice."
+        "Reserve tax without guessing in the dark",
+        "Self-employed people usually pay tax later, sometimes in advance instalments, rather than having it deducted from each payment. Move a fixed percentage of every payment received into a separate tax account immediately, before paying yourself. Base the percentage on your tax authority’s guidance or an accountant’s estimate for your income and situation, and adjust it after your first tax return. If you are registered for VAT or sales tax, that money was never yours to spend and should be kept separate too."
+      ],
+      [
+        "Build a buffer for quiet months",
+        "On top of your tax reserve, build a buffer in the holding account: first one month of your salary, then three. Freelancers often have longer gaps than employees between pieces of work and no paid sick leave, so the buffer is the foundation of the whole system. Fill it from months above your baseline. When the buffer is full, extra income can go to pension savings, investments or paying off debt, in line with your goals."
+      ],
+      [
+        "Reduce late payments",
+        "Irregular income is partly unpredictable demand and partly clients who pay late. Agree payment terms before starting work, ask for a deposit on larger projects, invoice immediately when work is delivered and follow up on the due date. Some countries give businesses a legal right to interest or compensation on late invoices; your government’s business pages explain what applies. Diversifying clients helps too: if one client is more than half of your income, a delay or cancellation there hits hard."
+      ],
+      [
+        "Plan for the costs employees do not see",
+        "As a freelancer you usually have to arrange things an employer would cover: pension savings, sick pay or income protection, holidays without income, equipment replacement and training. List these, estimate a yearly amount for each and include them in your rate and your savings plan. Even a small regular pension contribution started early is easier than catching up later. Check what public schemes and tax advantages exist for self-employed people where you live, because they differ a lot between countries."
       ],
       [
         "Review both workload and cash timing",
-        "At each review, note upcoming delivery commitments, expected payments, known costs and unresolved questions. If an estimate changes, update it rather than carrying forward an optimistic number. Include time without paid delivery work, such as administration and recovery, when evaluating a sustainable schedule. There is no promise that additional projects are available or suitable. If a shortfall persists, seek relevant support and examine the business model with evidence rather than counting on the next unusually good month."
+        "Once a month, look at four things: received income, the holding account balance, the tax reserve and your pipeline of work for the next two or three months. If the holding account has fallen for three months in a row, act early by increasing sales activity, raising prices or reducing costs, rather than waiting until it is empty. If it keeps growing, consider raising your salary slightly. The goal is a calm household budget on top of a business whose income will always move up and down."
       ]
     ],
-    "takeaway": "Mark each expected payment as possible work, invoiced or received, and calculate one scenario using only received money.",
+    "takeaway": "Budget from money available after tax, plan around a cautious baseline month, pay yourself a fixed salary from a holding account and fill a buffer in good months.",
     "sources": [
       [
-        "MoneyHelper: budgeting for an irregular income",
+        "MoneyHelper: How to budget for an irregular income",
         "https://www.moneyhelper.org.uk/en/everyday-money/budgeting/how-to-budget-for-an-irregular-income.html"
+      ],
+      [
+        "GOV.UK: Late commercial payments, charging interest and debt recovery",
+        "https://www.gov.uk/late-commercial-payments-interest-debt-recovery"
       ]
     ],
-    "originalGuid": "https://sakkemoto.com/?p=42790"
+    "originalGuid": "https://sakkemoto.com/?p=42790",
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "Plan your household budget from the baseline in the ",
+        "path": "/tools/#budget-planner",
+        "text": "monthly budget planner",
+        "after": "."
+      },
+      {
+        "section": 4,
+        "before": "If your rate is too low to fill the reserves, work out a floor with the ",
+        "path": "/tools/freelance-rate-calculator/",
+        "text": "freelance rate calculator",
+        "after": "."
+      },
+      {
+        "section": 6,
+        "before": "For clear invoices with payment terms, use the ",
+        "path": "/tools/invoice-generator/",
+        "text": "free invoice maker",
+        "after": "."
+      },
+      {
+        "section": 5,
+        "before": "For the first step of a buffer, read ",
+        "path": "/emergency-fund-importance-start/",
+        "text": "how to start an emergency fund",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 44762,
@@ -1590,7 +2139,7 @@
     "id": 63656,
     "slug": "slow-wealth-strategy",
     "title": "Slow Wealth Building: Understand Contributions before Chasing Returns",
-    "description": "Separate contributions, balances, costs and uncertain future outcomes. Includes a no-return arithmetic example and a checklist for evaluating claims.",
+    "description": "Build wealth slowly and realistically: separate contributions from returns, understand compounding and fees, avoid chasing promised returns, and review your progress in plain numbers.",
     "category": "Money essentials",
     "art": "grow",
     "originalDate": "2026-03-25",
@@ -1598,35 +2147,88 @@
     "sections": [
       [
         "Define what you are measuring",
-        "The phrase “slow wealth building” is often used loosely. For a clearer discussion, distinguish the money contributed, the value currently held, obligations outstanding and any costs or withdrawals. A rising account balance does not, on its own, show a return: new contributions may explain the change. This introductory guide explains records and arithmetic. It does not recommend an investment, asset allocation, product or level of financial risk."
+        "The phrase “slow wealth building” is used loosely. To make it useful, separate four things: money you contributed, the current value of what you own, what you owe, and costs or withdrawals along the way. Net worth is what you own minus what you owe. A rising account balance does not automatically mean your investments performed well; it may simply be your own contributions. Clear definitions stop you from fooling yourself in either direction."
       ],
       [
-        "A contribution-only example",
-        "Imagine starting with 200 units and setting aside 25 per month for twelve months. With no withdrawals, fees or earnings, contributions add 300 and the ending balance is 500. Of that 500, none is an investment return in this example. If the balance instead ends at 470, another 30-unit change needs explaining. It could reflect a withdrawal or cost; the balance alone does not identify the cause."
+        "Contributions do most of the early work",
+        "Here is a fictional example. Starting with 200 and setting aside 25 a month for twelve months, with no withdrawals, fees or earnings, adds 300 and ends at 500. All of that growth came from contributions. In the early years of any plan, what you put in matters far more than the return, because the amounts earning a return are still small. That is good news: the part you control, the habit of contributing, is also the part with the biggest effect at the start."
+      ],
+      [
+        "How compounding works, and why it is slow",
+        "Compounding means returns are added to your balance, and later returns are earned on those returns too. It is powerful over long periods and almost invisible over short ones. A return in one good year says little; what matters is the average over many years, including bad ones. Values can fall, sometimes sharply, and recovering takes time. That is why money for long-term goals is usually invested only when it will not be needed for many years, and money for near-term needs is kept somewhere stable."
+      ],
+      [
+        "Costs compound too",
+        "Fees and charges reduce your return every year, and that reduction compounds just like returns do. The US SEC’s investor education site gives an example: 100,000 invested for 20 years with a 4% yearly return grows to about 208,000 with a 0.25% yearly fee, but only about 179,000 with a 1% fee, nearly 30,000 less. Before choosing any account, fund or adviser, find the total yearly cost and what you get for it."
+      ],
+      [
+        "Increase contributions as income grows",
+        "One of the most effective habits is to raise contributions when income rises. When you get a pay rise, new client or a loan ends, direct part of the extra money to long-term saving before your spending adjusts to it. Even a small percentage increase each year makes a large difference over decades, because the higher contributions themselves compound."
       ],
       [
         "Do not solve a planning gap with an assumed return",
-        "Suppose an illustrative goal requires 1,000 units while the contribution-only plan reaches 500. Writing an optimistic future return into the sheet does not establish that the gap will close. Future outcomes can be uncertain, and product risks and costs differ. Keep a base scenario whose arithmetic you understand, then identify the unanswered questions. A forecast should label its assumptions rather than present them as money already available."
+        "Suppose a goal needs 1,000 and the contribution-only plan reaches 500. Writing an optimistic future return into the plan does not make the gap disappear. Returns are uncertain and past performance does not guarantee future results. Honest options are to contribute more, extend the timeline, reduce the target or accept a probability rather than a promise. A plan that only works if returns are high is a plan that may not work."
       ],
       [
         "Ask what an income or return claim leaves out",
-        "For a claim you encounter, look for the period measured, contributions, withdrawals, costs and evidence. Distinguish a hypothetical example from a documented past result, and a past result from a promise about the future. Do not treat urgency, confident presentation or an attractive chart as verification. If a product or arrangement is under consideration, check official information and suitable qualified local guidance before acting."
+        "When you see a claim about returns or passive income, ask: over what period, with what contributions, after which costs and withdrawals, and based on what evidence? Distinguish a hypothetical example from a documented past result, and a past result from a promise about the future. Be wary of guaranteed high returns, pressure to decide quickly and unregistered sellers; these are common signs of scams. Check whether a firm or adviser is registered with your country’s financial regulator."
+      ],
+      [
+        "Protect the foundations",
+        "Slow wealth depends on not having to sell at the wrong moment. An emergency fund, manageable or no expensive debt, and appropriate insurance protect long-term money from being used for short-term problems. Paying off a credit card at 20% interest is effectively a guaranteed return that few investments match. Building these foundations first can feel slow, but it is what makes the rest durable."
+      ],
+      [
+        "Patience in bad years",
+        "Long-term investments will have bad years, sometimes several in a row. Selling after a fall turns a temporary loss on paper into a permanent one. Writing down your plan in advance, what you invest in, why and for how long, helps you stick to it when headlines are alarming. If a fall would force you to sell, the money may be in the wrong place for its purpose, which is worth fixing calmly rather than in a panic."
       ],
       [
         "Make the review about understanding",
-        "At a review, reconcile starting value, new contributions, withdrawals and the ending value. Record unexplained differences and investigate them through the appropriate provider or adviser without sharing credentials. Progress can mean correcting a record or recognising that a goal needs revision. This guide offers no timeline to wealth and no guarantee that a particular contribution is affordable. The useful next step is a more accurate question, not an unsupported expectation of financial independence."
+        "Once or twice a year, write down the starting value, new contributions, withdrawals, costs and the ending value, and calculate the difference that came from returns. Note anything you do not understand and ask the provider. Compare progress with your plan, not with stories of other people’s quick gains. Slow, steady and understood beats fast and fragile."
       ]
     ],
-    "takeaway": "Explain a balance change using contributions, withdrawals and other documented changes before calling it a return.",
-    "sources": [],
+    "takeaway": "Track contributions, value, debts and costs separately, let regular contributions do the early work, keep fees low, never plan on an assumed high return and protect the foundations first.",
+    "sources": [
+      [
+        "Investor.gov (SEC): Understanding fees",
+        "https://www.investor.gov/introduction-investing/getting-started/understanding-fees"
+      ],
+      [
+        "SEC Investor Bulletin: How fees and expenses affect your investment portfolio (PDF)",
+        "https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=63656",
-    "seoTitle": "Slow Wealth Building: Contributions and Costs"
+    "seoTitle": "Slow Wealth Building: Contributions and Costs",
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "Test a contribution plan with the free ",
+        "path": "/tools/#savings-milestone",
+        "text": "savings milestone calculator",
+        "after": ". It deliberately assumes no return."
+      },
+      {
+        "section": 7,
+        "before": "Build the base first: read ",
+        "path": "/emergency-fund-importance-start/",
+        "text": "how to start an emergency fund",
+        "after": "."
+      },
+      {
+        "section": 6,
+        "before": "For income claims in particular, read ",
+        "path": "/passive-income-2/",
+        "text": "what passive income leaves out",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 41612,
     "slug": "how-to-start-a-side-hustle",
     "title": "How to Start a Side Hustle while Working Full Time",
-    "description": "Test one small offer against the time, permissions and delivery work it requires. An example schedule with a clear stopping point.",
+    "description": "Start a side hustle next to a full-time job: check your contract and energy first, choose a small service to test, protect your time and money, and decide with a clear review whether to continue.",
     "category": "Online business",
     "art": "time",
     "originalDate": "2024-06-19",
@@ -1634,52 +2236,91 @@
     "sections": [
       [
         "Check the constraints before the idea",
-        "A side project has to fit around existing responsibilities rather than assuming evenings are always available. Write down working hours, travel, care, study and recovery time. Check any employment terms or other applicable requirements before taking paid work, using employer equipment or approaching an employer’s customers. This guide does not interpret a contract. If the position is unclear, obtain appropriate advice instead of treating an online checklist as permission."
+        "Before choosing what to do, check what you are allowed to do and what you can realistically carry. Read your employment contract and staff handbook for clauses about outside work, conflicts of interest, confidentiality and intellectual property; some employers require you to ask permission, and work you create on company equipment or time may belong to them. Then check the practical side: how many evenings or weekend hours you really have after work, family and rest, and whether your job already drains the energy the new work would need. A side hustle that costs your sleep or your main income is not a gain. Write down three limits before anything else: hours per week, money you are willing to spend and anything you must not do."
+      ],
+      [
+        "Choose an idea that uses what you already have",
+        "The quickest side projects usually build on a skill, network or tool you already have. A bookkeeper can tidy small business accounts, a designer can make social media templates, a teacher can tutor online, someone handy can assemble furniture locally. Ideas that need stock, a large audience or paid software before the first sale take longer and cost more to test. Make a short list of three ideas and score each on three questions: can I deliver it with my current skills, do I know at least five people who might need it, and can I offer it in a few hours a week?"
       ],
       [
         "Define a service small enough to test",
-        "An illustrative offer is turning an existing café menu into one print-ready page. State what the customer supplies, what file is delivered, the turnaround and the revisions included. It is more practical to estimate a defined task than an open-ended promise to “help with design.” Use invented details for a sample and make clear that it is a demonstration, not paid client work or evidence of demand."
+        "Turn the best idea into one specific offer with a clear result, a fixed scope and a price. Instead of “I do websites”, try “a one-page website for a local tradesperson, delivered within two weeks, with one round of changes”. A narrow offer is easier to explain, easier to price and easier to deliver in limited time. Write down who it is for, what they get, what is not included, how long it takes and what it costs. That short description is enough to start conversations and will save you from projects that grow beyond the hours you have."
       ],
       [
         "Budget the invisible time",
-        "Imagine a week with four genuinely available project hours. A sample takes ninety minutes, messages thirty minutes and preparation another hour, leaving one hour for review or unexpected work. That example is not evidence that a service can be delivered in four hours or that customers will buy it. Include administration and revisions in the record. If the task repeatedly exceeds the available time, adjust the scope before accepting further commitments."
+        "Delivery is only part of the work. Finding the client, answering questions, writing a quote, sending an invoice, chasing payment and keeping records all take time that nobody pays for directly. Before saying yes to the first project, estimate the full time including those tasks and compare it with the hours you wrote down at the start. A useful rule is to plan only about half of your available hours for paid delivery. If a project still does not fit, reduce the scope or move the deadline instead of borrowing hours from sleep or your main job."
       ],
       [
         "Keep the first experiment bounded",
-        "Choose what you want to learn, such as whether a relevant customer understands the offer and needs the result. Set a maximum time and spending limit you can afford, with no assumption of repayment from future sales. Avoid buying a collection of subscriptions before checking the work. Keep other people’s confidential information out of samples, and do not use a busy schedule as a reason to skip agreed quality checks."
+        "Set a clear test period, for example eight weeks, with a small goal: three paying clients, or ten conversations with possible customers. Keep spending low and separate: a simple record of income and costs from day one makes taxes easier and shows whether the project really earns money after costs. In most countries, side income has to be declared to the tax authority, sometimes above a threshold, so check the rules where you live and put part of each payment aside. If you need insurance, permits or registration for the type of work, sort that out before the first job rather than after."
+      ],
+      [
+        "Find your first customers without a big launch",
+        "The first clients for a side project usually come from people who already know you or your work, not from ads. Tell former colleagues, friends and relevant online communities what you now offer, in one clear sentence, and ask whether they know someone who needs it. Offer the first two or three jobs at a fair price in exchange for honest feedback and, if they are happy, a short testimonial. Keep a simple list of everyone you contacted and what they said. Ten conversations usually teach you more about the offer than a polished website, and they cost nothing but a few evenings."
+      ],
+      [
+        "Price it so it is worth your evenings",
+        "A low price can win the first client, but it also sets expectations and fills your scarce time quickly. Work out a minimum rate from the time a job really takes, any costs and the share you set aside for tax. Compare that with what others charge for similar work. If people say yes to everything immediately, your price is probably too low. If nobody bites, check whether the offer is clear and reaches the right people before cutting the price."
+      ],
+      [
+        "Protect your main job and your health",
+        "Keep the two jobs clearly apart. Do not use your employer’s laptop, software, time or client list for the side project, and avoid working for your employer’s competitors or clients unless you have written permission. Watch your energy: if your performance at work drops, you are sleeping less or you have no free evening left for weeks, the side project is costing more than it earns. Plan at least one evening and one weekend day without any work, and treat them as fixed appointments rather than spare capacity."
       ],
       [
         "Use a review to decide whether to continue",
-        "After a small test, record what you delivered, the time used, costs incurred and actual feedback. A compliment and a paid order are different observations. Decide whether the next step is another limited test, a changed offer or stopping the project. Extra work is not automatically a suitable solution to a financial shortfall. The plan should remain realistic about health, responsibilities and uncertainty, with no promised income."
+        "At the end of the test period, look at the numbers and the experience together. How many hours did it take, what did you earn after costs, what did clients say and how did it affect your job, health and relationships? There are three good outcomes: continue as it is, change the offer or price, or stop with a clear lesson. Stopping is not failing; it protects your time for a better idea. If you continue, write the next test period and goal down, so the project grows on purpose rather than by drifting into more hours."
       ]
     ],
-    "takeaway": "Write one bounded offer and compare its preparation, delivery and administration with the time actually available.",
-    "sources": [],
+    "takeaway": "Check your contract and real free hours, test one narrow offer for a fixed period with a simple money record, then decide on evidence whether to continue.",
+    "sources": [
+      [
+        "U.S. Small Business Administration: Plan your business",
+        "https://www.sba.gov/business-guide/plan-your-business"
+      ],
+      [
+        "GOV.UK: Working for yourself",
+        "https://www.gov.uk/working-for-yourself"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=41612",
     "sectionLinks": [
       {
-        "section": 1,
-        "before": "Use the ",
+        "section": 2,
+        "before": "To shape one clear offer, use the ",
         "path": "/free-e-books/#small-offer-workbook",
-        "text": "small-offer worksheet",
-        "after": " to write down the deliverable, inputs, boundaries and question a limited trial should answer."
+        "text": "small-offer workbook",
+        "after": "."
       },
       {
-        "section": 4,
-        "before": "Make the trial boundaries explicit with the ",
+        "section": 8,
+        "before": "Before a new project, write the scope down with the ",
         "path": "/tools/project-brief-builder/",
         "text": "project brief builder",
-        "after": ". Keep the assumptions open to review."
+        "after": "."
+      },
+      {
+        "section": 6,
+        "before": "Work out your minimum rate with the ",
+        "path": "/tools/freelance-rate-calculator/",
+        "text": "freelance rate calculator",
+        "after": "."
+      },
+      {
+        "section": 3,
+        "before": "Check how much time you really have with the ",
+        "path": "/tools/weekly-capacity-planner/",
+        "text": "weekly capacity planner",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-07",
+    "modifiedDate": "2026-12-12",
     "seoTitle": "How to Start a Side Hustle with a Full-Time Job"
   },
   {
     "id": 36304,
     "slug": "affiliate-marketing",
     "title": "Affiliate Marketing for Beginners: Understand the Relationship First",
-    "description": "Learn the roles, commission assumptions and disclosure questions behind affiliate links. Includes an illustrative calculation without earnings promises.",
+    "description": "How affiliate marketing works, what it really earns, how to disclose it honestly and how to write recommendations that help readers instead of thin pages that Google and AdSense penalise.",
     "category": "Online business",
     "art": "build",
     "originalDate": "2024-02-02",
@@ -1687,40 +2328,77 @@
     "sections": [
       [
         "Describe the relationship clearly",
-        "In a typical affiliate arrangement, a publisher refers a reader to a seller using a programme’s tracking method. A qualifying action may lead to a commission under the actual terms. That does not mean every click earns money or every sale qualifies. Before joining anything, check eligibility, payment conditions, restrictions and your responsibilities. This guide explains the model; it does not enrol you in a programme or recommend a particular offer."
+        "Affiliate marketing means you recommend a product or service and receive a commission when someone buys or signs up through your link. Three parties are involved: the seller, who pays the commission; you, the publisher; and the reader, who decides whether to buy. Usually the reader pays the same price either way, but the relationship still matters, because it gives you a financial reason to recommend one option over another. Readers deserve to know that, and so do advertising networks and search engines, which treat undisclosed or low-value affiliate content as a problem."
       ],
       [
         "Work through a limited calculation",
-        "Imagine a programme that pays 5 units for each confirmed qualifying sale. Four such sales would produce 20 units before costs and any other obligations. A hundred clicks with no confirmed qualifying sales would produce zero in this hypothetical arrangement. The example is arithmetic, not a conversion forecast. Actual programmes can have different tracking rules, reversals, delays and payment thresholds, so use the real terms when evaluating a statement of earnings."
+        "Affiliate income is often presented as easy, so run the numbers before investing time. Imagine a fictional guide that gets 2,000 visits a month. If 3% of visitors click an affiliate link, that is 60 clicks. If 4% of those buy, that is about 2 or 3 sales. At a 5% commission on a 100 product, that is roughly 10 to 15 a month. With a higher commission or more traffic the result changes, but the point stands: affiliate income depends on many visitors trusting your recommendation. Building that trust takes time and useful content."
       ],
       [
         "Begin with the reader’s decision",
-        "A useful comparison explains who an option might suit, its limitations and the evidence available. If you have not used or tested a product, do not describe an invented personal experience as a review. Separate information from the provider, independent evidence and your own observations. A commission relationship should not decide which facts are included or whether an unsuitable option is described honestly."
+        "A good affiliate page helps a reader make a decision they were already facing: which tool to choose, which plan suits a situation, whether a product is worth the price. Start with that decision, explain the criteria that matter, compare real options including ones without commission, and say who each option is not for. Use the product yourself if you can, and say what you actually tested. A recommendation that sometimes says “you probably don’t need this” earns more trust than a page where everything is perfect."
+      ],
+      [
+        "Add something the seller’s page does not",
+        "Search engines and ad networks look for added value. Google’s spam policies describe thin affiliation as publishing pages with affiliate links where product descriptions and reviews are copied from the original merchant without original content or added value. AdSense publishers must follow the same policies, and AdSense specifically warns against cookie-cutter approaches such as affiliate programmes with little or no original content. Add what only you can: your own photos, measurements, test results, a comparison table based on criteria you explain, or a worked example of how the product fits a real task."
       ],
       [
         "Make a material relationship visible",
-        "For endorsements affecting U.S. consumers, the FTC explains that material connections to a brand need clear disclosure with the endorsement. Other rules may also apply. Do not assume a distant general disclosure page resolves every placement. Read the applicable guidance and programme terms, and use language a reader can understand. This is an introduction to the issue, not a legal assessment of a particular website or campaign."
+        "In the US, the Federal Trade Commission expects endorsers to disclose any financial or family relationship with a brand clearly and close to the recommendation, not hidden in a footer or a separate page. Similar rules apply in the EU, the UK and many other places. A simple sentence near the top and next to the links works: “If you buy through links on this page, we may earn a commission at no extra cost to you.” Mark the links themselves for search engines with rel=\"sponsored\". Clear disclosure protects your readers and your site."
+      ],
+      [
+        "Choose programmes carefully",
+        "Read the programme terms before joining. Check the commission rate, how long the tracking cookie lasts, the minimum payout, how and when you are paid, and what you are not allowed to do, such as bidding on brand keywords or using coupons. Prefer products you would recommend without commission and companies with fair refund policies, because unhappy customers will blame your recommendation too. A few programmes that fit your topic are better than dozens of links to anything that pays."
+      ],
+      [
+        "A worked example of a helpful affiliate page",
+        "Imagine a fictional page titled “Which invoicing tool should a new freelancer choose?”. It opens by naming the reader’s situation: a few clients a month, little time, a tight budget. It lists four criteria such as price, ease of use, local tax features and how clients pay. It compares three tools, including one free option that pays no commission, with the author’s own notes from creating a test invoice in each. It ends with a clear verdict per situation and a note on who should not pay for any tool yet. The affiliate links sit inside that useful structure, with a disclosure at the top."
       ],
       [
         "Test usefulness before expanding",
-        "Draft one comparison without adding tracking links. Ask whether a reader can understand the purpose, cost assumptions and important limitations. Keep a record of where each factual claim came from and when it was checked. Only consider an actual programme after its eligibility and operational requirements are understood. There is no guaranteed audience, approval or income; maintaining accurate comparisons and handling changes is ongoing work."
+        "Start with one or two genuinely helpful pages and measure what readers do: do they stay, scroll, click, come back? Ask a few readers whether the page helped them decide. Update pages when prices or products change, and remove recommendations you no longer stand behind. Affiliate marketing works best as a side effect of content that would be worth reading without the links. If a page would be useless without its affiliate links, it is not ready to publish."
       ]
     ],
-    "takeaway": "Draft one useful comparison and label every claim as your observation, a provider statement or independently checked information.",
+    "takeaway": "Start from the reader’s decision, add original testing or comparison, disclose the commission clearly next to the links and mark them as sponsored.",
     "sources": [
       [
-        "FTC: disclosures for endorsements",
+        "FTC: Disclosures 101 for social media influencers",
         "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers"
+      ],
+      [
+        "Google Search Central: Spam policies (thin affiliation)",
+        "https://developers.google.com/search/docs/essentials/spam-policies"
+      ],
+      [
+        "Google AdSense Help: Spam policies for Google web search",
+        "https://support.google.com/adsense/answer/1348737?hl=en-GB"
       ]
     ],
     "originalGuid": "https://sakkemoto.com/?p=36304",
-    "seoTitle": "Affiliate Marketing for Beginners: How It Works"
+    "seoTitle": "Affiliate Marketing for Beginners: How It Works",
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "For a wider view of what it takes to earn from a site, read ",
+        "path": "/using-blogs-to-make-money/",
+        "text": "how to monetize a blog without losing the reader’s purpose",
+        "after": "."
+      },
+      {
+        "section": 7,
+        "before": "Common pitfalls are collected in ",
+        "path": "/avoiding-common-affiliate-marketing-mistakes/",
+        "text": "affiliate marketing mistakes to avoid",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 3435,
     "slug": "using-blogs-to-make-money",
     "title": "How to Monetize a Blog without Losing the Reader’s Purpose",
-    "description": "Compare advertising, affiliate links and paid offers through a small planning exercise. Separate eligibility, costs and evidence from revenue assumptions.",
+    "description": "The main ways a blog earns money (ads, affiliate links, sponsorships, own products and services), what each one requires, realistic numbers, and how to monetise without losing your readers’ trust.",
     "category": "Online business",
     "art": "grow",
     "originalDate": "2021-09-25",
@@ -1728,34 +2406,78 @@
     "sections": [
       [
         "Start with the problem the blog solves",
-        "Before choosing a revenue method, describe the specific reader and the task your articles help them complete. For an illustrative repairs blog, that might be identifying the tools and steps for a basic maintenance job. A revenue idea should fit that purpose. Adding adverts or sales links does not establish that readers will visit, trust the material or buy anything, and a longer article is not automatically a more useful one."
+        "A blog earns money because readers find it useful, and that usefulness comes first. Before choosing a monetisation method, write one sentence about who the blog is for and which problem it helps them solve. That sentence decides which income options fit: a blog about budgeting for families suits different products and advertisers than a blog about web design. It also protects you from adding ads and links that pull readers away from the reason they came. Monetisation works best when it extends the blog’s purpose instead of competing with it."
       ],
       [
-        "Compare the obligations behind three models",
-        "Advertising involves a network’s eligibility, policies, placement and consent requirements. Affiliate publishing adds programme terms and disclosures around recommendations. A paid resource or service adds delivery, support and potentially refunds or other legal responsibilities. Write the work and costs beside each model before estimating income. These descriptions identify questions to investigate, not a finding that a particular model is suitable or available for your site."
+        "Compare the obligations behind five models",
+        "Display advertising pays per view or click and needs a lot of traffic; it also brings ad network policies about content, placement and privacy consent. Affiliate links pay a commission per sale and require honest, well-disclosed recommendations. Sponsored posts pay a fee for content about a brand and must be labelled clearly. Your own digital products, such as templates, guides or courses, keep most of the revenue but take time to create and support. Services such as coaching, writing or consulting can earn the most per hour, but they trade time for money. Most successful blogs combine two or three of these."
       ],
       [
         "Use a contribution example, not a revenue fantasy",
-        "Imagine an original worksheet sold for 8 units, with 2 units of direct transaction and delivery costs per sale. Each sale leaves 6 before other costs and obligations. If creating the worksheet cost 60 in direct expenses, ten such sales would equal those expenses under the simplified assumptions. The calculation excludes your time and does not predict ten sales. State all exclusions rather than presenting the result as profit."
+        "Here is a fictional example of what different models might contribute for a blog with 10,000 page views a month. At an ad revenue of 5 to 15 per thousand views, which varies widely by topic, country and season, ads might bring 50 to 150. Affiliate links on a few helpful guides might add a similar amount. One small digital product selling 10 copies at 15 adds 150. One service client a month could add more than all of these combined. The numbers are illustrative, but they show why many smaller blogs earn more from their own offers than from ads."
       ],
       [
         "Separate readiness from network approval",
-        "Google’s AdSense eligibility guidance includes original content, policy compliance and eligibility requirements; meeting a checklist does not guarantee acceptance or earnings. The responsible eligible account holder must handle the actual application and agreements. Check the current guidance, the reason for any previous refusal and your site’s real traffic evidence. Moving hosting providers does not by itself establish a new publisher-account status or remove an existing restriction."
+        "Ad networks have their own requirements. Google AdSense, for example, requires that you own the site, that it complies with its programme policies and that it has unique, interesting content that provides a good experience. Approval is not guaranteed, and a rejection often points to content that is too thin, copied or unfinished. Treat the requirements as a quality checklist rather than a hurdle: clear navigation, an about and contact page, a privacy policy, and enough substantial articles that answer readers’ questions well."
+      ],
+      [
+        "Build an email list early",
+        "Search traffic and social media reach can change overnight because of algorithm updates you do not control. An email list of readers who asked to hear from you is the most stable channel a blog can build. Offer something genuinely useful in exchange, such as a checklist or a short series, send regularly and keep each email focused on one helpful idea. When you later launch a product or service, the people on your list are the ones most likely to be interested, and you can reach them without paying for ads."
       ],
       [
         "Protect the useful experience",
-        "Before enabling a revenue integration, check that navigation, reading and downloads remain clear on a small screen and by keyboard. Label paid placements and relevant commercial relationships. Confirm the actual privacy and consent requirements before adding third-party scripts. Keep a simple review record: what changed, what the reader experiences and what verified results exist. A monetisation plan should remain testable and honest when the expected income is zero."
+        "Every monetisation choice has a cost in reader experience. Too many ads slow pages down and make content hard to read; aggressive pop-ups drive people away; recommendations that are clearly driven by commission reduce trust. Set a few rules and write them down: no ads inside step-by-step instructions, every affiliate link disclosed, no sponsored content you would not publish anyway. Check your pages on a phone regularly. If you would not enjoy reading your own article, readers will not either."
+      ],
+      [
+        "Know the rules for sponsored content",
+        "If a brand pays you, sends free products or gives you any other benefit in return for a post, most countries require you to label it clearly as advertising or sponsored content, close to the start, not hidden at the bottom. Links in sponsored posts should be marked with rel=\"sponsored\" so search engines know they are paid. Agree in writing what the brand can and cannot change, and keep editorial control over your conclusions. Readers accept sponsored content far more easily when they can see it is labelled and still honest about weaknesses."
+      ],
+      [
+        "Review what actually works",
+        "Every few months, look at which pages bring visitors, which earn money and which do neither. Update the strong pages to keep them accurate, improve or merge weak ones, and drop income sources that earn little but cost a lot of reader goodwill. Track income and costs, including hosting, tools and your time, so you know whether the blog is a business, a hobby that pays for itself or a project that needs a different approach. Decide based on that evidence, not on screenshots of other people’s income reports."
       ]
     ],
-    "takeaway": "Choose one revenue model and list its delivery work, eligibility requirements, direct costs and evidence still missing.",
+    "takeaway": "Pick two or three income models that fit the blog’s purpose, treat ad network rules as a quality checklist, build an email list and protect the reading experience.",
     "sources": [
       [
-        "Google AdSense: eligibility requirements",
+        "Google AdSense Help: Eligibility requirements for AdSense",
         "https://support.google.com/adsense/answer/9724?hl=en"
+      ],
+      [
+        "Google Search Central: Creating helpful, reliable, people-first content",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      ],
+      [
+        "FTC: Disclosures 101 for social media influencers",
+        "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers"
       ]
     ],
     "originalGuid": "https://sakkemoto.com/?p=3435",
-    "seoTitle": "How to Monetize a Blog without Losing Readers"
+    "seoTitle": "How to Monetize a Blog without Losing Readers",
+    "sectionLinks": [
+      {
+        "section": 1,
+        "before": "For affiliate links in particular, read ",
+        "path": "/affiliate-marketing/",
+        "text": "affiliate marketing for beginners",
+        "after": "."
+      },
+      {
+        "section": 4,
+        "before": "Email growth is covered in more detail in ",
+        "path": "/email-for-blog-growth/",
+        "text": "email marketing for bloggers",
+        "after": "."
+      },
+      {
+        "section": 7,
+        "before": "To bring the right readers to your best pages, see ",
+        "path": "/how-to-get-more-traffic/",
+        "text": "how to get more website traffic",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 38168,
@@ -2004,51 +2726,75 @@
     "id": 31675,
     "slug": "optimizing-website-speed",
     "title": "How to Improve a Small Business Website’s Speed Methodically",
-    "description": "Measure one important page, identify the loading bottleneck and test a bounded change. Keep performance evidence separate from assumptions about rankings or sales.",
+    "description": "Improve a small business website’s speed step by step: understand Core Web Vitals, measure the right page, fix images, fonts and scripts, check caching and hosting, and confirm the whole visitor task still works.",
     "category": "Online business",
     "art": "time",
     "originalDate": "2023-08-10",
     "focusKeyphrase": "how to improve a small business website speed",
     "sections": [
       [
+        "Why speed matters for a small site",
+        "A slow page loses visitors before they read a word, especially on phones and slower connections. Speed also affects how Google evaluates page experience. Google recommends that site owners achieve good Core Web Vitals for success with Search and for a good user experience in general. For a small business, faster pages usually mean more people reaching the contact form, the shop or the article they came for."
+      ],
+      [
+        "Understand the three Core Web Vitals",
+        "Google’s web.dev guidance defines three main measurements. Largest Contentful Paint (LCP) measures how quickly the main content appears; good is 2.5 seconds or less. Interaction to Next Paint (INP) measures how quickly the page responds to taps and clicks; good is 200 milliseconds or less. Cumulative Layout Shift (CLS) measures how much the layout jumps while loading; good is 0.1 or less. Each is assessed at the 75th percentile of real visits, so most visitors, not just those on fast connections, should have a good experience."
+      ],
+      [
         "Choose the page and task first",
-        "Start with a page people need to use, such as a service description or an article, and name the task it supports. Record the test device, network conditions and date. A single speed score does not describe every visitor’s experience. Keep the first test focused enough that you can compare a change under similar conditions rather than redesigning the whole site before identifying what is slow."
+        "Do not try to optimise everything at once. Pick a page that matters, such as the home page, a key service page or a popular article, and name the task it supports. Measure it with PageSpeed Insights, which shows both lab results and, for pages with enough traffic, real-user data from Chrome. Record the date, device type and scores, so you can compare after each change. Search Console’s Core Web Vitals report shows which groups of pages need attention across the site."
       ],
       [
-        "Understand the main-content measurement",
-        "Google’s web.dev guidance describes Largest Contentful Paint as a measure of when the largest visible image or text block is rendered. It also distinguishes controlled lab measurements from real-user experience. Use a performance report to identify the relevant element and loading stages instead of assuming the largest file is always the problem. A lab score can guide investigation; it is not a guarantee about every device or connection."
+        "Fix images first",
+        "Images are the most common cause of slow small sites. Resize images to the size they are actually displayed at, compress them and use modern formats such as WebP or AVIF where supported. Always set width and height attributes so the browser reserves space and the layout does not jump. Lazy-load images further down the page, but not the main image at the top: web.dev cautions against lazy-loading the image that is the Largest Contentful Paint, because it delays the most important content."
       ],
       [
-        "Inspect the loading path",
-        "For an image-heavy page, check whether the important image is discoverable early, sized appropriately and delivered in a suitable format. Web.dev cautions against lazy-loading the LCP image. Content farther down the page can have different loading needs. Do not remove necessary instructions or meaningful images merely to make a score increase. Check that width and height are defined where appropriate so loading does not unexpectedly move the surrounding content."
+        "Reduce scripts, plugins and third-party code",
+        "Every chat widget, tracker, slider, social media embed and plugin adds code the browser must download and run, which slows loading and responsiveness. List all third-party scripts, write down what each is for and remove anything that is not clearly needed. Load the rest after the main content if possible. On WordPress and similar systems, deactivate and delete unused plugins and themes. Fewer moving parts also means fewer security updates to manage."
+      ],
+      [
+        "Fonts, caching and hosting",
+        "Custom fonts can delay text. Use one or two font families, only the weights you need, and system fonts where appropriate. Make sure the server sends caching headers, so returning visitors do not download the same files again, and that compression is enabled. A content delivery network (CDN) can serve files from locations closer to visitors. If the server itself is slow to respond, even a well-optimised page will feel slow; that may mean upgrading or changing hosting."
+      ],
+      [
+        "Make pages stable as they load",
+        "Layout shifts happen when content moves after the page appears, for example when an image without dimensions loads, a banner is inserted at the top or a web font swaps in. Reserve space for images, ads and embeds with fixed dimensions, avoid inserting content above what the visitor is reading, and use font settings that limit visible jumps. A stable page feels faster and prevents mis-taps on buttons, which matters on phones."
       ],
       [
         "A controlled illustrative change",
-        "Imagine an article page uses a much larger cover image than its displayed size requires. Prepare an appropriately sized alternative, preserve meaningful alternative text where needed and compare the same page before and after. Record transferred bytes and the observed loading result, with the test conditions. The example proposes a test; it does not claim a measured improvement or prescribe a universal image size. Keep a way to restore the original if the change harms the page."
+        "Here is a fictional example. An article page uses a 3,000-pixel-wide cover photo displayed at 800 pixels, and LCP is 4.1 seconds on mobile. The owner exports an 800-pixel WebP version, adds width and height attributes and keeps meaningful alt text. Retested on the same device type, LCP drops to 2.2 seconds and the layout no longer shifts. One focused change on one page, measured before and after, gives clear evidence of what helped."
       ],
       [
         "Check the whole task after the change",
-        "Verify navigation, reading, forms, downloads and keyboard access. A page that appears quickly but cannot complete the visitor’s task is not a successful optimisation. Review third-party scripts and their purpose before adding more integrations, and confirm any privacy requirements. Repeat measurements when changes or unresolved differences justify it. Avoid translating a small lab-score difference into an unsupported promise about search rankings, customer conversions or revenue."
+        "Speed is not the only goal. After each change, verify that navigation, reading, forms, downloads, checkout and keyboard access still work, and that the page looks right on phones and desktops. A page that loads quickly but cannot complete the visitor’s task is not an improvement. Keep a short log of each change and its effect, and recheck key pages after adding new plugins, scripts or design elements."
       ]
     ],
-    "takeaway": "Choose one important page, record a baseline and identify one loading change you can compare and reverse.",
+    "takeaway": "Measure one important page, fix oversized images first, cut unneeded scripts and plugins, check fonts, caching and hosting, and confirm the visitor’s task still works after every change.",
     "sources": [
       [
-        "Google web.dev: optimising Largest Contentful Paint",
+        "web.dev: How the Core Web Vitals metrics thresholds were defined",
+        "https://web.dev/articles/defining-core-web-vitals-thresholds"
+      ],
+      [
+        "Google Search Central: Understanding Core Web Vitals and Google search results",
+        "https://developers.google.com/search/docs/appearance/core-web-vitals"
+      ],
+      [
+        "web.dev: Optimize Largest Contentful Paint",
         "https://web.dev/articles/optimize-lcp/"
       ]
     ],
     "originalGuid": "https://sakkemoto.com/?p=31675",
     "sectionLinks": [
       {
-        "section": 4,
-        "before": "For the wider route from a useful answer to a working destination, see the ",
+        "section": 8,
+        "before": "Once pages load quickly, bring the right visitors to them: see ",
         "path": "/how-to-get-more-traffic/",
-        "text": "website traffic guide",
-        "after": ". Loading measurements and meaningful reader actions answer different questions."
+        "text": "how to get more website traffic",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-06",
+    "modifiedDate": "2026-12-12",
     "seoTitle": "How to Speed Up a Small Business Website"
   },
   {
@@ -2440,37 +3186,49 @@
     "id": 2538,
     "slug": "how-to-get-more-traffic",
     "title": "How to Get More Website Traffic: A Useful Page and a Clear Route",
-    "description": "Improve website traffic with a focused reader question, useful internal links and a small measurement plan. No ranking or visitor guarantees.",
+    "description": "Get more visitors to a small website by publishing pages that fully answer real questions, making them easy for Google to find, sharing them where your audience already is and measuring one change at a time.",
     "category": "Online business",
     "art": "steps",
     "originalDate": "2021-08-28",
     "sections": [
       [
         "Define a useful visit",
-        "Before choosing a traffic tactic, describe what a suitable reader should be able to do on the page. Someone looking for a printable budget needs a working download and clear instructions, not a long detour through unrelated offers. A smaller number of relevant visits may be more informative than a large unexplained spike. Choose a concrete outcome such as reading a guide, finding a contact method or downloading a file."
+        "More traffic is only good if the visitors are people you can help. Before chasing numbers, decide what a useful visit looks like for your site: someone reads a guide to the end, uses a tool, signs up for email or contacts you. That definition tells you which pages matter most and which channels to invest in. A thousand visitors who leave after three seconds are worth less than a hundred who find what they came for."
       ],
       [
         "Answer one question completely",
-        "Choose a question that fits the site’s subject and write the answer before adding search phrases. Include an original example, the assumptions behind it and sources for external factual claims. Google’s people-first guidance encourages useful, reliable material rather than content made primarily to manipulate rankings. Do not copy another page and swap words. Explain what you know, what was checked and what remains uncertain."
+        "Most search traffic comes from people asking specific questions. Pick one question your audience really asks and write the best answer you can: explain the steps, give an example, show the trade-offs and link to sources. Google’s guidance on helpful content asks whether a page provides original information, a substantial and complete description of the topic, and enough value that a reader would bookmark it or share it. Pages written for people, not for keywords, tend to perform better over time. One thorough page beats five thin ones on similar topics."
+      ],
+      [
+        "Make the page easy for Google to find and understand",
+        "Google Search Essentials list the basic technical requirements: Google must be able to find and crawl the page, it must not be blocked, and it must return a working page. Then help Google understand it: a clear, descriptive title, a meta description that summarises the page, headings that follow the structure of the content and descriptive link text. Submit a sitemap and check your pages in Google Search Console, which is free and shows which searches bring visitors, which pages are indexed and any problems Google found."
       ],
       [
         "Make the route easy to follow",
-        "Use a descriptive page title and headings that reflect the actual content. Link from a relevant guide or topic page using wording that describes the destination. Check the link without being signed in and try the page on a phone-sized screen. If the useful next step is a PDF, state what it contains and make sure the file opens. Navigation should help a reader, not merely create more clicks."
+        "Once someone arrives, help them take the next useful step. Link related guides to each other where it genuinely helps, add a clear navigation menu, and make sure each page ends with a logical next action. A fast, mobile-friendly page keeps people reading: compress images, avoid heavy scripts and test your pages on a phone. Internal links also help search engines discover and understand your other pages, so a good route serves readers and search at the same time."
       ],
       [
         "Share where the question already belongs",
-        "An appropriate distribution plan might include a link from your existing related article or a relevant community discussion that permits resources. Explain why the page answers that question. Avoid dropping the same promotional comment into unrelated sites or treating every conversation as a backlink opportunity. A useful contribution can stand on its own, even when the community does not allow a link."
+        "You do not have to wait for search. Find the places where your audience already asks the questions your page answers: relevant forums, community groups, Q&A sites, newsletters and social media. Answer the question there helpfully first, and link to your page only when it adds something. Follow each community’s rules about self-promotion. Collaborations work too: a guest article, a joint resource or being interviewed on a podcast can introduce your site to an audience that already trusts the host."
+      ],
+      [
+        "A worked example",
+        "Here is a fictional example. A small bakery’s website gets about 300 visits a month, mostly from people searching its name. The owner notices customers often ask how to store sourdough. She writes one thorough page answering that question, with photos of each storage method, a comparison of how long bread stays fresh and a short section on freezing. She links to it from the product pages and shares it in two local community groups where the question came up. After three months the page brings around 150 extra visits a month, and some visitors use the link to the order page. One complete answer did more than ten short posts would have."
+      ],
+      [
+        "Keep pages fresh and accurate",
+        "Pages about prices, rules, tools or statistics age quickly. Set a reminder to review your most visited pages every few months: check facts, update examples and figures, fix broken links and remove advice that no longer applies. Show the date of the last real update. Improving an existing page that already gets some traffic is often faster than writing a new one, and it keeps readers from landing on outdated information."
       ],
       [
         "Measure the event you mean",
-        "Distinguish page views, people, search impressions, search clicks and completed downloads. They answer different questions and may be counted differently by different tools. For a fictional example, 100 page views and 12 download events do not prove that 12 separate people used the workbook successfully. Repeated actions and automated traffic can affect counts. Record the source, period and definition beside the number before comparing it with another report."
+        "Use a privacy-respecting analytics tool or Search Console to track the visits and actions you defined at the start, not just total page views. Look at which pages bring useful visits, which search queries lead there and where people leave. Avoid buying traffic, link schemes and automatically generated pages: they violate search engine policies and can harm your site’s visibility for a long time."
       ],
       [
         "Review one change at a time",
-        "Write down the starting observation and the change: for example, moving a buried download link beside its description. Review comparable periods and note other changes, such as a new article or seasonal interest. A rise or fall does not establish a cause by itself. Google’s Search Essentials also makes clear that meeting its requirements does not guarantee crawling, indexing or display. Use the evidence to choose a useful next improvement rather than promise a traffic target."
+        "When you make a change, such as a new title, a rewritten introduction or more internal links, note the date and what you changed, then wait several weeks before judging the effect, because search results move slowly. Changing many things at once makes it impossible to know what worked. Over months, these small, recorded experiments build a clear picture of what your audience values. Traffic growth on small sites is usually slow and steady, built page by page."
       ]
     ],
-    "takeaway": "Pick one important page. Check its answer, incoming internal link and next action, then record exactly what you will measure.",
+    "takeaway": "Define a useful visit, write the most complete answer to one real question, check it in Search Console, share it where the question is asked and change one thing at a time.",
     "sources": [
       [
         "Google Search Essentials",
@@ -2479,20 +3237,35 @@
       [
         "Google: Creating helpful, reliable, people-first content",
         "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      ],
+      [
+        "Google Search Console",
+        "https://search.google.com/search-console/about"
+      ],
+      [
+        "Google Search Central: Spam policies",
+        "https://developers.google.com/search/docs/essentials/spam-policies"
       ]
     ],
     "focusKeyphrase": "how to get more website traffic",
     "originalGuid": "https://sakkemoto.com/?p=2538",
     "sectionLinks": [
       {
-        "section": 2,
-        "before": "If a reader cannot use the page or download, follow the ",
+        "section": 3,
+        "before": "Page speed is covered step by step in ",
         "path": "/optimizing-website-speed/",
-        "text": "website speed and task-checking guide",
-        "after": " before expanding distribution."
+        "text": "how to improve a small business website’s speed",
+        "after": "."
+      },
+      {
+        "section": 4,
+        "before": "To turn visitors into readers who come back, see ",
+        "path": "/email-for-blog-growth/",
+        "text": "email marketing for bloggers",
+        "after": "."
       }
     ],
-    "modifiedDate": "2026-12-06",
+    "modifiedDate": "2026-12-12",
     "seoTitle": "How to Get More Website Traffic"
   },
   {
