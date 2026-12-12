@@ -1,6 +1,6 @@
 'use strict';
 
-// The tools do not use storage, analytics or network requests.
+// The tools do not use analytics or network requests. Only the reader's light/dark choice is kept, on their own device.
 document.querySelectorAll('[data-print]').forEach(button => {
   button.addEventListener('click', () => window.print());
 });
@@ -172,5 +172,17 @@ document.querySelectorAll('[data-copy-target]').forEach(button => {
       field.select();
       status.textContent = 'The text is selected. Use your device’s Copy command.';
     }
+  });
+});
+
+// Light or dark mode: remembered on this device only when the reader switches it.
+document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+  const root = document.documentElement;
+  const label = () => button.setAttribute('aria-label', root.dataset.theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  label();
+  button.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('sakkemoto-theme', root.dataset.theme); } catch { /* storage unavailable */ }
+    label();
   });
 });

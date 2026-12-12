@@ -11,6 +11,8 @@ import re
 import shutil
 import xml.etree.ElementTree as ET
 from planning_pages import TOOLS as PLANNING_TOOLS, tool_cards, build_pages
+import money_pages
+from money_pages import TOOLS as MONEY_TOOLS
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist'
@@ -28,6 +30,8 @@ ADSENSE_META = ('<meta name="google-adsense-account" content="ca-'+ADSENSE['publ
 TOPIC_BY_NAME = {topic['name']: topic for topic in TOPICS}
 H = html.escape
 TODAY = '2026-12-04'
+THEME_SCRIPT = "<script>(function(){var t;try{t=localStorage.getItem('sakkemoto-theme')}catch(e){}document.documentElement.dataset.theme=t==='dark'||t==='light'?t:(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>"
+THEME_BUTTON = '<button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Light or dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>'
 ASSET_VERSION = hashlib.sha256((ROOT/'assets/style.css').read_bytes()+(ROOT/'assets/app.js').read_bytes()).hexdigest()[:12]
 
 
@@ -51,12 +55,12 @@ def shell(title, description, body, path='/', active='', social_type='website'):
     robots = 'index,follow' if PRODUCTION else 'noindex,nofollow'
     canonical = ORIGIN + path
     return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8">{ADSENSE_META}<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8">{ADSENSE_META}<meta name="viewport" content="width=device-width,initial-scale=1">{THEME_SCRIPT}
 <title>{H(title)} · Sakkemoto</title><meta name="description" content="{H(description, quote=True)}"><meta name="robots" content="{robots}">
 <link rel="canonical" href="{H(canonical, quote=True)}"><link rel="alternate" type="application/rss+xml" title="Sakkemoto guides" href="/feed.xml"><meta property="og:title" content="{H(title, quote=True)}"><meta property="og:description" content="{H(description, quote=True)}"><meta property="og:type" content="{social_type}"><meta property="og:site_name" content="Sakkemoto"><meta property="og:url" content="{H(canonical, quote=True)}"><meta property="og:image" content="{H(ORIGIN)}/assets/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="600"><meta property="og:image:alt" content="Sakkemoto — make room for what comes next"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{H(title, quote=True)}"><meta name="twitter:description" content="{H(description, quote=True)}"><meta name="twitter:image" content="{H(ORIGIN)}/assets/social.png"><meta name="theme-color" content="#143e34">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css?v={ASSET_VERSION}"><script src="/assets/app.js?v={ASSET_VERSION}" defer></script></head>
 <body><a href="#main" class="skip">Skip to content</a>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Sakkemoto home">{mark()}<span>sakkemoto<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation">{nav}</nav><a class="search-link" href="/guides/#search" aria-label="Find a guide"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8"/></svg><span>Find a guide</span></a></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Sakkemoto home">{mark()}<span>sakkemoto<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation">{nav}</nav><div class="header-tools"><a class="search-link" href="/guides/#search" aria-label="Find a guide"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8"/></svg><span>Find a guide</span></a>{THEME_BUTTON}</div></div></header>
 <main id="main">{body}</main>
 <footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/">{mark()}<span>sakkemoto.</span></a><p>A clearer head.<br>A more considered next step.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="/guides/">All guides</a><a href="/topics/">Topic collections</a><a href="/tools/">Free tools</a><a href="/free-e-books/">Free workbooks</a><a href="/feed.xml">RSS feed</a><a href="/about/">Our story</a></div><div><strong>The details</strong><a href="/editorial-policy/">Editorial approach</a><a href="/advertising/">Advertising &amp; links</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms-of-service/">Terms</a><a href="/disclaimer/">Disclaimer</a></div></div></div><div class="footer-bottom"><span>© 2026 Sakkemoto. Established 2021.</span><span>General education. Your circumstances matter.</span></div></div></footer>
 </body></html>'''
@@ -142,6 +146,7 @@ def related_articles(article):
       41261:[43018,27135,42790],27135:[36469,42597,41261],36469:[27135,42597,43018],43018:[41261,46597,27135],42739:[42794,44774,42709],44774:[42135,42739,62921]
     })
     preferred.update({4091:[18,3435,42748],18:[62921,36747,4091],62921:[44774,42135,46597],2538:[31675,3435,38168]})
+    preferred.update({70002:[70005,42790,36747],70003:[70004,30458,63645],70004:[70006,38891,44780],70005:[70002,29496,36747],70006:[44768,70004,70003]})
     by_id = {a['id']:a for a in ARTICLES}
     ids = preferred.get(article['id'],[a['id'] for a in ARTICLES if a['category']==article['category'] and a['id']!=article['id']][:3])
     return [by_id[id] for id in ids if id in by_id]
@@ -168,9 +173,9 @@ def article_page(a):
 
 def tools_page():
     body = '''<section class="wrap page-intro"><p class="eyebrow">A LITTLE CLARITY, ON THE HOUSE</p><h1>Plan your monthly budget.<br><em>See the numbers clearly.</em></h1><p>Simple tools for a considered plan. No sign-up, no stored figures.</p></section><section class="wrap tools-layout" id="budget-planner"><div class="tool-panel"><div class="tool-title"><span class="eyebrow">YOUR MONTH AT A GLANCE</span><h2>Budget planner</h2><p>Use the same currency and monthly period for every figure.</p></div><form id="budget-form"><label for="income">Monthly income</label><div class="number-field"><input id="income" name="income" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="2400" required></div><div class="input-pair"><div><label for="essentials">Essential costs</label><input id="essentials" name="essentials" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="1450" required></div><div><label for="flexible">Flexible costs</label><input id="flexible" name="flexible" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="450" required></div></div><label for="savings">Planned savings</label><input id="savings" name="savings" type="number" min="0" max="1000000000000" step="0.01" inputmode="decimal" value="300" required><div class="form-actions"><button class="button" type="submit">Update my plan</button><button class="quiet-button" type="button" id="budget-clear">Clear figures</button></div><div class="budget-result" role="status" aria-live="polite"><span id="balance-label">Room in this plan</span><output id="balance">200.00</output><p id="balance-note">Illustrative starting figures. Change them to explore your own plan.</p></div><button class="text-link quiet-button" type="button" id="budget-download">Download this plan as CSV</button></form></div><aside class="tools-aside"><div class="advice-card"><span class="eyebrow">A PLAN, NOT A VERDICT</span><h2>Start with what<br>you know.</h2><p>Include bills and day-to-day costs. Label estimates. A negative result shows a gap in the entered figures; it does not assess your circumstances.</p><a class="text-link" href="/financial-freedom-habits/">Build a money-review habit</a></div><p class="privacy-note">These tools calculate in your browser. Entries are not saved or sent by the tools. Closing or refreshing clears your changes. A downloaded file contains the figures you chose.</p><a class="download-link" href="/downloads/monthly-budget.csv" download>Download a blank budget template</a><p><a href="/free-e-books/">Explore the printable workbooks</a></p></aside></section><section class="wrap section"><div class="savings-panel" id="savings-milestone"><div><p class="eyebrow">ONE MILESTONE AT A TIME</p><h2>Savings<br><em>milestone planner.</em></h2><p>Calculate how much remains and the number of contributions needed. No interest or investment return is assumed.</p><a class="text-link" href="/emergency-fund-importance-start/">Read the emergency fund guide</a></div><form id="milestone-form"><div class="input-pair"><div><label for="target">Target amount</label><input id="target" type="number" min="0" max="1000000000000" step="0.01" value="300" required></div><div><label for="saved">Already saved</label><input id="saved" type="number" min="0" max="1000000000000" step="0.01" value="0" required></div></div><label for="contribution">Amount per contribution</label><input id="contribution" type="number" min="0.01" max="1000000000000" step="0.01" value="25" required><button class="button" type="submit">Calculate contributions</button><p id="milestone-result" class="milestone-result" role="status" aria-live="polite">300.00 remaining · 12 contributions of 25.00</p></form></div></section>'''
-    body = body.replace('<section class="wrap tools-layout"', tool_cards()+'<section class="wrap tools-layout"', 1)
-    body = body.replace('Plan your monthly budget.<br><em>See the numbers clearly.</em>', 'Make a clearer plan.<br><em>For your money and your work.</em>').replace('Simple tools for a considered plan. No sign-up, no stored figures.', 'Five free tools: define a project, estimate the work, plan your week or explore a monthly budget. No sign-up.')
-    title, description = 'Free Planning Tools for Projects and Budgets', 'Build a project brief, estimate project hours, check weekly capacity or calculate a monthly budget. Free browser-based tools with no account.'
+    body = body.replace('<section class="wrap tools-layout"', money_pages.tool_cards()+tool_cards()+'<section class="wrap tools-layout"', 1)
+    body = body.replace('Plan your monthly budget.<br><em>See the numbers clearly.</em>', 'Make a clearer plan.<br><em>For your money and your work.</em>').replace('Simple tools for a considered plan. No sign-up, no stored figures.', 'Nine free tools: price your work, check your subscriptions, plan debt repayments, make an invoice, plan projects and your week, or explore a monthly budget. No sign-up.')
+    title, description = 'Free Money, Freelance and Planning Tools', 'Calculate a freelance rate, check subscription costs, compare debt payoff methods, make an invoice, plan projects or a monthly budget. Free, no account.'
     write('tools/index.html', with_schema(shell(title, description, body, '/tools/', 'tools'), page_schema('CollectionPage', title, '/tools/', description)))
 
 
@@ -215,9 +220,9 @@ def info_pages():
         ('Tools and limits', '<p>Our calculators show their assumptions and perform arithmetic. They do not connect to a bank or assess financial suitability. Examples of business processes are suggestions to adapt, not guarantees of income.</p>'),
         ('Commercial relationships', '<p>Any future paid placement should be labelled as advertising. Recommendations with a commission relationship should disclose it near the recommendation. This website has no active advertising or affiliate integrations.</p>'),
         ('This edition', f'<p>The {len(ARTICLES)} selected guides in this edition have been rewritten from existing Sakkemoto topics with AI assistance. They include original illustrative exercises; sources are linked where used. We do not claim specialist review or independently tested results. Further original-site content remains under review. The remainder of the original site is being reviewed separately; it has not been deleted from WordPress.</p>')])
-    info_page('privacy-policy', 'PRIVACY NOTICE', 'Know what happens to your information.', 'This notice describes the features implemented in this edition, revised 6 December 2026.', [
+    info_page('privacy-policy', 'PRIVACY NOTICE', 'Know what happens to your information.', 'This notice describes the features implemented in this edition, revised 12 December 2026.', [
         ('Who to contact', publisher_details + '<p>The site is presented under the Sakkemoto name. Privacy questions can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. The publisher name shown here was supplied by the site owner. Any additional operator identification required by applicable law remains subject to operator confirmation. This edition is published through Sites on Cloudflare infrastructure. The public website is sakkemoto.com.</p>'),
-        ('The tools', '<p>Budget and milestone calculations happen in your browser. The site’s tool code does not transmit the entered figures or save them in cookies or local storage. If you download a CSV, that file contains your entries and is saved according to your browser settings.</p>'),
+        ('The tools', '<p>Budget and milestone calculations happen in your browser. The site’s tool code does not transmit the entered figures or save them in cookies or local storage. If you download a CSV, that file contains your entries and is saved according to your browser settings. The invoice maker builds the invoice in your open tab; a PDF you save is created by your own browser. The light/dark switch only remembers your chosen mode on your device; see the <a href="/cookie-policy/">cookie notice</a>.</p>'),
         ('Reading and hosting', '<p>The site’s own code includes no analytics, advertising tags, newsletter registration or account system. This edition is published through Sites on Cloudflare infrastructure and can be read without a Sakkemoto account. Delivering pages requires network requests to the hosting infrastructure. Hosting-related processing is separate from the site’s calculators; see <a href="https://openai.com/policies/privacy-policy/" rel="noopener noreferrer">OpenAI’s privacy information</a> and <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare’s privacy information</a>. The operator must confirm any provider retention periods and applicable international transfer safeguards; these are not established by the calculator code.</p>'),
         ('Email and external links', '<p>If you email us, your provider sends the information in your message to our mailbox. We use it to understand and respond to the request. External links take you to services with their own privacy practices. Avoid including sensitive information in messages.</p>'),
         ('Before advertising is activated', '<p>This notice will need to identify the actual advertising and consent services, information collected, purposes, applicable choices, retention and recipients before those services are enabled. No advertising network is connected in this edition.</p>'),
@@ -230,7 +235,7 @@ def info_pages():
         ('Contact and privacy', '<p>Questions about the site can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. See the <a href="/privacy-policy/">privacy notice</a> and <a href="/disclaimer/">disclaimer</a> for the current website’s scope.</p>'),
         ('Service scope', '<p>Any future accounts, paid services or advertising integrations require a review of the relevant terms and notices before activation. This website does not offer accounts, payments or a subscription service.</p>')])
     info_page('cookie-policy', 'COOKIE NOTICE', 'Cookies and browser storage.', 'What the website code and hosting infrastructure use.', [
-        ('The site code', '<p>The authored site code does not set cookies, use local storage or load advertising and analytics tags. Calculators keep the current figures only in the open page. A downloaded CSV is a file saved at the visitor’s request.</p>'),
+        ('The site code', '<p>The authored site code does not set cookies or load advertising and analytics tags. Calculators keep the current figures only in the open page. A downloaded CSV or PDF is a file saved at the visitor’s request.</p><p>If you use the light/dark switch, your choice is saved in your browser’s local storage under the name sakkemoto-theme, so the next page opens in the same mode. It stays on your device, is not sent to us and contains nothing else. You can remove it by clearing this site’s data in your browser. If you never use the switch, nothing is stored and the site follows your device setting.</p>'),
         ('Hosting security', '<p>This edition is published through Sites on Cloudflare infrastructure; readers do not sign in to Sakkemoto. The absence of cookies in our own code does not establish that hosting infrastructure never processes connection information or uses a service or security cookie. See <a href="https://openai.com/policies/privacy-policy/" rel="noopener noreferrer">OpenAI’s privacy information</a> and <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare’s privacy information</a>. The hosting infrastructure uses the __cf_bm security cookie, observed on sakkemoto.com, to help distinguish legitimate requests from automated traffic. It is separate from the calculator code; visitors can inspect current cookies in their browser. Cookie duration and provider processing may change.</p>'),
         ('Advertising changes', '<p>No advertising network is activated in this edition. Before advertising or other tracking features are added, the notice and any required consent controls must match the services actually used. A decorative cookie banner is not a substitute for a working consent implementation.</p>'),
         ('More information', '<p>Read the <a href="/privacy-policy/">privacy notice</a> or contact <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a> about the site’s use of information.</p>')])
@@ -270,7 +275,7 @@ def advertising_page():
 def llms_txt():
     lines = ['# Sakkemoto', '', '> Practical guides and free browser-based tools for beginners on money habits, small online businesses and focused independent work. '
              'General education, not personal financial, tax or legal advice. Publisher: '+PUBLISHER['name']+'.', '',
-             f'- [All guides]({ORIGIN}/guides/)', f'- [Free tools]({ORIGIN}/tools/)'] + [f'  - [{t["title"]}]({ORIGIN}/tools/{t["slug"]}/): {t["description"]}' for t in PLANNING_TOOLS] + [f'- [Free workbooks]({ORIGIN}/free-e-books/)', f'- [Editorial approach]({ORIGIN}/editorial-policy/)', '']
+             f'- [All guides]({ORIGIN}/guides/)', f'- [Free tools]({ORIGIN}/tools/)'] + [f'  - [{t["title"]}]({ORIGIN}/tools/{t["slug"]}/): {t["description"]}' for t in PLANNING_TOOLS+MONEY_TOOLS] + [f'- [Free workbooks]({ORIGIN}/free-e-books/)', f'- [Editorial approach]({ORIGIN}/editorial-policy/)', '']
     for topic in TOPICS:
         lines += [f'## {topic["title"]}', '', f'{topic["description"]} {ORIGIN}/{topic["slug"]}/', '']
         lines += [f'- [{a["title"]}]({ORIGIN}{link(a["slug"])}): {a["description"]}' for a in ARTICLES if a['category'] == topic['name']] + ['']
@@ -283,7 +288,7 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir(exist_ok=True)
     (OUT/'assets').mkdir(exist_ok=True)
-    for name in ['style.css', 'app.js', 'social.png', 'planning.mjs']:
+    for name in ['style.css', 'app.js', 'social.png', 'planning.mjs', 'money.mjs']:
         shutil.copy2(ROOT/'assets'/name, OUT/'assets'/name)
     for art in (ROOT/'assets').glob('*.svg'):
         shutil.copy2(art, OUT/'assets'/art.name)
@@ -295,17 +300,21 @@ def main():
     collection_pages()
     tools_page()
     build_pages(shell, write, ORIGIN)
+    money_pages.build_pages(shell, write, ORIGIN)
     info_pages()
     resources_page()
     advertising_page()
     rss_feed()
     llms_txt()
     write('404.html', shell('This page is not here', 'Find a useful guide or return to Sakkemoto.', '<section class="wrap page-intro"><p class="eyebrow">PAGE NOT FOUND</p><h1>A different<br><em>starting point.</em></h1><p>This address does not have a page in this edition.</p><a class="button" href="/guides/">Explore the guides</a></section>', '/404.html').replace('content="index,follow"', 'content="noindex,follow"'))
+    if PRODUCTION:
+        # Authorised sellers record for the verified AdSense publisher (Google's standard line).
+        write('ads.txt', 'google.com, '+ADSENSE['publisherId']+', DIRECT, f08c47fec0942fa0\n')
     write('robots.txt', 'User-agent: *\n'+('Allow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n' if PRODUCTION else 'Disallow: /\n'))
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', ns)
     urlset=ET.Element('{'+ns+'}urlset')
-    paths=['/', '/advertising/', '/topics/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]+[c['path'] for c in COLLECTIONS]+['/tools/'+t['slug']+'/' for t in PLANNING_TOOLS]
+    paths=['/', '/advertising/', '/topics/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]+[c['path'] for c in COLLECTIONS]+['/tools/'+t['slug']+'/' for t in PLANNING_TOOLS+MONEY_TOOLS]
     for path in paths:
         url=ET.SubElement(urlset,'{'+ns+'}url')
         ET.SubElement(url,'{'+ns+'}loc').text=ORIGIN+path
