@@ -2,7 +2,7 @@
   "name": "sakkemoto-sites",
   "private": true,
   "scripts": {
-    "build": "python3 scripts/build.py && python3 scripts/check.py && python3 scripts/seo_audit.py && node scripts/check_planning.mjs && python3 scripts/build_worker.py && node scripts/check_worker.mjs",
+    "build": "python3 scripts/build.py && python3 scripts/check.py && python3 scripts/seo_audit.py && node scripts/check_planning.mjs && node scripts/check_money.mjs && python3 scripts/build_worker.py && node scripts/check_worker.mjs",
     "dev": "node scripts/dev.mjs"
   }
 }

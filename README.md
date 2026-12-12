@@ -14,12 +14,17 @@ Python 3 standard library; no package installation is required:
 SITE_MODE=production SITE_ORIGIN=https://sakkemoto.com python3 scripts/build.py
 SITE_MODE=production python3 scripts/check.py
 node scripts/check_planning.mjs
+node scripts/check_money.mjs
 python3 scripts/prepare_pages.py
 ```
 
 The default build without SITE_MODE=production is a noindex preview.
-The production build contains 81 HTML pages, including 52 rewritten guides,
-three main hubs, nine focused collections and the three planning tools.
+The production build contains 91 HTML pages, including 58 guides,
+three main hubs, nine focused collections, the three planning tools and the
+four money and freelance tools (rate, subscriptions, debt payoff, invoice).
+Production also writes ads.txt for the verified AdSense publisher.
+The homepage (content/landing.html) has a "Where do I start?" picker, and
+every page has a light/dark switch that stores only the chosen mode locally.
 The Pages adapter adds 32 HTML redirect pages and .nojekyll.
 GitHub Pages does not support the previous Worker HTTP 301 rules or custom
 response headers; the legacy redirects use HTML refreshes and canonical links.

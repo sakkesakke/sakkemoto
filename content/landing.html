@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(){var t;try{t=localStorage.getItem('sakkemoto-theme')}catch(e){}document.documentElement.dataset.theme=t==='dark'||t==='light'?t:(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
 <title>Financial Freedom for Beginners | Sakkemoto</title>
 <meta name="description" content="Explore financial freedom for beginners through practical guides on money habits, home business and focused work. Start with one useful step.">
 <meta name="robots" content="{{ROBOTS}}">
@@ -76,6 +77,46 @@ footer small{display:block;max-width:650px;font-size:var(--text-sm);margin-top:v
 @media(max-width:720px){
 .header-row{min-height:88px;flex-wrap:wrap;padding-block:var(--space-2)}nav{gap:var(--space-3)}.grid,.approach{grid-template-columns:1fr}.section-heading,.footer-row{display:block}.section-heading p{max-width:30ch}.guide{padding:var(--space-3)}.guide .topic{margin-bottom:var(--space-3)}.approach{gap:var(--space-3)}.footer-links{margin-top:var(--space-2)}h1 br{display:none}
 }
+html[data-theme=dark]{color-scheme:dark;--background:#0f1a16;--surface:#13211c;--ink:#e3ece5;--muted:#a3b5aa;--accent:#8cc7a1;--border:#2a3d35;--shadow-sm:0 8px 24px #0006}
+body{transition:background .3s,color .3s}
+.header-tools{display:flex;align-items:center;gap:var(--space-3)}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--border);border-radius:50%;background:none;color:var(--ink);padding:0;cursor:pointer;transition:transform .3s,background var(--transition)}
+.theme-toggle:hover{transform:rotate(-15deg);background:var(--surface)}
+.theme-toggle:focus-visible,.picker button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.theme-toggle svg{width:19px;height:19px}.theme-toggle .moon{display:none}
+html[data-theme=dark] .theme-toggle .sun{display:none}html[data-theme=dark] .theme-toggle .moon{display:block}
+.hero h1 em{background:linear-gradient(90deg,var(--accent),#c86c3d,var(--accent));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.picker{padding-block:var(--space-8);border-top:1px solid var(--border)}
+.picker-head{max-width:680px;margin-bottom:var(--space-4)}
+.picker-head p:not(.eyebrow){color:var(--muted)}
+.picker-card{border:1px solid var(--border);border-radius:16px;background:var(--surface);padding:clamp(20px,4vw,48px);box-shadow:var(--shadow-sm);position:relative;overflow:hidden}
+.picker-progress{position:absolute;left:0;top:0;height:4px;background:var(--accent);width:0;transition:width .45s ease}
+.picker-q{font-family:var(--font-display);font-size:var(--text-lg);margin-bottom:var(--space-3)}
+.picker-q span{display:block;font-family:var(--font-body);font-size:var(--text-sm);color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.picker-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.picker-options.time{grid-template-columns:repeat(3,minmax(0,1fr))}
+.picker-options button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;font:inherit;color:var(--ink);background:var(--background);border:1px solid var(--border);border-radius:10px;padding:18px;cursor:pointer;transition:transform var(--transition),border-color var(--transition),box-shadow var(--transition)}
+.picker-options button:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-sm)}
+.picker-options b{font-size:var(--text-base)}.picker-options small{color:var(--muted);font-size:var(--text-sm);line-height:1.45}
+.picker-options .icon{font-size:26px;line-height:1}
+.picker-step,.picker-result{animation:fadeup .45s ease both}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.picker-back{margin-top:var(--space-3);background:none;border:0;padding:0;color:var(--accent);font:inherit;font-size:var(--text-sm);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.route{list-style:none;counter-reset:step;padding:0;margin:var(--space-3) 0;display:grid;gap:12px}
+.route li{counter-increment:step;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--background);animation:fadeup .45s ease both}
+.route li:nth-child(2){animation-delay:.08s}.route li:nth-child(3){animation-delay:.16s}.route li:nth-child(4){animation-delay:.24s}
+.route li::before{content:counter(step);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--surface);font-family:var(--font-display);font-size:20px}
+.route strong{display:block}.route a{font-weight:700;font-size:var(--text-sm)}.route p{margin:4px 0;color:var(--muted);font-size:var(--text-sm)}
+.today{border-left:4px solid #c86c3d;padding:12px 16px;background:var(--background);border-radius:0 8px 8px 0}
+.picker-fallback{columns:2;padding-left:20px}
+.tools-strip{padding-block:var(--space-8);border-top:1px solid var(--border)}
+.tools-strip .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tools-strip .guide .topic{margin-bottom:var(--space-2)}
+.new-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;background:#c86c3d;color:#fff;border-radius:20px;padding:2px 10px;margin-left:8px;vertical-align:middle}
+@media(max-width:900px){.picker-options,.tools-strip .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.picker-options,.picker-options.time,.tools-strip .grid{grid-template-columns:1fr}.picker-fallback{columns:1}}
+@media(prefers-reduced-motion:reduce){.hero h1 em{animation:none}.picker-step,.picker-result,.route li{animation:none}}
 </style>
 </head>
 <body>
@@ -86,7 +127,7 @@ footer small{display:block;max-width:650px;font-size:var(--text-sm);margin-top:v
 <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M38 6H21a11 11 0 0 0 0 22h6a3 3 0 0 1 0 6H10l4 8h13a11 11 0 0 0 0-22h-6a3 3 0 0 1 0-6h13z"/></svg>
 <span>sak<span style="letter-spacing:-2px">k</span>emoto.</span>
 </a>
-<nav aria-label="Main navigation"><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="#approach">Our approach</a></nav>
+<div class="header-tools"><nav aria-label="Main navigation"><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="#approach">Our approach</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Light or dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button></div>
 </div>
 </header>
 <main id="main">
@@ -94,8 +135,46 @@ footer small{display:block;max-width:650px;font-size:var(--text-sm);margin-top:v
 <p class="eyebrow">Money habits. Independent work. Clearer decisions.</p>
 <h1 id="hero-title">A clearer path <br>to <em>financial freedom.</em></h1>
 <p class="intro">Simple money habits, small business ideas and focused work. Practical guides for beginners, with clear examples and a manageable next step.</p>
-<a class="cta" href="#guides">Find your starting point</a>
+<a class="cta" href="#start">Find your starting point</a>
 <p class="hero-note">Sakkemoto · Exploring money and online business since 2021.</p>
+</section>
+<section class="wrap picker" id="start" aria-labelledby="start-title">
+<div class="picker-head"><p class="eyebrow">Where do I start?</p><h2 id="start-title">Two quick taps to <em>your next step.</em></h2><p>Tell us what you want to sort out and how much time you have. You get a short route: a guide, a free tool and one small thing to do today. Nothing is saved.</p></div>
+<div class="picker-card" data-picker hidden><div class="picker-progress" aria-hidden="true"></div>
+<div class="picker-step" data-step="goal"><p class="picker-q" id="q-goal"><span>Question 1 of 2</span>What do you want to sort out first?</p>
+<div class="picker-options" role="group" aria-labelledby="q-goal">
+<button type="button" data-goal="money"><span class="icon" aria-hidden="true">🧾</span><b>My monthly money</b><small>See where it goes and make a plan you can check.</small></button>
+<button type="button" data-goal="debt"><span class="icon" aria-hidden="true">⛰️</span><b>Paying off debt</b><small>Choose an order and see when you could be clear.</small></button>
+<button type="button" data-goal="spending"><span class="icon" aria-hidden="true">💧</span><b>Money leaking away</b><small>Subscriptions, small habits and forgotten costs.</small></button>
+<button type="button" data-goal="freelance"><span class="icon" aria-hidden="true">🏷️</span><b>Pricing my freelance work</b><small>A rate that covers your costs, tax and quiet weeks.</small></button>
+<button type="button" data-goal="business"><span class="icon" aria-hidden="true">🌱</span><b>Starting a side business</b><small>Test a small offer before you spend much.</small></button>
+<button type="button" data-goal="time"><span class="icon" aria-hidden="true">⏱️</span><b>Time for important work</b><small>Make room for it in the week you actually have.</small></button>
+</div></div>
+<div class="picker-step" data-step="time" hidden><p class="picker-q" id="q-time"><span>Question 2 of 2</span>How much time do you have right now?</p>
+<div class="picker-options time" role="group" aria-labelledby="q-time">
+<button type="button" data-time="quick"><span class="icon" aria-hidden="true">☕</span><b>About 5 minutes</b><small>One quick, useful check.</small></button>
+<button type="button" data-time="evening"><span class="icon" aria-hidden="true">🌙</span><b>An evening</b><small>Read, try the tool, decide one step.</small></button>
+<button type="button" data-time="weekend"><span class="icon" aria-hidden="true">📅</span><b>A weekend</b><small>Go deeper and set up a routine.</small></button>
+</div><button type="button" class="picker-back" data-back>← Change my first answer</button></div>
+<div class="picker-result" data-result hidden tabindex="-1" aria-live="polite"></div>
+</div>
+<ul class="picker-fallback" data-picker-fallback>
+<li><a href="/budgeting-plan-for-beginners-2025/">My monthly money: budgeting for beginners</a></li>
+<li><a href="/debt-snowball-vs-avalanche/">Paying off debt: snowball or avalanche</a></li>
+<li><a href="/subscription-audit/">Money leaking away: a subscription audit</a></li>
+<li><a href="/freelance-hourly-rate/">Pricing freelance work: set your hourly rate</a></li>
+<li><a href="/how-to-start-a-side-hustle/">Starting a side business next to a job</a></li>
+<li><a href="/time-management-tips-2/">Time for important work: a realistic plan</a></li>
+</ul>
+</section>
+<section class="wrap tools-strip" aria-labelledby="tools-title">
+<div class="section-heading"><h2 id="tools-title">Free tools. <em>No sign-up.</em></h2><p>Everything runs in your browser. Nothing is saved or sent. <a href="/tools/">All nine tools</a></p></div>
+<div class="grid">
+<article class="guide" data-reveal><span class="topic">Freelance <span class="new-badge">NEW</span></span><h3>What should I charge per hour?</h3><p>Turn your target income, costs and billable hours into a minimum rate.</p><a href="/tools/freelance-rate-calculator/">Open the rate calculator</a></article>
+<article class="guide" data-reveal><span class="topic">Money <span class="new-badge">NEW</span></span><h3>Which debt should go first?</h3><p>Compare snowball and avalanche with your own balances and rates.</p><a href="/tools/debt-payoff-calculator/">Open the debt planner</a></article>
+<article class="guide" data-reveal><span class="topic">Money <span class="new-badge">NEW</span></span><h3>What do my subscriptions cost?</h3><p>See one monthly and yearly total, with the rarely used ones marked.</p><a href="/tools/subscription-cost-calculator/">Check my subscriptions</a></article>
+<article class="guide" data-reveal><span class="topic">Freelance <span class="new-badge">NEW</span></span><h3>Need to send an invoice?</h3><p>Fill in the details and print it or save it as a PDF.</p><a href="/tools/invoice-generator/">Make an invoice</a></article>
+</div>
 </section>
 <section class="wrap guides" id="guides" aria-labelledby="guides-title">
 <div class="section-heading"><h2 id="guides-title">Start with <em>something useful.</em></h2><p><a href="/money/">Money essentials</a> · <a href="/online-business/">Online business</a> · <a href="/work-smarter/">Work smarter</a></p></div>
@@ -143,6 +222,37 @@ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entr
 items.forEach(item=>{item.classList.add('reveal-ready');observer.observe(item)});
 setTimeout(()=>items.forEach(item=>item.classList.add('is-visible')),2500);
 }
+</script>
+<script>
+(function(){
+var root=document.documentElement,toggle=document.querySelector('[data-theme-toggle]');
+function label(){toggle.setAttribute('aria-label',root.dataset.theme==='dark'?'Switch to light mode':'Switch to dark mode')}
+label();toggle.addEventListener('click',function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('sakkemoto-theme',root.dataset.theme)}catch(e){}label()});
+var card=document.querySelector('[data-picker]');if(!card)return;
+card.hidden=false;document.querySelector('[data-picker-fallback]').hidden=true;
+var steps={goal:card.querySelector('[data-step="goal"]'),time:card.querySelector('[data-step="time"]')},result=card.querySelector('[data-result]'),bar=card.querySelector('.picker-progress'),goal=null;
+var G={
+money:{name:'your monthly money',guide:['/budgeting-plan-for-beginners-2025/','Budgeting for beginners: build a plan you can check'],guide2:['/50-30-20-budget-rule/','The 50/30/20 rule as a starting point'],tool:['/tools/#budget-planner','Monthly budget planner'],extra:['/free-e-books/#money-workbook','Print the free money workbook'],today:'Write down your income and your three biggest fixed costs this month. That is the start of a plan.'},
+debt:{name:'paying off debt',guide:['/debt-snowball-vs-avalanche/','Snowball or avalanche: how to choose'],guide2:['/escape-paycheck-trap/','Living paycheck to paycheck: map the gap first'],tool:['/tools/debt-payoff-calculator/','Debt payoff planner'],extra:['/tools/subscription-cost-calculator/','Free up money with the subscription checker'],today:'Collect the balance, interest rate and minimum payment of every debt in one list.'},
+spending:{name:'money leaking away',guide:['/subscription-audit/','A 30-minute subscription audit'],guide2:['/spending-habits-psychology-of-spending-control/','Spending triggers, without judging yourself'],tool:['/tools/subscription-cost-calculator/','Subscription cost checker'],extra:['/effective-money-management-strategies/','Track monthly expenses and bill dates'],today:'Open your app store’s subscriptions page and list everything that renews.'},
+freelance:{name:'pricing your freelance work',guide:['/freelance-hourly-rate/','How to set a freelance rate you can live on'],guide2:['/freelancer-financial-resilience/','Budgeting with irregular income'],tool:['/tools/freelance-rate-calculator/','Freelance rate calculator'],extra:['/tools/invoice-generator/','Make your next invoice'],today:'Count last month’s hours: how many could you actually bill?'},
+business:{name:'starting a side business',guide:['/how-to-start-a-side-hustle/','Start a side hustle while working full time'],guide2:['/home-businesses/','Define a small, useful offer'],tool:['/tools/project-brief-builder/','Project brief builder'],extra:['/free-e-books/#small-offer-workbook','Print the small-offer workbook'],today:'Write one sentence: who you would help, with what, and how you would deliver it.'},
+time:{name:'time for important work',guide:['/time-management-tips-2/','Make a realistic work plan'],guide2:['/pomodoro-technique/','Use the Pomodoro technique thoughtfully'],tool:['/tools/weekly-capacity-planner/','Weekly capacity planner'],extra:['/tools/project-time-estimator/','Estimate how long a project takes'],today:'Block one 45-minute slot in your calendar for the task that matters most.'}};
+function a(l){return '<a href="'+l[0]+'">'+l[1]+'</a>'}
+function li(t,l,p){return '<li><div><strong>'+t+'</strong><p>'+p+'</p>'+a(l)+'</div></li>'}
+function show(name){steps.goal.hidden=name!=='goal';steps.time.hidden=name!=='time';result.hidden=name!=='result';bar.style.width=name==='goal'?'0':name==='time'?'50%':'100%'}
+card.querySelectorAll('[data-goal]').forEach(function(b){b.addEventListener('click',function(){goal=G[b.dataset.goal];show('time');steps.time.querySelector('button').focus()})});
+card.querySelector('[data-back]').addEventListener('click',function(){show('goal');steps.goal.querySelector('button').focus()});
+card.querySelectorAll('[data-time]').forEach(function(b){b.addEventListener('click',function(){
+var t=b.dataset.time,g=goal,items;
+if(t==='quick')items=li('Try the tool with rough figures',g.tool,'Five minutes is enough for a first picture. Exact numbers can come later.')+li('Save the guide for later',g.guide,'Read it when you have a quiet moment.');
+else if(t==='evening')items=li('Read the guide',g.guide,'About 5 minutes of reading, with an example.')+li('Use the free tool',g.tool,'Enter your own figures. Nothing is saved.')+li('Go one step further',g.guide2,'Optional, if you still have energy.');
+else items=li('Read the guide',g.guide,'Start with the explanation and the worked example.')+li('Use the free tool',g.tool,'Try your real figures and one alternative.')+li('Go deeper',g.extra,'Turn the result into something you will use again.')+li('Plan a check-in',g.guide2,'Set a date next month to look again.');
+result.innerHTML='<p class="picker-q"><span>Your route</span>A starting point for '+g.name+'.</p><ol class="route">'+items+'</ol><p class="today"><strong>Do today:</strong> '+g.today+'</p><button type="button" class="picker-back" data-restart>↺ Start again</button>';
+show('result');result.focus({preventScroll:true});
+result.querySelector('[data-restart]').addEventListener('click',function(){goal=null;show('goal');steps.goal.querySelector('button').focus()});
+})});
+})();
 </script>
 </body>
 </html>

@@ -29,6 +29,7 @@ jobs:
       - run: python3 scripts/build.py
       - run: python3 scripts/check.py
       - run: node scripts/check_planning.mjs
+      - run: node scripts/check_money.mjs
       - run: python3 scripts/prepare_pages.py
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
