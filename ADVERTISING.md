@@ -25,7 +25,7 @@ No application, ad activation, advertising contract, tax submission or bank oper
 
 ## Public transparency and current checks
 
-`/advertising/` states the implemented edition has no active display advertising, sponsorship or affiliate tracking. It describes the intended labelling and editorial approach without claiming approval. Privacy and cookie text now identify the public Render test host; an absence of tracking in authored code is not a claim about all infrastructure processing. The owner supplied the public publisher name Sakkemoto, country Morocco and existing contact info@sakkemoto.com. These do not establish full legal identity, ad-account eligibility or the remaining applicable arrangements.
+`/advertising/` states the implemented edition has no active display advertising, sponsorship or affiliate tracking. It describes the intended labelling and editorial approach without claiming approval. Privacy and cookie text now identify the public Render test host; an absence of tracking in authored code is not a claim about all infrastructure processing. The owner supplied the public publisher name Sakkemoto and existing contact info@sakkemoto.com. No publisher country is shown publicly. These do not establish full legal identity, ad-account eligibility or the remaining applicable arrangements.
 
 Official sources checked 4 December 2026:
 - https://support.google.com/adsense/answer/9724?hl=en
