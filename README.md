@@ -25,8 +25,8 @@ GitHub Pages does not support the previous Worker HTTP 301 rules or custom
 response headers; the legacy redirects use HTML refreshes and canonical links.
 
 Edit content/articles.json, content/topics.json, content/collections.json and
-content/publisher.json. Public publisher details are Sakkemoto, Morocco,
-info@sakkemoto.com. Browser calculators do not transmit or persist entries.
+content/publisher.json. Public publisher details are Sakkemoto and
+info@sakkemoto.com; no publisher country is shown. Browser calculators do not transmit or persist entries.
 Output is dist/; migration data and raw source are not published as site assets.
 
 ## Source and deployment

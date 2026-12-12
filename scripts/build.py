@@ -198,7 +198,7 @@ def resources_page():
 
 
 def info_pages():
-    publisher_details = f'<p>Publisher: {H(PUBLISHER["name"])}. Publisher country: {H(PUBLISHER["country"])}.</p>'
+    publisher_details = f'<p>Publisher: {H(PUBLISHER["name"])}.</p>'
     info_page('about', 'CURIOUS SINCE 2021', 'A clearer way forward.', 'Sakkemoto explores the everyday decisions behind money, independent work and a more considered life.', [
         ('Publisher', publisher_details),
         ('Our starting point', '<p>Sakkemoto began in March 2021 as a place to explore financial freedom and online business. This new edition puts practical explanations, honest limits and useful next steps at the centre.</p>'),
@@ -216,7 +216,7 @@ def info_pages():
         ('Commercial relationships', '<p>Any future paid placement should be labelled as advertising. Recommendations with a commission relationship should disclose it near the recommendation. This website has no active advertising or affiliate integrations.</p>'),
         ('This edition', f'<p>The {len(ARTICLES)} selected guides in this edition have been rewritten from existing Sakkemoto topics with AI assistance. They include original illustrative exercises; sources are linked where used. We do not claim specialist review or independently tested results. Further original-site content remains under review. The remainder of the original site is being reviewed separately; it has not been deleted from WordPress.</p>')])
     info_page('privacy-policy', 'PRIVACY NOTICE', 'Know what happens to your information.', 'This notice describes the features implemented in this edition, revised 6 December 2026.', [
-        ('Who to contact', publisher_details + '<p>The site is presented under the Sakkemoto name. Privacy questions can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. The publisher name and country shown here were supplied by the site owner. Any additional operator identification required by applicable law remains subject to operator confirmation. This edition is published through Sites on Cloudflare infrastructure. The public website is sakkemoto.com.</p>'),
+        ('Who to contact', publisher_details + '<p>The site is presented under the Sakkemoto name. Privacy questions can be sent to <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>. The publisher name shown here was supplied by the site owner. Any additional operator identification required by applicable law remains subject to operator confirmation. This edition is published through Sites on Cloudflare infrastructure. The public website is sakkemoto.com.</p>'),
         ('The tools', '<p>Budget and milestone calculations happen in your browser. The site’s tool code does not transmit the entered figures or save them in cookies or local storage. If you download a CSV, that file contains your entries and is saved according to your browser settings.</p>'),
         ('Reading and hosting', '<p>The site’s own code includes no analytics, advertising tags, newsletter registration or account system. This edition is published through Sites on Cloudflare infrastructure and can be read without a Sakkemoto account. Delivering pages requires network requests to the hosting infrastructure. Hosting-related processing is separate from the site’s calculators; see <a href="https://openai.com/policies/privacy-policy/" rel="noopener noreferrer">OpenAI’s privacy information</a> and <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare’s privacy information</a>. The operator must confirm any provider retention periods and applicable international transfer safeguards; these are not established by the calculator code.</p>'),
         ('Email and external links', '<p>If you email us, your provider sends the information in your message to our mailbox. We use it to understand and respond to the request. External links take you to services with their own privacy practices. Avoid including sensitive information in messages.</p>'),
@@ -269,7 +269,7 @@ def advertising_page():
 
 def llms_txt():
     lines = ['# Sakkemoto', '', '> Practical guides and free browser-based tools for beginners on money habits, small online businesses and focused independent work. '
-             'General education, not personal financial, tax or legal advice. Publisher: '+PUBLISHER['name']+', '+PUBLISHER['country']+'.', '',
+             'General education, not personal financial, tax or legal advice. Publisher: '+PUBLISHER['name']+'.', '',
              f'- [All guides]({ORIGIN}/guides/)', f'- [Free tools]({ORIGIN}/tools/)'] + [f'  - [{t["title"]}]({ORIGIN}/tools/{t["slug"]}/): {t["description"]}' for t in PLANNING_TOOLS] + [f'- [Free workbooks]({ORIGIN}/free-e-books/)', f'- [Editorial approach]({ORIGIN}/editorial-policy/)', '']
     for topic in TOPICS:
         lines += [f'## {topic["title"]}', '', f'{topic["description"]} {ORIGIN}/{topic["slug"]}/', '']
