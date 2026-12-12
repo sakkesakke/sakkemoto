@@ -5,7 +5,7 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
-from build import ARTICLES, TOPIC_BY_NAME, related_articles, PLANNING_TOOLS
+from build import ARTICLES, TOPIC_BY_NAME, related_articles, PLANNING_TOOLS, MONEY_TOOLS
 
 ROOT=Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
@@ -35,7 +35,7 @@ for p in pages.values():
     for url in set(p.links):
         u=urlsplit(url)
         if not u.scheme and u.path in pages:incoming[u.path]+=1
-expected_pages=25+len(ARTICLES)+len(PLANNING_TOOLS)  # 25 hub, info and tool-index pages
+expected_pages=25+len(ARTICLES)+len(PLANNING_TOOLS)+len(MONEY_TOOLS)  # 25 hub, info and tool-index pages
 assert len(pages)==expected_pages
 assert len({p.meta['description'] for p in pages.values()})==expected_pages
 for route,p in pages.items():

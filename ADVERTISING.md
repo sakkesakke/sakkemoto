@@ -44,3 +44,7 @@ Production HTML now includes only the official google-adsense-account ownership 
 Removal of the old AdSense site entry was attempted but not executed: automatic approval review rejected the confirmation because it also mentions related subsites whose scope is unverified. The dialog was cancelled. The old entry and account remain in place. Deleting this entry, including any related subsites, requires explicit approval of that scope before retrying. No alternative route was used to remove it.
 
 The existing verification panel offers Site Kit only. Completing the direct connection still depends on clearing the old platform relationship or Google recrawling the changed site, then verifying ownership and requesting review. Do not claim that verification, review submission or approval has occurred.
+
+## ads.txt — 12 December 2026
+
+The live site returned 404 for /ads.txt, matching the AdSense status "ads.txt Not found". Production builds now publish `/ads.txt` with Google's standard authorised-seller line for the verified publisher pub-6066876710578248 (`google.com, pub-6066876710578248, DIRECT, f08c47fec0942fa0`). This still loads no ad scripts and does not request review. The AdSense account page could not be checked on 12 December because that Google account was not signed in to the browser used; the last observed status remains "Requires review" (7 December).
