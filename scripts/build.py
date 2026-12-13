@@ -204,8 +204,10 @@ def resources_page():
 
 def info_pages():
     publisher_details = f'<p>Publisher: {H(PUBLISHER["name"])}.</p>'
+    official_site = ('Our only website', '<p>Sakkemoto is an information site. Our only website is <strong>sakkemoto.com</strong>, spelled with a double k, and we only email from addresses ending in @sakkemoto.com. We do not run an online shop, we do not sell or ship physical products, and we never ask for payment in cryptocurrency or gift cards.</p><p>Shops and websites with similar-sounding names are not connected to Sakkemoto. If you paid a site that uses a similar name and something went wrong, contact your bank or card provider straight away and report the site to your national consumer protection or fraud authority. You are welcome to let us know at <a href="mailto:info@sakkemoto.com">info@sakkemoto.com</a>, so we can warn other readers.</p>')
     info_page('about', 'CURIOUS SINCE 2021', 'A clearer way forward.', 'Sakkemoto explores the everyday decisions behind money, independent work and a more considered life.', [
         ('Publisher', publisher_details),
+        official_site,
         ('Our starting point', '<p>Sakkemoto began in March 2021 as a place to explore financial freedom and online business. This new edition puts practical explanations, honest limits and useful next steps at the centre.</p>'),
         ('What you will find here', '<p>Guides about money habits, small online businesses and focused work, alongside simple tools you can use without an account. We aim to make a topic easier to understand rather than promise a particular outcome.</p>'),
         ('What a useful guide should do', '<p>Explain the task, distinguish examples from evidence, identify limitations and leave the reader with a manageable next action. Personal experiences should be real, and claims should be supported where support is needed.</p><p><a class="text-link" href="/editorial-policy/">Read our editorial approach</a></p>'),
@@ -213,6 +215,7 @@ def info_pages():
     info_page('contact', 'KEEP THE CONVERSATION USEFUL', 'Get in touch.', 'Questions, corrections and considered ideas are welcome.', [
         ('Publisher details', publisher_details),
         ('Email Sakkemoto', '<p><a class="contact-email" href="mailto:info@sakkemoto.com">info@sakkemoto.com</a></p><p>For a correction, include the article address, the section concerned and a reliable source if you have one. We do not offer personal financial advice.</p>'),
+        official_site,
         ('Your privacy', '<p>Only include information needed to explain your question. Sending email uses your email provider and sends the message to our mailbox. Do not include passwords, account balances, identity documents or banking details.</p>')])
     info_page('editorial-policy', 'HOW WE APPROACH THE WORK', 'Useful. Clear. Considered.', 'The standards guiding this edition of Sakkemoto.', [
         ('Original and honest', '<p>We aim to publish useful explanations and original examples. Illustrative scenarios are labelled. We do not present invented personal experience, credentials, product tests or testimonials as real.</p>'),
