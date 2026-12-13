@@ -3164,7 +3164,7 @@
     "id": 42597,
     "slug": "how-to-create-a-location-independent-business-for-financial-freedom",
     "title": "How to Start a Location-Independent Business: Test the Delivery",
-    "description": "Map what can be delivered remotely, what still depends on a place and which permissions need checking. An operational planning exercise.",
+    "description": "Start a location-independent business step by step: choose work that can be delivered online, map one order end to end, rehearse remote delivery, handle payments, tax and support, and grow the business before the travel.",
     "category": "Online business",
     "art": "build",
     "originalDate": "2024-09-20",
@@ -3172,29 +3172,82 @@
     "sections": [
       [
         "Separate the work from the travel idea",
-        "A location-independent business needs a deliverable that can be produced and supported under the conditions where you will actually work. Start with the customer’s problem and the delivery process. Working online is not the same as having permission to operate from every country or address. Legal, tax, immigration, insurance and employment questions depend on the situation and require checking with relevant official sources or qualified local advisers."
+        "A location-independent business is one that can be run and delivered without being in a particular place: online services, digital products, consulting, design, writing, software, online teaching. The appeal is often travel or freedom from a commute, but the business has to work first. Start by asking what customers will pay for, and only then whether you can deliver it from anywhere."
+      ],
+      [
+        "Choose an offer that travels well",
+        "Some work moves online easily; some does not. Good candidates need only a laptop and internet, have flexible delivery times and do not depend on physical meetings or local stock. Check your offer against these questions: Can clients receive the full value online? Can you deliver across time zones? Are there legal limits, such as licences that only apply in one country? An offer that passes these tests gives you real flexibility later."
       ],
       [
         "Draw one order from enquiry to completion",
-        "For a fictional document-formatting service, list the enquiry, file receipt, scope agreement, production, review, delivery and later correction process. Mark each step that needs a live conversation, particular software or access to client material. State what happens when a file is missing or an internet connection fails. The exercise is to reveal dependencies, not to assume that every task can be delivered reliably from a laptop."
+        "Map a single sale step by step: how a customer finds you, how they contact you, how you quote, how they pay, how you deliver, how you handle revisions and how you follow up. For each step, note the tools and conditions needed: website, email, video calls, file sharing, payment provider, invoices. Any step that requires your physical presence or a specific local service is a weak point to fix before you rely on location independence."
+      ],
+      [
+        "Set up payments, banking and records",
+        "Choose payment methods your customers trust and that work internationally, such as card payments through a payment provider or bank transfers with clear invoices. Keep business money separate from personal money and record every sale and cost. Check which country your business is registered in, where you pay tax and how VAT or sales tax applies when you sell to customers in other countries. These rules vary and change, so confirm them with official guidance or an accountant."
+      ],
+      [
+        "A worked example",
+        "Here is a fictional example. Omar runs a small bookkeeping service for local shops and wants to work from anywhere. His map shows two weak points: clients drop off paper receipts at his office, and he meets new clients in person. He introduces a receipt-scanning app and a shared upload folder, moves onboarding to video calls with a clear checklist, and switches invoices and payments to an online system. After three months of running everything remotely from home without complaints, he spends four weeks working from Spain. Two clients notice no difference; one asks for an earlier call time, which he adds to his routine."
       ],
       [
         "Run a remote-delivery rehearsal",
-        "Use invented, non-sensitive material to rehearse an order from a different workspace. Can you open the required files, produce the promised output and communicate a revision within the stated hours? Record the actual time and any failure. A single successful rehearsal does not prove that all locations or customers will work, but it can expose a dependency before a real client is asked to rely on the arrangement."
+        "Before travelling, deliver a few real projects entirely remotely from home, as if you were abroad: no in-person meetings, all communication online, files shared in the cloud. Notice what slows you down and what clients find confusing. Practise with a slower internet connection and an awkward time zone, for example by scheduling a call early in the morning. Fix the process before adding travel complexity."
       ],
       [
         "Include support and continuity",
-        "Write down where working files and authorised backups live, who can access them and how a correction would be handled. Keep security and confidentiality requirements in the delivery plan. A public Wi-Fi connection or shared device may not be appropriate for a particular client’s information. If a task cannot be completed under the conditions available, change the arrangement rather than quietly lowering the agreed standard."
+        "Customers need to reach you and trust that problems will be solved. Decide your response times, set up an email autoresponder for travel days, keep templates for common questions and make sure files and passwords are securely stored in the cloud with backups. Think about what happens if you are ill or offline for a few days: could a trusted freelancer step in, or can you pause new orders clearly? Continuity is part of a professional service."
+      ],
+      [
+        "Price for independence",
+        "Location independence costs money: travel, insurance, coworking, reliable equipment, backup internet and periods of lower productivity while moving. Include these costs when setting prices, along with tax and a buffer for quiet months. A business that only works when everything goes perfectly is fragile. Aim for prices that cover your costs and a safety margin even in an average month."
+      ],
+      [
+        "Protect your data and accounts",
+        "A location-independent business lives in its online accounts: email, cloud storage, payment provider, bank, website and social media. Protect them with strong unique passwords in a password manager, two-step verification and recovery options that do not depend on a local phone number you might lose abroad. Keep encrypted backups of important files. Losing access to one key account while travelling can stop the whole business, so treat security as part of operations."
       ],
       [
         "Test the business before expanding the lifestyle",
-        "Keep the first offer, operating area and schedule bounded. Check the true costs of tools, workspace and support without assuming future revenue will cover them. Confirm required permissions before accepting work or changing location. The result of the exercise may be a practical remote offer, a need for additional support or a decision that some work should remain tied to a place. None of those outcomes implies guaranteed income."
+        "Grow the business at home until income is steady for several months, then try a short trip and review how sales, delivery and customer satisfaction held up. Increase travel gradually. Financial freedom comes from a business that customers rely on and pay for consistently; location independence is a benefit that grows from that foundation, not a substitute for it."
       ]
     ],
-    "takeaway": "Rehearse one complete fictional order and identify the first step that fails away from your usual workspace.",
-    "sources": [],
+    "takeaway": "Pick an offer customers can receive fully online, map one order end to end, set up payments and records, rehearse remote delivery at home, plan for support and price in the real costs of independence.",
+    "sources": [
+      [
+        "U.S. Small Business Administration: Plan your business",
+        "https://www.sba.gov/business-guide/plan-your-business"
+      ],
+      [
+        "European Commission: VAT on cross-border e-commerce (One Stop Shop)",
+        "https://vat-one-stop-shop.ec.europa.eu/index_en"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=42597",
-    "seoTitle": "How to Start a Location-Independent Business"
+    "seoTitle": "How to Start a Location-Independent Business",
+    "sectionLinks": [
+      {
+        "section": 7,
+        "before": "Work out a minimum rate that covers these costs with the ",
+        "path": "/tools/freelance-rate-calculator/",
+        "text": "freelance rate calculator",
+        "after": "."
+      },
+      {
+        "section": 3,
+        "before": "Create clean invoices with the ",
+        "path": "/tools/invoice-generator/",
+        "text": "free invoice maker",
+        "after": "."
+      },
+      {
+        "section": 1,
+        "before": "To shape a focused first offer, use the ",
+        "path": "/free-e-books/#small-offer-workbook",
+        "text": "small-offer workbook",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 42748,
@@ -3643,7 +3696,7 @@
     "id": 41261,
     "slug": "remote-work-solution-2",
     "title": "A Remote Work Budget Checklist: Include the Whole Arrangement",
-    "description": "Compare equipment, workspace and recurring costs with a simple example. Separate household spending from reimbursed or business costs.",
+    "description": "A remote work budget checklist: compare the whole arrangement, from equipment and internet to energy, workspace, insurance and commuting saved, separate one-off from monthly costs and review a realistic month.",
     "category": "Work smarter",
     "art": "plan",
     "originalDate": "2024-06-01",
@@ -3651,71 +3704,173 @@
     "sections": [
       [
         "Describe the arrangement being compared",
-        "A remote work budget depends on the work, location and responsibilities involved. Write down whether you are comparing employment arrangements, freelance delivery or a personal study workspace. State how often the space will be used and which costs already exist. A household internet bill, for example, is different from an additional service purchased specifically for work. The exercise should make the comparison clearer rather than assume working from home is always cheaper."
+        "Remote work changes costs in both directions. Before comparing, describe the arrangement precisely: fully remote or hybrid, how many days at home, whether you are employed or self-employed, what your employer provides and where you will work, at home, a coworking space or elsewhere. The same budget can look very different for an employee with a provided laptop and a freelancer who pays for everything."
       ],
       [
-        "Separate new purchases from monthly commitments",
-        "Imagine an illustrative setup with 120 units of equipment bought once, a 15-unit monthly software subscription and a 30-unit monthly workspace cost. Over six months, those listed costs total 390: 120 plus six times 45. This excludes any other costs or reimbursements. Dividing the total by six gives an average of 65 per month for that example, but the first month still requires more cash than later months."
+        "Separate one-off purchases from monthly costs",
+        "List one-off costs such as a desk, chair, monitor, headset, webcam or laptop, and spread them over their expected lifetime to get a monthly figure. A 300 chair used for five years costs 5 a month. Then list monthly costs: internet, phone, software, coworking membership, extra energy. Keeping them apart prevents a large purchase from distorting one month and shows the real ongoing cost."
+      ],
+      [
+        "Count the extra running costs at home",
+        "Working at home usually increases energy use for heating, cooling, lighting and devices, and sometimes requires a faster internet plan. Estimate the difference by comparing bills before and after, or by checking your provider’s usage data. Food costs may rise or fall: lunches at home are often cheaper than buying food near an office, but snacks and coffee add up too."
+      ],
+      [
+        "Include the savings you gain",
+        "Remote work also saves money: commuting costs, parking, work lunches, some clothing and sometimes childcare hours. It also saves time, which has value even if it does not show on a bank statement. A fictional example: a 6 return train ticket on four days a week saves about 100 a month, while extra energy and a better internet plan add 35. In this case, remote work is about 65 a month cheaper before equipment."
       ],
       [
         "Record what is covered and what is uncertain",
-        "For each item, note who is expected to pay, any written approval and the process for reimbursement if one applies. Do not assume an employer or customer will cover an expense merely because it supports the work. Keep an unresolved reimbursement separate from money received. Check actual agreements and relevant local requirements with appropriate support if needed. A budget worksheet cannot establish entitlement to a payment."
+        "Check what your employer reimburses, such as equipment, internet or a home office allowance, and what tax relief may be available where you live for working from home or for business expenses if self-employed. Mark each figure as confirmed, estimated or unknown. Being honest about uncertainty keeps the budget useful and shows what to check next."
       ],
       [
         "Include conditions needed to do the task",
-        "List the practical requirements of the work: suitable equipment, authorised software, a usable workspace and appropriate access to files. Some work may need accessibility equipment or a private setting for calls. Treat these as real requirements rather than optional extras to remove for a cheaper headline. If a shared or public workspace is considered, check confidentiality and security conditions before using it for client or employer information."
+        "Some costs are not optional if you want to work well: a chair that does not hurt your back, enough light, a quiet place for calls, reliable internet and a backup option for outages. Insurance may matter too: check whether home insurance covers work equipment and whether you need professional liability cover if self-employed. Cutting these to save money often costs more later in health or lost work."
+      ],
+      [
+        "A worked monthly example",
+        "Here is a fictional monthly comparison for a hybrid employee with three home days a week. One-off equipment: a 300 chair and a 180 monitor spread over five years, about 8 a month. Extra running costs: 25 for energy and 10 for a faster internet plan. Savings: about 75 in train tickets and 40 in work lunches. Net result: remote days save about 72 a month, and give back roughly five hours of commuting. The employer also offers a 20 monthly home office allowance, which was not in the first estimate and makes the difference larger."
       ],
       [
         "Compare one realistic period",
-        "Choose a period that includes known renewals and planned purchases. Record costs that end, begin or change under the alternative arrangement, including travel where relevant. Do not count an avoided cost unless the obligation actually changes. Review the assumptions when the schedule or location changes. The result is a comparison of the amounts and conditions entered, not a finding that a particular work arrangement is suitable, affordable or guaranteed to save money."
+        "Put everything together for one realistic month, including the monthly share of equipment, extra running costs and savings. Then compare it with your office or previous arrangement. Look beyond money as well: time saved, energy, focus and family life. A small extra cost may be well worth it if it gives you hours back each week; a hidden cost may explain why a remote setup feels more expensive than expected."
+      ],
+      [
+        "Self-employed: separate business and personal costs",
+        "If you work for yourself, some home office costs may be business expenses that reduce your taxable profit, depending on the rules where you live. Keep receipts, record business use separately from personal use and follow your tax authority’s guidance on how to calculate the business share of costs such as energy and internet. Include these costs when setting your rates, so your prices cover the full cost of running your workspace."
+      ],
+      [
+        "Review after three months",
+        "After three months, compare your estimates with real bills and receipts. Update the figures, remove costs that turned out unnecessary and add ones you forgot. Use the result to discuss allowances with your employer, set your freelance rates or decide whether a coworking space is worth it. A budget that is checked against reality becomes a useful tool rather than a guess."
       ]
     ],
-    "takeaway": "List one-time costs, recurring commitments and uncertain reimbursements separately for a clearly named comparison period.",
-    "sources": [],
+    "takeaway": "Describe the arrangement, spread equipment over its lifetime, add extra running costs, subtract commuting and other savings, mark what is confirmed or estimated and compare a realistic month.",
+    "sources": [
+      [
+        "GOV.UK: Claim tax relief for your job expenses (working from home)",
+        "https://www.gov.uk/tax-relief-for-employees/working-at-home"
+      ],
+      [
+        "U.S. Bureau of Labor Statistics: Telework trends in 2024",
+        "https://www.bls.gov/opub/btn/volume-14/telework-trends-in-2024.htm"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=41261",
-    "seoTitle": "Remote Work Budget Checklist"
+    "seoTitle": "Remote Work Budget Checklist",
+    "sectionLinks": [
+      {
+        "section": 7,
+        "before": "Enter the result in the free ",
+        "path": "/tools/#budget-planner",
+        "text": "monthly budget planner",
+        "after": " to see the effect on your month."
+      },
+      {
+        "section": 0,
+        "before": "For comparing remote, hybrid and office schedules, read ",
+        "path": "/future-of-work-2025/",
+        "text": "remote work vs hybrid work",
+        "after": "."
+      },
+      {
+        "section": 2,
+        "before": "Recurring software and services add up: the ",
+        "path": "/tools/subscription-cost-calculator/",
+        "text": "subscription cost checker",
+        "after": " shows the yearly total."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 27135,
     "slug": "digital-nomad-meaning",
     "title": "What Is a Digital Nomad? Separate the Label from the Work",
-    "description": "Understand the everyday term through a practical comparison of remote work, travel and business responsibilities. No claim of automatic permission to work abroad.",
+    "description": "What a digital nomad is, how it differs from remote work and travel, which practical questions it raises (visas, tax, insurance, income, time zones) and how to test the idea before you commit.",
     "category": "Work smarter",
     "art": "compare",
     "originalDate": "2023-04-30",
     "focusKeyphrase": "what is a digital nomad",
     "sections": [
       [
-        "An everyday label, not a complete arrangement",
-        "In this guide, “digital nomad” describes someone combining location-flexible digital work with moving between places. It is an everyday description, not a statement about a person’s visa, tax status, employment rights or business structure. The term alone does not explain how the person earns money, where work may legally take place or what support they need. Those details matter more than whether a lifestyle fits the label."
+        "An everyday label, not a legal status",
+        "A digital nomad is someone who works online and moves between places, often between countries, instead of living in one fixed home. The term covers employees with flexible arrangements, freelancers and online business owners. It is an everyday label, not a legal category: what you may do in each country depends on visas, the right to work, tax rules and your contract, not on calling yourself a nomad."
       ],
       [
         "Remote work and travel are separate questions",
-        "A job that can be done away from an office may still have location, security or working-hour restrictions. A freelance service delivered online still needs a workable customer process and appropriate permissions. Before changing location, check the actual agreement and relevant official requirements. Being able to connect to a work account from another place is not proof that the arrangement is authorised or suitable."
+        "Being a digital nomad combines two separate things: working remotely and travelling or living abroad. You can work remotely without travelling, and travel without working. Each brings its own questions. Remote work raises issues of communication, productivity and employer permission. Living abroad raises visas, tax residency, health insurance, banking and housing. Treating them as one decision makes it easy to overlook important details."
+      ],
+      [
+        "How countries treat digital nomads",
+        "Many countries have created special visas for remote workers. According to the OECD, the first digital nomad visa schemes in its member countries appeared in 2020, and they have spread since. These visas usually require proof of income, health insurance and remote employment or clients abroad. Without such a visa, tourist rules apply, and in many places tourists may not work, even online. Rules change often, so always check the official government website of the country you plan to visit."
       ],
       [
         "A fictional example with ordinary dependencies",
-        "Imagine a document editor who needs a reliable connection, access to authorised files and a quiet period for client calls. Moving accommodation every few days adds travel and setup tasks. In a rehearsal, the person discovers that a required call overlaps with transport. That example does not establish that travelling while working fails; it shows a specific dependency the appealing label did not explain."
+        "Imagine Ana, a freelance designer, plans three months in Lisbon. Her work depends on a reliable laptop, fast internet for large files, overlap with clients in Berlin and New York, and access to her bank and accounting software. Her life depends on housing, health insurance, a phone plan and someone to collect her post at home. Listing these dependencies shows that the move is less about a destination and more about keeping ordinary things working from another place."
+      ],
+      [
+        "Tax is the question people skip",
+        "A common myth is that nomads pay no tax anywhere. In reality, you usually remain liable somewhere, and staying long enough in a new country can make you tax resident there; many countries use a threshold around 183 days a year, but the rules and tests vary. A visa that lets you stay does not automatically decide where you pay tax. Get advice from official tax authority guidance or a qualified adviser before long stays abroad."
       ],
       [
         "Make a practical question list",
-        "For an arrangement you are evaluating, list income evidence, delivery commitments, work permissions, data security, health and accessibility needs, insurance questions and a fallback if the location does not work. Do not assume another person’s travel account supplies answers for your situation. Check applicable rules through official sources or qualified advice before making commitments. This article is a definition and planning exercise, not an itinerary or cross-border legal guide."
+        "Before you go, answer these questions in writing: Does my employer or do my clients allow it? Which visa or entry rules apply, and for how long? Where will I be tax resident? Does my health insurance cover me abroad? How will I handle banking and payments? Which time zones can I realistically work in? Where will I live, and what does it cost? What is my plan if I get ill or lose income? Unanswered questions are risks to resolve before departure."
+      ],
+      [
+        "Who it tends to suit",
+        "Digital nomad life tends to suit people whose work is already fully online and reliable, who are comfortable with uncertainty and paperwork, who can work independently across time zones and who have few fixed commitments at home. It is harder for people with dependants, health needs that require regular local care, work that needs specialised equipment or income that is not yet stable. Many people find a middle path: a stable home base with longer work trips once or twice a year."
+      ],
+      [
+        "The realities behind the photos",
+        "Social media often shows laptops on beaches. Real nomad life involves searching for reliable internet, working at odd hours for time zones, loneliness, paperwork and the effort of constantly arranging housing. Many experienced nomads move slowly, stay a month or more in each place and keep a base to return to. Knowing the realities helps you decide whether this lifestyle suits you, and how to design a version that does."
       ],
       [
         "Test the work before committing to movement",
-        "A useful first rehearsal may be completing a normal work cycle from a different local workspace using fictional or appropriately authorised material. Record what changed in effort, communication and access. That bounded test can reveal questions without treating a costly trip as the experiment. A digital-nomad label does not promise freedom from deadlines or expenses, and a workable arrangement may involve staying in one place for longer."
+        "Start small. Work remotely from home for a few months to prove your income and routines are stable. Then try a short trip, two to four weeks, in a place with good infrastructure and a convenient time zone. Review how work, money and wellbeing went before planning longer stays. Testing in steps keeps the adventure while limiting the risk."
       ]
     ],
-    "takeaway": "Describe the work and its location constraints without using the words “digital nomad,” then identify what the label left unexplained.",
-    "sources": [],
+    "takeaway": "A digital nomad works online while moving between places; treat remote work and living abroad as separate questions, check visas, tax and insurance with official sources, and test in small steps.",
+    "sources": [
+      [
+        "OECD: Should OECD countries develop new Digital Nomad Visas?",
+        "https://oecd.org/en/publications/should-oecd-countries-develop-new-digital-nomad-visas_4d425e15-en.html"
+      ],
+      [
+        "European Commission: Schengen short-stay calculator",
+        "https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=27135",
-    "seoTitle": "What Is a Digital Nomad? Label vs. the Work"
+    "seoTitle": "What Is a Digital Nomad? Label vs. the Work",
+    "sectionLinks": [
+      {
+        "section": 8,
+        "before": "For planning a career around reliable delivery, read ",
+        "path": "/working-nomad/",
+        "text": "how to plan a digital nomad career",
+        "after": "."
+      },
+      {
+        "section": 5,
+        "before": "For building a business that works from anywhere, see ",
+        "path": "/how-to-create-a-location-independent-business-for-financial-freedom/",
+        "text": "how to start a location-independent business",
+        "after": "."
+      },
+      {
+        "section": 4,
+        "before": "Keep money for tax and quiet months separate: read ",
+        "path": "/freelancer-financial-resilience/",
+        "text": "budgeting with irregular income",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 36469,
     "slug": "working-nomad",
     "title": "How to Plan a Digital Nomad Career around Reliable Delivery",
-    "description": "Build a work-first decision sheet covering the offer, delivery conditions, permissions and fallback. An illustrative rehearsal rather than a travel plan.",
+    "description": "Plan a digital nomad career around reliable delivery: choose work that travels, write your working conditions, rehearse a difficult day, check visas, tax and insurance, and keep a fallback for when things go wrong.",
     "category": "Work smarter",
     "art": "steps",
     "originalDate": "2024-02-10",
@@ -3723,65 +3878,167 @@
     "sections": [
       [
         "Begin with the work you can reliably provide",
-        "Before planning movement, describe a service or employment arrangement that you can perform to an agreed standard. Identify the skills, experience and evidence behind the work. A location-flexible career still depends on real demand and delivery, and neither can be assumed from a laptop or a social-media profile. This guide proposes a planning exercise; it does not recommend leaving a job, relocating or spending money on travel."
+        "A digital nomad career is first a work arrangement and only second a travel plan. Start with the service or job you can already deliver well from a laptop: writing, design, development, translation, bookkeeping, online teaching, customer support. Clients and employers care about reliable results, not where you are. If your income is not yet steady at home, travelling usually makes it harder, not easier, because every problem now comes with a time zone, a new connection and new costs."
+      ],
+      [
+        "Check whether your current job can travel",
+        "If you are employed, read your contract and ask before you go. Many employers allow remote work within one country but not abroad, because working from another country can create tax, social security and employment law obligations for the company. Some have formal work-from-anywhere policies with limits, such as a number of weeks per year. Working abroad without permission can cost you the job. A written agreement protects both sides."
       ],
       [
         "Write the delivery conditions",
-        "List required working hours, authorised devices, file access, communication channels and deadlines. For a fictional design service, that might mean receiving a complete brief, producing a draft and being available for one scheduled revision call. State which parts depend on a particular place or connection. An arrangement that works in an ideal demonstration may need changes before a real client can rely on it."
+        "List what your work needs to happen: internet speed and stability for video calls and uploads, a quiet space, power, specific software or hardware, overlap hours with clients or colleagues, and secure access to files. Turn that list into requirements for every place you consider. A beautiful location with unreliable internet or a nine-hour time difference from your main client may be a holiday destination, not a work base."
       ],
       [
         "Rehearse a difficult workday",
-        "Create a fictional schedule containing a delayed file, a connection interruption and a revision request close to a deadline. Decide how the work would be communicated and recovered without inventing an impossible response time. Record what could be completed and what would need renegotiation. This is an original scenario exercise, not a verified continuity plan or evidence that the arrangement will work under all conditions."
+        "Before committing to a long trip, simulate a hard day. Work for a week from a café or library with only your laptop and a phone hotspot. Join an early-morning or late-evening call as if you were in another time zone. Try to deliver a project while the main connection fails. Note what broke and what you would need: a backup data plan, noise-cancelling headphones, cloud backups, a laptop stand. Fixing these problems at home is far easier than on the road."
       ],
       [
-        "Check permissions and non-work needs",
-        "Employment conditions, immigration, tax, insurance and local business requirements can differ and may change. Verify the actual proposed arrangement through relevant official sources and qualified advice before committing. Include health, accessibility, care and safe accommodation needs in the practical assessment. A spreadsheet showing low accommodation costs does not establish legal permission to work or a suitable living situation."
+        "Check visas, the right to work and tax",
+        "Tourist status usually does not allow work, even remote work for a foreign client, and rules differ by country. Some countries offer digital nomad or remote work visas with income and insurance requirements; the OECD notes that the first such schemes in its member countries appeared in 2020. In the Schengen area, visitors without a residence permit or long-stay visa may stay 90 days in any 180-day period, and the European Commission offers an official calculator. Tax is a separate question: spending long periods abroad can make you tax resident there, often around 183 days, but the rules vary. Check official sources or a tax adviser before you go."
+      ],
+      [
+        "Arrange health insurance and money",
+        "Regular health insurance often does not cover long stays abroad. Look for international or travel insurance that covers medical care, evacuation and the activities you plan, and check exclusions for pre-existing conditions. For money, use cards with low foreign transaction fees, keep a backup card separately, and maintain an emergency fund that covers a flight home and a few months of costs. Income gaps feel bigger when you are far from your usual support network."
+      ],
+      [
+        "Plan routines, not just destinations",
+        "Constant travel is tiring and makes deep work difficult. Many long-term remote workers move slowly, staying a month or more in each place, and keep stable routines for work hours, exercise and sleep. Plan work blocks around time zones and travel days, and avoid scheduling important deadlines on moving days. A sustainable rhythm protects both your work quality and your health."
       ],
       [
         "Keep an understandable fallback",
-        "Write what happens if expected work does not arrive, a location becomes unsuitable or the delivery conditions cannot be met. Keep unconfirmed opportunities separate from received income and avoid counting on future sales to cover an irreversible commitment. A useful review may lead to a smaller trial, a stable base or postponing movement. The goal is a decision supported by evidence about the work, not pressure to maintain a lifestyle label."
+        "Write down what you will do if things go wrong: your laptop is stolen, the internet fails for days, you fall ill, a main client leaves or visa rules change. Fallbacks might include cloud backups, a spare device, a list of coworking spaces, an emergency fund and a plan to return home. Share key details with someone you trust. A clear fallback lets you enjoy the freedom without risking your livelihood."
+      ],
+      [
+        "Review after the first trip",
+        "After your first period abroad, review honestly: Did you deliver as reliably as at home? What did it cost compared with your plan? How did clients or your employer experience it? How did you feel? Adjust the next trip based on what you learn. Some people find they prefer shorter work trips or a fixed base with occasional travel, which is a perfectly good outcome."
       ]
     ],
-    "takeaway": "Rehearse one difficult fictional workday and identify the conditions that would have to be confirmed before any relocation.",
-    "sources": [],
+    "takeaway": "Start from work you already deliver reliably, get permission, test a hard week at home, check visas, tax and insurance with official sources, travel slowly and keep a written fallback.",
+    "sources": [
+      [
+        "European Commission: Schengen short-stay calculator (90/180-day rule)",
+        "https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en"
+      ],
+      [
+        "OECD: Should OECD countries develop new Digital Nomad Visas?",
+        "https://oecd.org/en/publications/should-oecd-countries-develop-new-digital-nomad-visas_4d425e15-en.html"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=36469",
-    "seoTitle": "How to Plan a Digital Nomad Career"
+    "seoTitle": "How to Plan a Digital Nomad Career",
+    "sectionLinks": [
+      {
+        "section": 5,
+        "before": "For a buffer that covers surprises, read ",
+        "path": "/emergency-fund-importance-start/",
+        "text": "how to start an emergency fund",
+        "after": "."
+      },
+      {
+        "section": 0,
+        "before": "If your work is freelance, make sure the rate covers quiet months: try the ",
+        "path": "/tools/freelance-rate-calculator/",
+        "text": "freelance rate calculator",
+        "after": "."
+      },
+      {
+        "section": 6,
+        "before": "For planning focus blocks around time zones, see ",
+        "path": "/time-management-tips-2/",
+        "text": "time management for entrepreneurs",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 43018,
     "slug": "future-of-work-2025",
     "title": "Remote Work vs Hybrid Work: Compare the Actual Schedule",
-    "description": "Compare two fictional working arrangements by task, travel, communication and workspace needs. Avoid treating a label as the whole job.",
+    "description": "Compare remote, hybrid and office work using your real week: define each option, map tasks to the conditions they need, count commuting and costs, make communication rules explicit and review with evidence.",
     "category": "Work smarter",
     "art": "compare",
     "originalDate": "2024-12-17",
     "focusKeyphrase": "remote work vs hybrid work",
     "sections": [
       [
+        "Remote and hybrid work are now ordinary",
+        "Remote and hybrid arrangements are now a normal part of working life for many people. In the United States, the Bureau of Labor Statistics reported that in March 2026, 22.6% of workers teleworked or worked at home for pay, a rate that stayed between about 21.5% and 23% over the previous year. Rather than asking which model is best in general, it is more useful to ask which arrangement works best for your tasks, team and life."
+      ],
+      [
         "Define what each option means here",
-        "“Remote” and “hybrid” can describe different arrangements in different organisations. For this exercise, write the actual proposed office days, remote days, working hours and location requirements. Do not assume that a job title or an advert’s short label answers those questions. Compare written arrangements where available, and clarify anything that would change delivery, accessibility or costs before relying on a particular schedule."
+        "Remote, hybrid and office mean different things in different organisations. Write down exactly what each option would look like for you: how many days at home and in the office, which days are fixed, whether meetings happen in person or online, and what equipment and support are provided. Comparing vague labels leads to vague decisions; comparing concrete schedules shows real differences."
       ],
       [
         "Use the same week for the comparison",
-        "Imagine option A involves five home-working days, while option B involves three home days and two office days. In the fictional schedule, each office day adds a forty-minute journey in each direction, creating 160 minutes of travel across the week. That calculation does not measure productivity or decide which option is preferable. It simply makes one assumption visible so other conditions can be compared alongside it."
+        "Take one typical week and plan it under each option. Include commuting time, meetings, focused work, collaboration, childcare or other responsibilities, exercise and meals. A fictional example: a five-day office week with a 50-minute commute each way uses more than eight hours on travel; a hybrid week with two office days uses a little over three. Seeing the same week side by side makes the trade-offs concrete."
       ],
       [
         "Map tasks to their conditions",
-        "List a few typical tasks and what each requires: focused drafting, access to particular equipment, a private conversation or collaborative review. Ask how the proposed arrangement supports those conditions. Do not assume an office automatically provides useful collaboration or a home automatically provides quiet. Accessibility, shared spaces and caring responsibilities can change what is practical. Include the conditions that affect the real task, not only the number of days at each location."
+        "List your main tasks and what each needs to go well. Deep work such as writing, analysis or coding often benefits from quiet and few interruptions, which home can provide if your space allows. Onboarding, brainstorming, mentoring and resolving conflicts often go better in person. Place tasks on the days and locations that suit them, instead of letting the calendar decide by accident."
+      ],
+      [
+        "Count the full costs",
+        "Each arrangement has costs that are easy to overlook. Office days bring commuting, lunches and sometimes childcare. Remote days bring higher energy and internet costs, equipment and possibly a dedicated workspace. Check what your employer covers and whether any tax allowances apply for home working where you live. Compare a realistic month, not just one day, so irregular costs are included."
       ],
       [
         "Make communication responsibilities explicit",
-        "For a fictional team handover, write where the current version of a document lives, who reviews it and which questions require a conversation. A mixed-location schedule can be easier to understand when those responsibilities are clear, but this is a proposed practice rather than evidence of a universal result. Avoid creating a second set of informal decisions that people outside a room cannot access."
+        "Hybrid teams can drift into two groups: those in the room and those on the screen. Agree simple rules: important decisions are written down, meetings with remote participants are run as fully online meetings, response times are clear, and core hours define when people are reachable. Clear communication habits matter more to a hybrid team’s success than any tool."
+      ],
+      [
+        "Protect boundaries and wellbeing",
+        "Working from home can blur the line between work and rest; office work can add long days of travel. Set a clear start and end to the working day, take real breaks, keep a space that you can leave at the end of the day and stay in touch with colleagues socially. Notice changes in your energy, sleep and mood when you change arrangements, and adjust if something is not working."
+      ],
+      [
+        "Think about career and visibility",
+        "Remote work can make your contributions less visible to managers and colleagues. Share progress regularly, document your results, ask for feedback and use office days for relationship-building and learning from others. Discuss with your manager how performance is evaluated in your arrangement. Visibility is not about being seen at a desk; it is about making your work and its impact easy to understand."
+      ],
+      [
+        "Questions to agree with your employer or team",
+        "Before settling on an arrangement, agree a few points in writing: which days are expected in the office, how equipment and costs are handled, core hours when everyone is reachable, how performance is assessed, how quickly messages should be answered and how often the arrangement will be reviewed. Clear agreements prevent misunderstandings and make it easier to adjust the arrangement fairly if needs change."
       ],
       [
         "Review the arrangement with evidence",
-        "If a trial is available and appropriate, agree what will be reviewed: delivery, access, communication problems and the practical workload. Keep observations separate from assumptions about motivation or personality. Check actual employment terms and relevant requirements with appropriate support when needed. The better choice depends on the work and circumstances; this comparison promises neither a productivity increase nor a universally cheaper, healthier or more flexible arrangement."
+        "After one or two months, review what changed: completed work, quality, collaboration, costs, commuting time and how you feel. Ask colleagues or clients for honest feedback. Many people find a mix that suits them, such as office days for collaboration and home days for focus. Treat the arrangement as something to adjust over time, not a one-off decision."
       ]
     ],
-    "takeaway": "Compare one typical week using actual locations, hours, travel and task requirements rather than the arrangement’s label.",
-    "sources": [],
+    "takeaway": "Define each option concretely, plan the same week under each, match tasks to the right place, count all costs, agree communication rules and review the arrangement with real evidence after a month or two.",
+    "sources": [
+      [
+        "U.S. Bureau of Labor Statistics: 22.6 percent of workers teleworked in March 2026",
+        "https://www.bls.gov/opub/ted/2026/22-6-percent-of-workers-teleworked-in-march-2026.htm"
+      ],
+      [
+        "U.S. Bureau of Labor Statistics: Telework trends in 2024",
+        "https://www.bls.gov/opub/btn/volume-14/telework-trends-in-2024.htm"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=43018",
-    "seoTitle": "Remote vs Hybrid Work: Compare the Schedule"
+    "seoTitle": "Remote vs Hybrid Work: Compare the Schedule",
+    "sectionLinks": [
+      {
+        "section": 2,
+        "before": "Count your available hours with the free ",
+        "path": "/tools/weekly-capacity-planner/",
+        "text": "weekly capacity planner",
+        "after": "."
+      },
+      {
+        "section": 4,
+        "before": "For a checklist of remote work costs, see ",
+        "path": "/remote-work-solution-2/",
+        "text": "a remote work budget checklist",
+        "after": "."
+      },
+      {
+        "section": 3,
+        "before": "For protecting focus time, read ",
+        "path": "/time-management-tips-2/",
+        "text": "time management for entrepreneurs",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 42739,
@@ -3876,37 +4133,90 @@
     "id": 44774,
     "slug": "digital-skills-2025",
     "title": "Digital Skills for Freelance Work: Build Evidence with a Small Project",
-    "description": "Practise file handling, clear documents, spreadsheets and accessible publishing through a fictional delivery brief. No claim about job demand or income.",
+    "description": "Build the digital skills that freelance and remote work really need: organised files, clear documents, spreadsheets, online communication, security and accessibility, and show them with a small, honest project.",
     "category": "Work smarter",
     "art": "grow",
     "originalDate": "2025-01-25",
     "focusKeyphrase": "digital skills for freelance work",
     "sections": [
       [
+        "Why digital skills matter now",
+        "Most work now involves computers, and many jobs are changing. In the World Economic Forum’s Future of Jobs Report 2025, employers expected about 39% of workers’ core skills to change by 2030. In the European Union, Eurostat reported that in 2023, 56% of people aged 16 to 74 had at least basic digital skills, against an EU target of 80% by 2030. Practical digital skills make freelance and remote work easier, faster and more professional."
+      ],
+      [
         "Choose a task instead of a long course list",
-        "A digital skill becomes easier to evaluate when it produces something usable. Choose a small fictional brief, such as preparing a one-page service sheet and a simple cost summary for an invented repair shop. State the required files, audience and information supplied. This guide proposes a practice project, not a ranking of the most demanded skills or a prediction that completing it will lead to paid work."
+        "Lists of skills to learn can be overwhelming. Start from a task you do or want to do for clients: sending clear proposals, managing project files, reporting results in a spreadsheet, running a video meeting, publishing a simple web page. Identify the digital skills that task needs and learn those first. Skills learned on a real task stick better and can be shown immediately."
       ],
       [
         "Practise clear files and handover",
-        "Create a sensible folder structure, name versions clearly and distinguish source files from the final export. Add a short handover note explaining which file to open and what remains editable. Test opening the output outside the tool used to make it. In this exercise, success means another person can locate and use the intended document, not that the folder contains many formats or looks technically impressive."
+        "Organised files are an underrated professional skill. Use clear folder structures, consistent file names with dates or version numbers, and cloud storage with backups. When you hand work over, include a short note explaining what each file is and what the client should do next. A client who can find and understand your files trusts you more and needs fewer follow-up questions."
       ],
       [
         "Make a small spreadsheet explain itself",
-        "For the fictional cost summary, enter three clearly labelled expenses and calculate their total. Include a dated assumption rather than disguising an estimate as a confirmed price. Check the result manually, change one input and verify that the calculation updates. Write what is excluded. This tests a practical combination of clear data, simple formulas and explanation without pretending the workbook is a verified accounting system."
+        "Spreadsheets are used in almost every kind of work: budgets, plans, trackers, reports. Learn the basics well: clear headers, consistent formats, simple formulas such as SUM and SUMIF, sorting and filtering, a short explanation on the first tab and a quick check that totals are correct. A spreadsheet that someone else can understand without calling you is a valuable piece of work in itself."
       ],
       [
-        "Check readability and access",
-        "Use informative headings, readable text and meaningful link labels in the service sheet. If an image carries information, explain that information appropriately rather than relying on appearance alone. Examine the exported document and, if publishing a sample webpage, try the task on a small screen and with a keyboard. A single check is not a complete accessibility audit, but it can reveal a problem worth fixing before the sample is shared."
+        "Communicate well online",
+        "Remote work depends on written and video communication. Practise writing short, structured emails and messages with a clear subject and next step, running video calls with an agenda and summary, and using shared documents for comments instead of long email threads. Good online communication saves everyone time and prevents misunderstandings across time zones."
+      ],
+      [
+        "Learn your main tools properly",
+        "Most freelancers use a small set of tools every day: email, a calendar, a word processor, a spreadsheet, cloud storage, a video call app and perhaps a design or project management tool. Learning these properly, including shortcuts, templates, version history, sharing settings and search, saves hours every month and prevents mistakes. One hour spent learning a feature you use daily often pays back more than a new course on a tool you rarely touch."
+      ],
+      [
+        "Basic security and privacy",
+        "Clients trust you with their information. Use a password manager, two-step verification on important accounts, regular software updates and secure file sharing. Do not send passwords or personal data in plain email, and be careful with public Wi-Fi. Learn to recognise phishing messages. Knowing the basics of data protection, such as only collecting what you need, is increasingly expected of freelancers."
+      ],
+      [
+        "Check readability and accessibility",
+        "Documents and web pages should be easy for everyone to read, including people using screen readers or small screens. Use real headings, sufficient text contrast, descriptive link text, alt text for important images and plain language. Check how your work looks on a phone. These habits make your work more professional and reach more people."
+      ],
+      [
+        "Use AI tools carefully",
+        "AI tools can speed up drafting, summarising and analysis. The skill is in using them well: giving clear instructions, checking facts and figures, protecting confidential information and editing the result so it fits the task. Treat AI output as a draft you are responsible for, not a finished product."
       ],
       [
         "Present the evidence honestly",
-        "Label the result as a fictional practice project and describe the work you actually performed. Record a mistake found during checking and how it was corrected. Do not invent a client, testimonial or business outcome for a portfolio. Choose the next learning task from an observed gap, such as exporting a usable file or explaining a formula, rather than collecting unrelated certificates. The evidence should help someone understand a real capability and its limits."
+        "Show your skills with a small project rather than a list of tools: a sample proposal, a tidy project folder, a spreadsheet tracker with instructions, a short accessible web page. Explain what you did, what you learned and, if relevant, how you used AI tools. Label practice projects as samples. Honest, concrete evidence is more convincing than a long list of software names on a CV."
       ]
     ],
-    "takeaway": "Create one fictional brief and a handover that another person can follow without help from the original tool.",
-    "sources": [],
+    "takeaway": "Learn digital skills through real tasks: organised files, self-explaining spreadsheets, clear online communication, basic security and accessibility, careful AI use, and show them with a small honest project.",
+    "sources": [
+      [
+        "World Economic Forum: The Future of Jobs Report 2025",
+        "https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/"
+      ],
+      [
+        "Eurostat: 56% of EU people have basic digital skills (2023)",
+        "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/ddn-20231215-3"
+      ]
+    ],
     "originalGuid": "https://sakkemoto.com/?p=44774",
-    "seoTitle": "Digital Skills for Freelancers: A Small Project"
+    "seoTitle": "Digital Skills for Freelancers: A Small Project",
+    "sectionLinks": [
+      {
+        "section": 3,
+        "before": "Practise with a real template: read ",
+        "path": "/digital-budgeting/",
+        "text": "how to build a simple digital budget",
+        "after": "."
+      },
+      {
+        "section": 8,
+        "before": "For responsible AI use in client work, see ",
+        "path": "/freelancing-and-ai-impact/",
+        "text": "how freelancers can use AI responsibly",
+        "after": "."
+      },
+      {
+        "section": 1,
+        "before": "For learning that fits a busy week, read ",
+        "path": "/continuous-learning-for-entrepreneurs/",
+        "text": "continuous learning for entrepreneurs",
+        "after": "."
+      }
+    ],
+    "modifiedDate": "2026-12-12"
   },
   {
     "id": 4091,
@@ -4521,6 +4831,10 @@
       [
         "Make it a yearly habit",
         "Prices for subscriptions change, and free trials quietly turn into paid plans. A short review once or twice a year keeps the list accurate. Two habits help: when you start a free trial, put the end date in your calendar immediately, and keep your list somewhere you will find it again. If you are working on a monthly budget, add the subscription total as its own line so it stays visible. The money you free up does not have to disappear into general spending either; you can direct it to a savings milestone or to paying off debt."
+      ],
+      [
+        "Watch out for free trials and price rises",
+        "Many subscriptions start as free or discounted trials that renew automatically at full price. When you sign up, put a reminder in your calendar two or three days before the trial ends, and decide then whether to keep it. Prices for existing subscriptions also change: providers often raise them once a year with an email that is easy to miss. Look for words such as “price change” or “new price” in your inbox when you do your audit, and compare the current price with what you wrote down last time. If a service becomes too expensive, ask about cheaper plans or loyalty offers before cancelling; sometimes a provider will offer a lower price to keep you."
       ]
     ],
     "sectionLinks": [
@@ -4590,6 +4904,10 @@
       [
         "A simple routine",
         "Send the invoice as soon as the work is delivered, or at the moments agreed in your contract for longer projects. Keep a simple list of sent invoices with their number, date, amount and due date, and check it once a week. If a payment is late, send a friendly reminder with the invoice attached shortly after the due date, then follow up by phone if needed. Many countries also have late-payment rules that allow interest or compensation on business invoices; your government’s business pages explain what applies to you."
+      ],
+      [
+        "A worked example",
+        "Here is a fictional invoice. A freelance designer based in the EU invoices a local café for a menu design. The invoice shows the word invoice, number 2026-014, the issue date and a due date 14 days later, her name, address and VAT number, the café’s name and address, a description “Menu design, two pages, including two revision rounds”, the price excluding VAT, the VAT rate and amount, and the total due. Below, it lists her bank details and the café’s purchase reference. Every detail answers a question the café’s bookkeeper would otherwise have to ask, so payment is faster."
       ]
     ],
     "sectionLinks": [
@@ -4667,6 +4985,10 @@
       [
         "Turning the split into a plan",
         "Once you know your rough split, turn the savings part into something concrete. Decide where the money goes on payday, for example a fixed transfer to a separate savings account, so it does not depend on what is left at the end of the month. Pick one savings milestone, such as a first emergency buffer, and one review moment each month. If debts are part of your 20%, decide which order you will pay them in. Then check after three months whether the plan still matches how you actually live."
+      ],
+      [
+        "A worked example with uneven costs",
+        "Here is a second fictional example. Sam takes home 1,900 a month. Rent, energy, transport and groceries come to 1,140, which is 60% of income, so the 50% target for needs is not realistic right now. Instead of giving up, Sam chooses a temporary 60/25/15 split: 1,140 for needs, 475 for wants and 285 for savings and extra debt payments. Sam also sets a review date for when the lease is up, to look for cheaper housing or a higher income. The split is honest about the current situation and still protects a regular amount for the future."
       ]
     ],
     "sectionLinks": [
