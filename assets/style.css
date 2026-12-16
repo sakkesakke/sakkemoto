@@ -126,3 +126,6 @@ html[data-theme=dark] .is-costs{background:#6f8579}
 @media(prefers-reduced-motion:reduce){.theme-toggle,.theme-toggle:hover{transition:none;transform:none}}
 .card-grid.two-up{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:760px){.card-grid.two-up{grid-template-columns:1fr}}
+.author-bio{max-width:720px;margin:14px 0 0 53px;color:var(--muted);font-size:13px;line-height:1.6}
+@media(max-width:760px){.author-bio{margin-left:0}}
+.noscript-notice{color:var(--muted);font-size:13px;text-align:center}

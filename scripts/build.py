@@ -49,20 +49,13 @@ def mark():
     return '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M38 6H21a11 11 0 0 0 0 22h6a3 3 0 0 1 0 6H10l4 8h13a11 11 0 0 0 0-22h-6a3 3 0 0 1 0-6h13z"/></svg>'
 
 
-def author_byline():
-    """Generate author byline HTML from publisher.json authors."""
-    authors = PUBLISHER.get('authors', [])
-    if not authors:
-        return '<span class="author-mark">S</span><span>Sakkemoto editorial</span>'
-    parts = []
-    for author in authors:
-        name = H(author.get('name', 'Sakkemoto Editorial'))
-        role = H(author.get('role', ''))
-        bio = H(author.get('bio', ''))
-        parts.append(f'<span class="author-mark">S</span><span>{name}{("<br><span class=\"muted\">"+role+"</span>") if role else ""}</span>')
-        if bio:
-            parts.append(f'<p class="author-bio">{bio}</p>')
-    return ''.join(parts)
+def author_byline(dates):
+    """Byline row (mark, author, dates, print button) with the author bio below it."""
+    author = (PUBLISHER.get('authors') or [{}])[0]
+    name = H(author.get('name', 'Sakkemoto editorial'))
+    role = f' · {H(author["role"])}' if author.get('role') else ''
+    bio = f'<p class="author-bio">{H(author["bio"])}</p>' if author.get('bio') else ''
+    return f'<div class="byline"><span class="author-mark">S</span><span><strong>{name}</strong>{role}<br><span class="muted">{dates}</span></span><button type="button" class="print-button" data-print>Print guide</button></div>{bio}'
 
 
 def shell(title, description, body, path='/', active='', social_type='website'):
@@ -183,8 +176,8 @@ def article_page(a):
     refs = ''.join(f'<li><a href="{H(url, quote=True)}" rel="noopener noreferrer">{H(title)}</a></li>' for title, url in a['sources'])
     sources = f'<section class="article-sources"><h2>Further reading</h2><ul>{refs}</ul><p>External resources are provided for context. Availability and information may change.</p></section>' if refs else ''
     # Author byline from publisher.json
-    byline_html = author_byline()
-    body = f'''<header class="wrap article-heading">{breadcrumb}<h1>{H(a['title'])}</h1><p class="article-deck">{H(a['description'])}</p><div class="byline">{byline_html}<br><span class="muted">Revised {revised} · First published {dt.date.fromisoformat(a['originalDate']).strftime('%-d %B %Y')}</span></div><button type="button" class="print-button" data-print>Print guide</button></header><div class="wrap article-layout"><aside class="article-toc" aria-label="In this guide"><p class="eyebrow">IN THIS GUIDE</p>{toc}<a class="toc-tools" href="/tools/">Explore the free tools</a></aside><article class="article-body"><img class="article-cover" src="/assets/{a['art']}.svg" alt="" width="640" height="400">{sections}<div class="takeaway"><span class="eyebrow">YOUR NEXT SMALL STEP</span><p>{H(a['takeaway'])}</p></div>{sources}<p class="article-note">This guide is general educational material. Examples are illustrative and do not promise results.</p></article></div><section class="wrap section"><div class="section-heading"><h2>Keep exploring.</h2><a class="text-link" href="/guides/">All guides</a></div><div class="related-links">{''.join(f'<a href="{link(b["slug"])}">{H(b["title"])}</a>' for b in related_articles(a))}</div></section>'''
+    byline_html = author_byline(f"Revised {revised} · First published {dt.date.fromisoformat(a['originalDate']).strftime('%-d %B %Y')}")
+    body = f'''<header class="wrap article-heading">{breadcrumb}<h1>{H(a['title'])}</h1><p class="article-deck">{H(a['description'])}</p>{byline_html}</header><div class="wrap article-layout"><aside class="article-toc" aria-label="In this guide"><p class="eyebrow">IN THIS GUIDE</p>{toc}<a class="toc-tools" href="/tools/">Explore the free tools</a></aside><article class="article-body"><img class="article-cover" src="/assets/{a['art']}.svg" alt="" width="640" height="400">{sections}<div class="takeaway"><span class="eyebrow">YOUR NEXT SMALL STEP</span><p>{H(a['takeaway'])}</p></div>{sources}<p class="article-note">This guide is general educational material. Examples are illustrative and do not promise results.</p></article></div><section class="wrap section"><div class="section-heading"><h2>Keep exploring.</h2><a class="text-link" href="/guides/">All guides</a></div><div class="related-links">{''.join(f'<a href="{link(b["slug"])}">{H(b["title"])}</a>' for b in related_articles(a))}</div></section>'''
     schema = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'], 'description': a['description'], 'datePublished': a['originalDate'], 'dateModified': modified, 'inLanguage': 'en', 'image': ORIGIN+'/assets/social.png', 'author': {'@type': 'Organization', 'name': 'Sakkemoto editorial', 'url': ORIGIN+'/editorial-policy/'}, 'publisher': {'@type': 'Organization', 'name': 'Sakkemoto', 'url': ORIGIN+'/', 'logo': {'@type':'ImageObject', 'url': ORIGIN+'/assets/logo.svg'}}, 'mainEntityOfPage': ORIGIN + link(a['slug'])}
     breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Guides','item':ORIGIN+'/guides/'},{'@type':'ListItem','position':2,'name':a['category'],'item':ORIGIN+'/'+topic['slug']+'/'},{'@type':'ListItem','position':3,'name':a['title'],'item':ORIGIN+link(a['slug'])}]}
     page = shell(a.get('seoTitle', a['title']), a['description'], body, link(a['slug']), 'guides', social_type='article').replace('</head>', '<script type="application/ld+json">'+json.dumps(schema).replace('<', '\\u003c')+'</script><script type="application/ld+json">'+json.dumps(breadcrumbs).replace('<', '\\u003c')+'</script></head>')
