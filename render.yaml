@@ -124,3 +124,21 @@ services:
       - type: redirect
         source: /tag/online-traffic/
         destination: /category/financial-freedom/money/onlinebusiness/website-traffic/
+      - type: redirect
+        source: /approach/
+        destination: /editorial-policy/
+      - type: redirect
+        source: /our-story/
+        destination: /about/
+      - type: redirect
+        source: /story/
+        destination: /about/
+      - type: redirect
+        source: /mission/
+        destination: /about/
+      - type: redirect
+        source: /editorial-approach/
+        destination: /editorial-policy/
+      - type: redirect
+        source: /methodology/
+        destination: /editorial-policy/
