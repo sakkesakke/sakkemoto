@@ -1,4 +1,13 @@
 {
   "name": "Sakkemoto",
-  "contactEmail": "info@sakkemoto.com"
+  "contactEmail": "info@sakkemoto.com",
+  "authors": [
+    {
+      "name": "Sakkemoto Editorial",
+      "role": "Lead Writer & Editor",
+      "bio": "Practical guides for money, business, and focus since 2021. We explore the everyday decisions behind financial freedom and independent work — honest limits, clear examples, and a manageable next step.",
+      "since": "2021",
+      "focus": "Personal finance, small online business, productivity"
+    }
+  ]
 }

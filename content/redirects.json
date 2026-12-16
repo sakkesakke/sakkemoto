@@ -272,6 +272,53 @@
     "originalTermId": 729513776,
     "reviewed": "2026-12-04",
     "reason": "Exact subject label or direct subject synonym; consolidated with the current matching hub/curated collection rather than maintaining a duplicate tag archive."
+  },
+  {
+    "source": "/approach/",
+    "destination": "/editorial-policy/",
+    "status": 301,
+    "originalId": null,
+    "reviewed": "2026-12-16",
+    "reason": "Common guess for editorial approach page; maps to the existing editorial policy page."
+  },
+  {
+    "source": "/our-story/",
+    "destination": "/about/",
+    "status": 301,
+    "originalId": null,
+    "reviewed": "2026-12-16",
+    "reason": "Common guess for about page; maps to the existing about page."
+  },
+  {
+    "source": "/story/",
+    "destination": "/about/",
+    "status": 301,
+    "originalId": null,
+    "reviewed": "2026-12-16",
+    "reason": "Short variant of our-story guess."
+  },
+  {
+    "source": "/mission/",
+    "destination": "/about/",
+    "status": 301,
+    "originalId": null,
+    "reviewed": "2026-12-16",
+    "reason": "Common guess for mission/about page."
+  },
+  {
+    "source": "/editorial-approach/",
+    "destination": "/editorial-policy/",
+    "status": 301,
+    "originalId": null,
+    "reviewed": "2026-12-16",
+    "reason": "Alternative name for editorial policy page."
+  },
+  {
+    "source": "/methodology/",
+    "destination": "/editorial-policy/",
+    "status": 301,
+    "originalId": null,
+    "reviewed": "2026-12-16",
+    "reason": "Common guess for editorial methodology page."
   }
 ]
-
