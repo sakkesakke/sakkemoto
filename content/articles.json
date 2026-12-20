@@ -5182,6 +5182,20 @@
         "path": "https://sakkesakke.github.io/quicktools-web/bedrijven/",
         "text": "see the QuickTools offer in Dutch",
         "after": "."
+      },
+      {
+        "section": 2,
+        "before": "Para empresas de habla hispana, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/plantillas-solicitudes/",
+        "text": "descarga seis plantillas gratuitas en español",
+        "after": " sin registro."
+      },
+      {
+        "section": 2,
+        "before": "Für deutschsprachige Unternehmen: ",
+        "path": "https://sakkesakke.github.io/quicktools-web/vorlagen-kundenanfragen/",
+        "text": "sechs kostenlose Vorlagen für Kundenanfragen",
+        "after": " ohne Registrierung."
       }
     ]
   }
