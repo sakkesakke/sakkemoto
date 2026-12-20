@@ -5084,7 +5084,7 @@
       ],
       [
         "Choose a manageable next step",
-        "Start by trying the illustration or writing your own four questions on paper. If that is enough, keep using your existing tools. If personal help would be useful, request the free fit discussion before deciding about the €149 setup. Sakkemoto receives no proof of a successful customer outcome merely because someone clicks a link; examples on this page are illustrative. The offer should be assessed against your actual task, current process and budget."
+        "Start by trying the illustration or choosing one of the free plain-text templates and adapting four questions to your own workflow. If that is enough, keep using your existing tools. If personal help would be useful, request the free fit discussion before deciding about the €149 setup. Sakkemoto receives no proof of a successful customer outcome merely because someone clicks a link; examples on this page are illustrative. The offer should be assessed against your actual task, current process and budget."
       ]
     ],
     "takeaway": "Try the example, identify one recurring task, and ask for a free fit check before deciding whether personal setup is useful.",
@@ -5154,6 +5154,13 @@
         "path": "https://sakkesakke.github.io/quicktools-web/gift-vouchers/",
         "text": "use the single-use gift voucher checklist",
         "after": " before deciding whether personal setup is useful."
+      },
+      {
+        "section": 2,
+        "before": "For six ready-to-adapt examples, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/intake-templates/",
+        "text": "download the free client intake templates",
+        "after": " without registering or buying anything."
       }
     ]
   }
