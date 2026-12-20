@@ -5151,9 +5151,9 @@
       {
         "section": 4,
         "before": "If your problem is checking whether a gift voucher was already used, ",
-        "path": "https://sakkesakke.github.io/quicktools-web/gift-vouchers/",
-        "text": "use the single-use gift voucher checklist",
-        "after": " before deciding whether personal setup is useful."
+        "path": "https://sakkesakke.github.io/quicktools-web/gift-vouchers/#voucher-test",
+        "text": "try the free five-case voucher workflow test",
+        "after": " with made-up details before deciding whether personal setup is useful."
       },
       {
         "section": 2,
