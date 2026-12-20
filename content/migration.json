@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-05",
-  "selectedArticleCount": 58,
-  "selectionNote": "The new edition contains 52 selected rewritten guides. Other original material remains preserved in WordPress and the separate snapshots; it is outside this static release. This is not a claim that every excluded page is low quality. Unselected paths intentionally return 404, not a homepage redirect.",
+  "selectedArticleCount": 59,
+  "selectionNote": "This release contains 58 educational guides and one clearly labelled commercial explanation of the owner's QuickTools setup offer. The 804-path legacy inventory below is unchanged; the QuickTools page is newly created and is not a migrated legacy path. Other original material remains preserved in WordPress and separate snapshots, outside this static release. Unselected legacy paths intentionally return 404 rather than redirecting to the homepage.",
   "routes": [
     {
       "originalUrl": "https://sakkemoto.com/10-ways-to-make-money-online/",
