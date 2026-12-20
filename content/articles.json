@@ -91,9 +91,16 @@
         "path": "/tools/invoice-generator/",
         "text": "free invoice maker",
         "after": " creates a clean PDF."
+      },
+      {
+        "section": 8,
+        "before": "Our own product (commercial): if you want personal help with a short client brief, explore ",
+        "path": "/quicktools-client-intake-setup/",
+        "text": "QuickTools and the optional setup service from Said Amghar",
+        "after": ". Check the fit before paying."
       }
     ],
-    "modifiedDate": "2026-12-12"
+    "modifiedDate": "2026-12-20"
   },
   {
     "id": 30458,
@@ -2903,9 +2910,16 @@
         "path": "/tools/weekly-capacity-planner/",
         "text": "weekly capacity planner",
         "after": "."
+      },
+      {
+        "section": 8,
+        "before": "Our own product (commercial): if you want personal help with a short client brief, explore ",
+        "path": "/quicktools-client-intake-setup/",
+        "text": "QuickTools and the optional setup service from Said Amghar",
+        "after": ". Check the fit before paying."
       }
     ],
-    "modifiedDate": "2026-12-12",
+    "modifiedDate": "2026-12-20",
     "seoTitle": "How to Start a Side Hustle with a Full-Time Job"
   },
   {
@@ -5028,5 +5042,91 @@
     "originalDate": "2026-12-12",
     "modifiedDate": "2026-12-12",
     "originalGuid": "https://sakkemoto.com/50-30-20-budget-rule/"
+  },
+  {
+    "id": 70007,
+    "slug": "quicktools-client-intake-setup",
+    "title": "QuickTools: A Clearer First Client Enquiry",
+    "seoTitle": "QuickTools Client Intake and Personal Setup",
+    "description": "See four practical intake questions for workshops, photography and events. Explore QuickTools and an optional €149 personal setup from creator Said Amghar.",
+    "category": "Online business",
+    "art": "build",
+    "originalDate": "2026-12-20",
+    "modifiedDate": "2026-12-20",
+    "sections": [
+      [
+        "Commercial disclosure",
+        "This page promotes QuickTools, a product created and operated by Said Amghar, who also operates Sakkemoto. It is our own offer, not an independent product review. The initial fit discussion is free. Optional personal configuration is proposed at €149 EUR once for an agreed pilot, with applicable taxes, timing and payment arrangements confirmed in a written quote before agreement. Reading this page or making an enquiry does not place an order."
+      ],
+      [
+        "Start with the messages you already receive",
+        "A useful intake starts with a specific recurring task. Perhaps organisers ask about a workshop but leave out the date, adult group size or venue. Perhaps a photography enquiry does not say what kind of shoot is needed. Look at your current process first. If a form or booking system already collects the necessary details, another paid setup may add little. QuickTools is worth discussing when a short, repeatable brief would help prepare the conversation."
+      ],
+      [
+        "Four questions for an adult group workshop",
+        "Here is an illustrative starter brief: Which activity interests your team? How many adults will attend? What date or period suits you? At your venue or ours? Adapt the wording to your own service. These questions organise the initial enquiry; they do not confirm availability, calculate a quote or reserve an instructor. Avoid using an initial form to request identity documents, medical details, bank information or a list of participants."
+      ],
+      [
+        "Try an example before deciding",
+        "The QuickTools business page includes photography, event and voucher illustrations. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup."
+      ],
+      [
+        "What the optional setup covers",
+        "The scoped pilot covers agreed practical questions and wording, personal configuration of the chosen workflow, a shared test with made-up details and a walkthrough of how to review responses. A coded-voucher workflow can be discussed if suitable, with payments handled separately. The €149 proposal pays for human help and instruction; it does not unlock a plugin or provide exclusive software rights. The actual scope is settled in writing before work is agreed."
+      ],
+      [
+        "Keep bookings, payments and decisions with your team",
+        "This offer does not include a new website, custom interface, booking or payment integration, automatic emails or SMS, ongoing support or a connection to your existing customer-management system. Your team reviews enquiries and handles bookings, payments and customer decisions. Additional forms or a separate team walkthrough require a new quote. No reduction in work, increase in bookings or sales result is guaranteed."
+      ],
+      [
+        "Ask for a free initial fit check",
+        "Tell Said your business, country, the recurring task and how you handle it today. You can also mention roughly how often it occurs. Ask whether a four-question brief would be useful. The initial discussion creates no order or newsletter subscription. Please do not include real customer records or sensitive information. An international enquiry is welcome, but delivery depends on tool access, language, applicable requirements and a suitable written agreement."
+      ],
+      [
+        "Choose a manageable next step",
+        "Start by trying the illustration or writing your own four questions on paper. If that is enough, keep using your existing tools. If personal help would be useful, request the free fit discussion before deciding about the €149 setup. Sakkemoto receives no proof of a successful customer outcome merely because someone clicks a link; examples on this page are illustrative. The offer should be assessed against your actual task, current process and budget."
+      ]
+    ],
+    "takeaway": "Try the example, identify one recurring task, and ask for a free fit check before deciding whether personal setup is useful.",
+    "sources": [
+      [
+        "QuickTools: examples, setup scope and contact",
+        "https://sakkesakke.github.io/quicktools-web/business/"
+      ],
+      [
+        "QuickTools privacy notice",
+        "https://sakkesakke.github.io/quicktools-web/privacy.html"
+      ],
+      [
+        "QuickTools terms",
+        "https://sakkesakke.github.io/quicktools-web/terms.html"
+      ]
+    ],
+    "editorialTitle": "Our product. A practical first step.",
+    "focusKeyphrase": "QuickTools client intake setup",
+    "originalGuid": "https://sakkemoto.com/quicktools-client-intake-setup/",
+    "sectionLinks": [
+      {
+        "section": 0,
+        "before": "For the current service details, see the ",
+        "path": "https://sakkesakke.github.io/quicktools-web/business/#setup",
+        "text": "QuickTools personal setup proposal",
+        "after": "."
+      },
+      {
+        "section": 3,
+        "before": "Use made-up details to ",
+        "path": "https://sakkesakke.github.io/quicktools-web/business/#demo",
+        "text": "try the interactive illustration",
+        "after": "."
+      },
+      {
+        "section": 6,
+        "before": "Commercial enquiry for our own product: ",
+        "path": "https://sakkesakke.github.io/quicktools-web/business/#fit-check",
+        "text": "ask Said for a free initial fit check",
+        "after": "."
+      }
+    ]
   }
 ]
