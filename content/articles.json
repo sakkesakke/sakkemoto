@@ -5072,7 +5072,7 @@
       ],
       [
         "What the optional setup covers",
-        "The scoped pilot covers agreed practical questions and wording, personal configuration of the chosen workflow, a shared test with made-up details and a walkthrough of how to review responses. A coded-voucher workflow can be discussed if suitable, with payments handled separately. The €149 proposal pays for human help and instruction; it does not unlock a plugin or provide exclusive software rights. The actual scope is settled in writing before work is agreed."
+        "The scoped pilot covers agreed practical questions and wording, personal configuration of the chosen workflow, a shared test with made-up details and a walkthrough of how to review responses. A coded, single-use voucher workflow for an agreed adult service can be discussed if suitable, with payments handled separately. It is not a tool for partial balances or payment processing. The €149 proposal pays for human help and instruction; it does not unlock a plugin or provide exclusive software rights. The actual scope is settled in writing before work is agreed."
       ],
       [
         "Keep bookings, payments and decisions with your team",
@@ -5080,7 +5080,7 @@
       ],
       [
         "Ask for a free initial fit check",
-        "Tell Said your business, country, the recurring task and how you handle it today. You can also mention roughly how often it occurs. Ask whether a four-question brief would be useful. The initial discussion creates no order or newsletter subscription. Please do not include real customer records or sensitive information. An international enquiry is welcome, but delivery depends on tool access, language, applicable requirements and a suitable written agreement."
+        "Tell Said your business, country, the recurring task and how you handle it today. You can also mention roughly how often it occurs. Ask whether a four-question brief would be useful. The initial discussion creates no order or newsletter subscription. Please do not include real customer records or sensitive information. This commercial service is available only to businesses outside Morocco. Contact info@sakkemoto.com. Delivery depends on tool access, language, applicable requirements and a suitable written agreement."
       ],
       [
         "Choose a manageable next step",
@@ -5147,6 +5147,13 @@
         "path": "https://sakkesakke.github.io/quicktools-web/unternehmen/",
         "text": "see the QuickTools offer in German",
         "after": "."
+      },
+      {
+        "section": 4,
+        "before": "If your problem is checking whether a gift voucher was already used, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/gift-vouchers/",
+        "text": "use the single-use gift voucher checklist",
+        "after": " before deciding whether personal setup is useful."
       }
     ]
   }
