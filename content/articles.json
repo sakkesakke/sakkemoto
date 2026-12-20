@@ -5133,6 +5133,13 @@
         "path": "https://sakkesakke.github.io/quicktools-web/entreprises/",
         "text": "see the QuickTools offer in French",
         "after": "."
+      },
+      {
+        "section": 6,
+        "before": "For a Spanish-language enquiry, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/empresas/",
+        "text": "see the QuickTools offer in Spanish",
+        "after": "."
       }
     ]
   }
