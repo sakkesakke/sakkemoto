@@ -5060,7 +5060,7 @@
       ],
       [
         "Start with the messages you already receive",
-        "A useful intake starts with a specific recurring task. Perhaps organisers ask about a workshop but leave out the date, adult group size or venue. Perhaps a photography enquiry does not say what kind of shoot is needed. Look at your current process first. If a form or booking system already collects the necessary details, another paid setup may add little. QuickTools is worth discussing when a short, repeatable brief would help prepare the conversation."
+        "A useful intake starts with a specific recurring task. Perhaps organisers ask about a workshop but leave out the date, adult group size or venue. Perhaps a photography enquiry does not say what kind of shoot is needed. Look at your current process first. If a form or booking system already collects the necessary details, another paid setup may add little. QuickTools is worth discussing when a short, repeatable brief would help prepare the conversation. Before paying for any setup, run a small trial with five fictional enquiries: answer the same task using your usual process, then using four questions from the free template. Compare which key facts are missing, how much clarification is still needed and whether the answers are easier for your team to review. Include the time spent copying answers or maintaining another tool in your comparison. If the new process is no clearer, keep the original."
       ],
       [
         "Four questions for an adult group workshop",
@@ -5084,7 +5084,7 @@
       ],
       [
         "Choose a manageable next step",
-        "Start by trying the illustration or choosing one of the free plain-text templates and adapting four questions to your own workflow. If that is enough, keep using your existing tools. If personal help would be useful, request the free fit discussion before deciding about the €149 setup. Sakkemoto receives no proof of a successful customer outcome merely because someone clicks a link; examples on this page are illustrative. The offer should be assessed against your actual task, current process and budget."
+        "Choose one free template and try it with made-up details in your existing process first. If the questions are enough on their own, there is no need to buy setup. If you want help configuring a usable workflow in your account, send a free fit-check enquiry with the task, the missing information you noticed and your preferred language. Ask for a written proposal only if the tool is available and the scope suits you. No customer data, passwords or payment details are needed at this stage. Examples are illustrative, not evidence of actual savings or bookings."
       ]
     ],
     "takeaway": "Try the example, identify one recurring task, and ask for a free fit check before deciding whether personal setup is useful.",
@@ -5168,6 +5168,20 @@
         "path": "https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/",
         "text": "download the French client intake templates",
         "after": " without signing up."
+      },
+      {
+        "section": 2,
+        "before": "Nederlandstalige bedrijven kunnen ",
+        "path": "https://sakkesakke.github.io/quicktools-web/klantintake-sjablonen/",
+        "text": "zes gratis klantintake-sjablonen downloaden",
+        "after": " zonder registratie."
+      },
+      {
+        "section": 6,
+        "before": "For a Dutch-language enquiry, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/bedrijven/",
+        "text": "see the QuickTools offer in Dutch",
+        "after": "."
       }
     ]
   }
