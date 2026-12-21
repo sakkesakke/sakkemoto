@@ -5075,7 +5075,7 @@
       ],
       [
         "Try an example before deciding",
-        "The QuickTools business page includes separate team photography and product photography briefs, plus adult workshop, event and voucher illustrations. For product imagery, clarify the quantity, intended usage, deliverable format and timing before discussing a quote. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup. After exploring the illustrations, if Client Intake is available in your own account, you can try a single fictional test form, review only that test's answers and close it. Unlike the illustration, a real form uses service storage; closing it stops new answers but does not delete them."
+        "The QuickTools business page includes separate team photography and product photography briefs, plus adult workshop, event and voucher illustrations. For product imagery, clarify the quantity, intended usage, deliverable format and timing before discussing a quote. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup. After exploring the illustrations, if Client Intake is available in your own account, you can try a single fictional test form, review only that test's answers and close it. Unlike the illustration, a real form uses service storage; closing it stops new answers but does not delete them. The adult workshop illustration is also available directly in French, Spanish, German and Dutch. You can change four fictional answers, preview the summary and reset it in the same language."
       ],
       [
         "What the optional setup covers",
@@ -5177,25 +5177,25 @@
         "after": " and copy it into your own email to Said. No registration or automatic sending."
       },
       {
-        "section": 6,
-        "before": "For a French-language enquiry, ",
-        "path": "https://sakkesakke.github.io/quicktools-web/entreprises/",
-        "text": "see the QuickTools offer in French",
-        "after": "."
+        "section": 3,
+        "before": "",
+        "path": "https://sakkesakke.github.io/quicktools-web/entreprises/#local-example",
+        "text": "Français : essayer une demande d’atelier",
+        "after": " — a local illustration with fictional information and a free enquiry option."
       },
       {
-        "section": 6,
-        "before": "For a Spanish-language enquiry, ",
-        "path": "https://sakkesakke.github.io/quicktools-web/empresas/",
-        "text": "see the QuickTools offer in Spanish",
-        "after": "."
+        "section": 3,
+        "before": "",
+        "path": "https://sakkesakke.github.io/quicktools-web/empresas/#local-example",
+        "text": "Español: probar una solicitud de taller",
+        "after": " — a local illustration with fictional information and a free enquiry option."
       },
       {
-        "section": 6,
-        "before": "For a German-language enquiry, ",
-        "path": "https://sakkesakke.github.io/quicktools-web/unternehmen/",
-        "text": "see the QuickTools offer in German",
-        "after": "."
+        "section": 3,
+        "before": "",
+        "path": "https://sakkesakke.github.io/quicktools-web/unternehmen/#local-example",
+        "text": "Deutsch: eine Workshop-Anfrage ausprobieren",
+        "after": " — a local illustration with fictional information and a free enquiry option."
       },
       {
         "section": 4,
@@ -5226,11 +5226,11 @@
         "after": " zonder registratie."
       },
       {
-        "section": 6,
-        "before": "For a Dutch-language enquiry, ",
-        "path": "https://sakkesakke.github.io/quicktools-web/bedrijven/",
-        "text": "see the QuickTools offer in Dutch",
-        "after": "."
+        "section": 3,
+        "before": "",
+        "path": "https://sakkesakke.github.io/quicktools-web/bedrijven/#local-example",
+        "text": "Nederlands: probeer een workshopaanvraag",
+        "after": " — a local illustration with fictional information and a free enquiry option."
       },
       {
         "section": 2,
