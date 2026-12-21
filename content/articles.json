@@ -993,9 +993,16 @@
         "path": "/optimizing-website-speed/",
         "text": "how to improve a small business website’s speed",
         "after": "."
+      },
+      {
+        "section": 2,
+        "before": "For a free fictional practice exercise from our own QuickTools project, try the ",
+        "path": "https://sakkesakke.github.io/quicktools-web/intake-templates/#rehearsal-scorecard",
+        "text": "enquiry handover rehearsal and comparison scorecard",
+        "after": ". Compare missing facts and clarification questions before changing a real enquiry process. No purchase or actual customer data is needed."
       }
     ],
-    "modifiedDate": "2026-12-12"
+    "modifiedDate": "2026-12-21"
   },
   {
     "id": 38886,
