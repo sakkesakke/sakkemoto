@@ -5075,7 +5075,7 @@
       ],
       [
         "Try an example before deciding",
-        "The QuickTools business page includes separate team photography and product photography briefs, plus adult workshop, event and voucher illustrations. For product imagery, clarify the quantity, intended usage, deliverable format and timing before discussing a quote. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup."
+        "The QuickTools business page includes separate team photography and product photography briefs, plus adult workshop, event and voucher illustrations. For product imagery, clarify the quantity, intended usage, deliverable format and timing before discussing a quote. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup. After exploring the illustrations, if Client Intake is available in your own account, you can try a single fictional test form, review only that test's answers and close it. Unlike the illustration, a real form uses service storage; closing it stops new answers but does not delete them."
       ],
       [
         "What the optional setup covers",
@@ -5125,7 +5125,7 @@
         "before": "When both practice runs are complete, ",
         "path": "https://sakkesakke.github.io/quicktools-web/intake-templates/#rehearsal-scorecard",
         "text": "compare your missing facts, clarification messages and review minutes",
-        "after": " in the browser-only worksheet. Enter only fictional aggregate results; no savings are predicted."
+        "after": " in the browser-only worksheet. Enter only fictional aggregate results. You can copy a practice note to discuss the workflow; nothing is sent automatically and no savings are predicted."
       },
       {
         "section": 0,
@@ -5154,6 +5154,13 @@
         "path": "https://sakkesakke.github.io/quicktools-web/business/?example=product#demo",
         "text": "try the dedicated product photography brief",
         "after": " using fictional details."
+      },
+      {
+        "section": 3,
+        "before": "If the tool is available in your own account, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/intake-templates/#first-plugin-test",
+        "text": "follow the step-by-step fictional test form walkthrough",
+        "after": " before choosing paid setup. No real customer data."
       },
       {
         "section": 6,
