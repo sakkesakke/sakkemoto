@@ -5075,7 +5075,7 @@
       ],
       [
         "Try an example before deciding",
-        "The QuickTools business page includes photography, adult workshop, event and voucher illustrations. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup."
+        "The QuickTools business page includes separate team photography and product photography briefs, plus adult workshop, event and voucher illustrations. For product imagery, clarify the quantity, intended usage, deliverable format and timing before discussing a quote. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup."
       ],
       [
         "What the optional setup covers",
@@ -5149,6 +5149,13 @@
         "after": "."
       },
       {
+        "section": 3,
+        "before": "For a business product shoot, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/business/?example=product#demo",
+        "text": "try the dedicated product photography brief",
+        "after": " using fictional details."
+      },
+      {
         "section": 6,
         "before": "Commercial enquiry for our own product: ",
         "path": "https://sakkesakke.github.io/quicktools-web/business/#fit-check",
@@ -5201,7 +5208,7 @@
         "section": 2,
         "before": "French-speaking businesses can also ",
         "path": "https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/",
-        "text": "download the French client intake templates",
+        "text": "download the French client intake templates and try the French comparison exercise",
         "after": " without signing up."
       },
       {
