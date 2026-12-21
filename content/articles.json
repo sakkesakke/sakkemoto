@@ -5052,7 +5052,7 @@
     "category": "Online business",
     "art": "build",
     "originalDate": "2026-12-20",
-    "modifiedDate": "2026-12-20",
+    "modifiedDate": "2026-12-21",
     "sections": [
       [
         "Commercial disclosure",
@@ -5068,7 +5068,7 @@
       ],
       [
         "Try an example before deciding",
-        "The QuickTools business page includes photography, event and voucher illustrations. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup."
+        "The QuickTools business page includes photography, adult workshop, event and voucher illustrations. The interactive examples on that page run locally and do not send or save the details entered. Use made-up information. These illustrations show the idea of a workflow; they are not screenshots or live QuickTools forms. Before agreeing to paid work, check the relevant tool listing and connection availability from your own ChatGPT account. Any ChatGPT subscription is separate from personal setup."
       ],
       [
         "What the optional setup covers",
@@ -5114,6 +5114,13 @@
         "after": " (English; no registration or real customer data)."
       },
       {
+        "section": 1,
+        "before": "When both practice runs are complete, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/intake-templates/#rehearsal-scorecard",
+        "text": "compare your missing facts, clarification messages and review minutes",
+        "after": " in the browser-only worksheet. Enter only fictional aggregate results; no savings are predicted."
+      },
+      {
         "section": 0,
         "before": "For the current service details, see the ",
         "path": "https://sakkesakke.github.io/quicktools-web/business/#setup",
@@ -5125,6 +5132,13 @@
         "before": "Use made-up details to ",
         "path": "https://sakkesakke.github.io/quicktools-web/business/#demo",
         "text": "try the interactive illustration",
+        "after": "."
+      },
+      {
+        "section": 3,
+        "before": "For an adult group enquiry, ",
+        "path": "https://sakkesakke.github.io/quicktools-web/business/?example=workshop#demo",
+        "text": "open the four-question workshop illustration directly",
         "after": "."
       },
       {
