@@ -129,3 +129,15 @@ html[data-theme=dark] .is-costs{background:#6f8579}
 .author-bio{max-width:720px;margin:14px 0 0 53px;color:var(--muted);font-size:13px;line-height:1.6}
 @media(max-width:760px){.author-bio{margin-left:0}}
 .noscript-notice{color:var(--muted);font-size:13px;text-align:center}
+/* Offer box and guide tables */
+.offer-box{border:2px solid var(--green);border-radius:12px;padding:clamp(22px,4vw,38px);margin-bottom:44px;background:var(--mint)}
+.offer-box .eyebrow{margin-bottom:10px}
+.offer-price{margin:0 0 14px}.offer-price strong{font-family:var(--serif);font-size:clamp(44px,7vw,64px);font-weight:400;line-height:1}.offer-price span{display:inline-block;margin-left:8px}
+.offer-box ul{margin:0 0 24px;padding-left:20px}.offer-box li{margin:6px 0;font-size:18px}
+.article-body .offer-small{font-size:14px;margin:18px 0 0}
+.guide-table{width:100%;border-collapse:collapse;margin:26px 0}
+.guide-table th,.guide-table td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}
+.guide-table th{font-size:14px;color:var(--green)}
+@media(max-width:560px){.guide-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.guide-table tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.guide-table td{display:block;border:0;padding:3px 0}.guide-table td::before{content:attr(data-label)": ";font-weight:700}}
+@media(max-width:760px){.header-inner nav{gap:clamp(12px,4vw,30px)}}
+@media(max-width:760px){.offer-toc{display:none}.offer-price span{margin-left:0}}
