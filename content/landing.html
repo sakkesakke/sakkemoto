@@ -117,6 +117,13 @@ html[data-theme=dark] .theme-toggle .sun{display:none}html[data-theme=dark] .the
 @media(max-width:900px){.picker-options,.tools-strip .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.picker-options,.picker-options.time,.tools-strip .grid{grid-template-columns:1fr}.picker-fallback{columns:1}}
 @media(prefers-reduced-motion:reduce){.hero h1 em{animation:none}.picker-step,.picker-result,.route li{animation:none}}
+.offer{padding-block:var(--space-8);border-top:1px solid var(--border)}
+.offer-card{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:var(--space-6);align-items:center;border:2px solid var(--accent);border-radius:16px;background:var(--surface);padding:clamp(24px,4vw,56px)}
+.offer-card h2{margin-bottom:var(--space-2)}.offer-card p{color:var(--muted)}.offer-card .eyebrow{color:var(--accent)}
+.offer-price strong{font-family:var(--font-display);font-size:clamp(3rem,2.4rem + 2vw,4.5rem);font-weight:400;line-height:1;color:var(--ink)}
+@media(max-width:760px){.offer-card{grid-template-columns:1fr;gap:var(--space-3)}}
+nav a{white-space:nowrap}
+@media(max-width:720px){.header-row{position:relative}.header-tools{width:100%}nav{width:100%;justify-content:space-between;gap:10px}nav a{font-size:13px}.theme-toggle{position:absolute;right:0;top:var(--space-2)}}
 </style>
 </head>
 <body>
@@ -127,7 +134,7 @@ html[data-theme=dark] .theme-toggle .sun{display:none}html[data-theme=dark] .the
 <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M38 6H21a11 11 0 0 0 0 22h6a3 3 0 0 1 0 6H10l4 8h13a11 11 0 0 0 0-22h-6a3 3 0 0 1 0-6h13z"/></svg>
 <span>sak<span style="letter-spacing:-2px">k</span>emoto.</span>
 </a>
-<div class="header-tools"><nav aria-label="Main navigation"><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="#approach">Our approach</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Light or dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button></div>
+<div class="header-tools"><nav aria-label="Main navigation"><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/quicktools-client-intake-setup/">For businesses</a><a href="#approach">Our approach</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Light or dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button></div>
 </div>
 </header>
 <main id="main">
@@ -197,7 +204,13 @@ html[data-theme=dark] .theme-toggle .sun{display:none}html[data-theme=dark] .the
 <p>Choose one useful result. Make a realistic plan for the time available, with room for interruptions and a clear stopping point.</p>
 <a href="/time-management-tips-2/">Plan a more focused workday</a>
 </article>
-<article class="guide" data-reveal><span class="topic">Our own product · Commercial</span><h3>Collect the practical details before a client meeting.</h3><p>QuickTools is created by Said Amghar, who also operates Sakkemoto. Try an example and ask for a free initial fit check. Optional personal setup: €149 once, with terms and applicable taxes confirmed in a written quote.</p><a href="/quicktools-client-intake-setup/">Explore QuickTools and the setup offer</a></article>
+<article class="guide" data-reveal><span class="topic">Money essentials</span><h3>Which money book fits your question?</h3><p>Seven personal finance books compared by the problem they help with, including two 2025 releases.</p><a href="/money-mindset-books-2025/">Find your book</a></article>
+</div>
+</section>
+<section class="wrap offer" id="for-businesses" aria-labelledby="offer-title">
+<div class="offer-card">
+<div><p class="eyebrow">For businesses · Our own product</p><h2 id="offer-title">Get the key details <em>before the first call.</em></h2><p>For photographers, workshop hosts and event teams. Said Amghar, who runs Sakkemoto, sets up a short intake form with your own questions.</p></div>
+<div class="offer-side"><p class="offer-price"><strong>€149</strong> once</p><p>First, a free check to see if you need it.</p><a class="cta" href="/quicktools-client-intake-setup/">See what you get</a></div>
 </div>
 </section>
 <section class="wrap approach" id="approach" aria-labelledby="approach-title">

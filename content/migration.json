@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-05",
-  "selectedArticleCount": 59,
-  "selectionNote": "This release contains 58 educational guides and one clearly labelled commercial explanation of the owner's QuickTools setup offer. The 804-path legacy inventory below is unchanged; the QuickTools page is newly created and is not a migrated legacy path. Other original material remains preserved in WordPress and separate snapshots, outside this static release. Unselected legacy paths intentionally return 404 rather than redirecting to the homepage.",
+  "selectedArticleCount": 62,
+  "selectionNote": "This release contains 61 educational guides and one clearly labelled commercial explanation of the owner's QuickTools setup offer. The 804-path legacy inventory below is unchanged; the QuickTools page is newly created and is not a migrated legacy path. Other original material remains preserved in WordPress and separate snapshots, outside this static release. Unselected legacy paths intentionally return 404 rather than redirecting to the homepage.",
   "routes": [
     {
       "originalUrl": "https://sakkemoto.com/10-ways-to-make-money-online/",
@@ -1149,9 +1149,9 @@
     {
       "originalUrl": "https://sakkemoto.com/best-places-for-digital-nomads/",
       "path": "/best-places-for-digital-nomads/",
-      "kind": "preserved_outside_release",
-      "expectedStatus": 404,
-      "destination": null,
+      "kind": "retained",
+      "expectedStatus": 200,
+      "destination": "/best-places-for-digital-nomads/",
       "sourceType": "post",
       "sourceId": "41197"
     },
@@ -1869,9 +1869,9 @@
     {
       "originalUrl": "https://sakkemoto.com/money-mindset-books-2025/",
       "path": "/money-mindset-books-2025/",
-      "kind": "preserved_outside_release",
-      "expectedStatus": 404,
-      "destination": null,
+      "kind": "retained",
+      "expectedStatus": 200,
+      "destination": "/money-mindset-books-2025/",
       "sourceType": "post",
       "sourceId": "44765"
     },
@@ -1923,9 +1923,9 @@
     {
       "originalUrl": "https://sakkemoto.com/fintech-apps-2025/",
       "path": "/fintech-apps-2025/",
-      "kind": "preserved_outside_release",
-      "expectedStatus": 404,
-      "destination": null,
+      "kind": "retained",
+      "expectedStatus": 200,
+      "destination": "/fintech-apps-2025/",
       "sourceType": "post",
       "sourceId": "44782"
     },

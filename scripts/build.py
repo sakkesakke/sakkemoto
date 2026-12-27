@@ -60,7 +60,7 @@ def author_byline(dates):
 
 def shell(title, description, body, path='/', active='', social_type='website'):
     body = body.replace('info@sakkemoto.com', H(PUBLISHER['contactEmail'], quote=True))
-    nav = ''.join(f'<a href="{url}"'+(' aria-current="page"' if key == active else '')+f'>{label}</a>' for key, url, label in [('guides', '/guides/', 'Guides'), ('tools', '/tools/', 'Free tools'), ('about', '/about/', 'Our story')])
+    nav = ''.join(f'<a href="{url}"'+(' aria-current="page"' if key == active else '')+f'>{label}</a>' for key, url, label in [('guides', '/guides/', 'Guides'), ('tools', '/tools/', 'Free tools'), ('offer', '/quicktools-client-intake-setup/', 'For businesses'), ('about', '/about/', 'Our story')])
     robots = 'index,follow' if PRODUCTION else 'noindex,nofollow'
     canonical = ORIGIN + path
     return f'''<!doctype html>
@@ -151,16 +151,37 @@ def related_articles(article):
     }
     preferred.update({
       41642:[41647,44780,44768],41627:[30458,26564,63656],26564:[41627,63656,42716],38891:[41647,44780,44762],41647:[38891,41642,44768],63645:[30419,44768,30458],
-      42716:[44768,30419,26564],41249:[30419,63553,44768],42790:[30419,63645,42748],44762:[63656,44768,41627],44780:[41642,41647,38891],63656:[26564,41627,44762],
+      42716:[44768,30419,26564],41249:[44782,30419,44768],42790:[30419,63645,42748],44762:[44765,63656,44768],44780:[41642,41647,38891],63656:[26564,41627,44762],
       41612:[36747,44756,46597],36304:[28610,3435,4091],3435:[36304,2538,4091],38168:[38886,26973,30555],42597:[27135,36469,29496],42748:[29491,36747,42790],
       42709:[42794,42739,29496],42794:[42709,42739,44756],44756:[41612,42794,29641],31675:[3435,38168,42135],
-      41261:[43018,27135,42790],27135:[36469,42597,41261],36469:[27135,42597,43018],43018:[41261,46597,27135],42739:[42794,44774,42709],44774:[42135,42739,62921]
+      41261:[43018,27135,42790],27135:[41197,36469,42597],36469:[27135,42597,43018],43018:[41261,46597,27135],42739:[42794,44774,42709],44774:[42135,42739,62921]
     })
     preferred.update({4091:[18,3435,42748],18:[62921,36747,4091],62921:[44774,42135,46597],2538:[31675,3435,38168]})
-    preferred.update({70002:[70005,42790,36747],70003:[70004,30458,63645],70004:[70006,38891,44780],70005:[70002,29496,36747],70006:[44768,70004,70003]})
+    preferred.update({70002:[70005,42790,36747],70003:[70004,30458,63645],70004:[70006,38891,44780],70005:[70002,29496,36747],70006:[44768,70004,70003], 44765:[38891,26564,44768], 41197:[27135,36469,42790], 44782:[41249,70004,44765], 70007:[70002,70005,30427]})
     by_id = {a['id']:a for a in ARTICLES}
     ids = preferred.get(article['id'],[a['id'] for a in ARTICLES if a['category']==article['category'] and a['id']!=article['id']][:3])
     return [by_id[id] for id in ids if id in by_id]
+
+
+FIT_CHECK_MAIL = 'mailto:info@sakkemoto.com?subject=QuickTools%20free%20fit%20check&amp;body=Hi%20Said%2C%0A%0AMy%20business%3A%0ACountry%3A%0ADetails%20clients%20often%20forget%3A%0AHow%20I%20handle%20it%20today%3A%0A%0APlease%20reply%20about%20this%20request%20only.%0A'
+OFFER_ID = 70007
+# Guides and tools read by people who deal with clients.
+PROMO_IDS = {36747, 41612, 29496, 29491, 42709, 30427, 70002, 70005}
+
+
+def offer_box():
+    """Price, contents and one action at the top of the commercial page."""
+    return f'''<div class="offer-box"><p class="eyebrow">OUR OWN PRODUCT · COMMERCIAL</p><p class="offer-price"><strong>€149</strong> <span>once, no subscription in this offer</span></p><ul><li>One short intake form with your own questions</li><li>One test together with made-up details</li><li>One walkthrough of the answers</li></ul><p><a class="button" href="{FIT_CHECK_MAIL}">Ask for a free fit check</a></p><p class="offer-small">No email app? Write to <strong>info@sakkemoto.com</strong> with your business, country and the details clients often forget. Asking is free and is not an order. Any taxes are stated in your written quote. For businesses outside Morocco. Offered by Said Amghar, who also runs Sakkemoto.</p></div>'''
+
+
+def offer_promo():
+    return f'''<aside class="takeaway" aria-label="Own-product advertisement"><span class="eyebrow">OUR OWN PRODUCT · COMMERCIAL</span><h2>Clients forget to tell you the basics?</h2><p>Said Amghar, who runs Sakkemoto, sets up a short intake form with your own questions: €149 once. The first check is free, and he will tell you if you do not need it.</p><p><a class="button" href="/quicktools-client-intake-setup/">See what you get</a></p></aside>'''
+
+
+def data_table(table):
+    head = ''.join(f'<th scope="col">{H(x)}</th>' for x in table['head'])
+    rows = ''.join('<tr>'+''.join(f'<td data-label="{H(table["head"][i], quote=True)}">{H(x)}</td>' for i, x in enumerate(row))+'</tr>' for row in table['rows'])
+    return f'<table class="guide-table"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>'
 
 
 def article_page(a):
@@ -170,20 +191,22 @@ def article_page(a):
     contextual = {}
     for item in a.get('sectionLinks', []):
         contextual.setdefault(item['section'], []).append(f'<p>{H(item["before"])}<a href="{H(item["path"], quote=True)}">{H(item["text"])}</a>{H(item["after"])}</p>')
-    sections = ''.join(f'<section id="section-{i}"><h2>{H(title)}</h2><p>{H(text)}</p>{"".join(contextual.get(i, []))}</section>' for i, (title, text) in enumerate(a['sections']))
+    sections = ''.join(f'<section id="section-{i}"><h2>{H(title)}</h2><p>{H(text)}</p>{data_table(a["table"]) if a.get("table", {}).get("section") == i else ""}{"".join(contextual.get(i, []))}</section>' for i, (title, text) in enumerate(a['sections']))
     modified = a.get('modifiedDate', TODAY)
     revised = dt.date.fromisoformat(modified).strftime('%-d %B %Y')
     refs = ''.join(f'<li><a href="{H(url, quote=True)}" rel="noopener noreferrer">{H(title)}</a></li>' for title, url in a['sources'])
     sources = f'<section class="article-sources"><h2>Further reading</h2><ul>{refs}</ul><p>External resources are provided for context. Availability and information may change.</p></section>' if refs else ''
     # Author byline from publisher.json
     byline_html = author_byline(f"Revised {revised} · First published {dt.date.fromisoformat(a['originalDate']).strftime('%-d %B %Y')}")
-    promo = ''
-    if a['id'] in {36747, 41612, 29496, 29491, 42709, 30427}:
-        promo = '''<aside class="takeaway" aria-label="Own-product advertisement"><span class="eyebrow">OUR OWN PRODUCT · COMMERCIAL</span><h2>A clearer first client request.</h2><p>Repeatedly collecting the same practical details? QuickTools creator Said Amghar, who also operates Sakkemoto, offers a free initial fit discussion. Optional personal setup is proposed at €149 once, with scope, applicable taxes and terms agreed in a written quote. Existing tools may already be enough.</p><p><a class="button" href="mailto:info@sakkemoto.com?subject=QuickTools%20free%20fit%20check&amp;body=Hi%20Said%2C%0A%0AMy%20business%3A%0ACountry%3A%0AThe%20recurring%20task%3A%0AHow%20I%20handle%20it%20today%3A%0A%0APlease%20reply%20about%20this%20request%20only.%0A">Ask Said for a free fit check</a></p><p>No email app? Copy <strong>info@sakkemoto.com</strong> into your webmail and tell us your business, country, recurring task and how you handle it today.</p><p><a href="/quicktools-client-intake-setup/">Read the offer and its limits</a>. An enquiry is not an order or a marketing subscription. Please do not send real customer records or sensitive information.</p></aside>'''
-    body = f'''<header class="wrap article-heading">{breadcrumb}<h1>{H(a['title'])}</h1><p class="article-deck">{H(a['description'])}</p>{byline_html}</header><div class="wrap article-layout"><aside class="article-toc" aria-label="In this guide"><p class="eyebrow">IN THIS GUIDE</p>{toc}<a class="toc-tools" href="/tools/">Explore the free tools</a></aside><article class="article-body"><img class="article-cover" src="/assets/{a['art']}.svg" alt="" width="640" height="400">{sections}<div class="takeaway"><span class="eyebrow">YOUR NEXT SMALL STEP</span><p>{H(a['takeaway'])}</p></div>{promo}{sources}<p class="article-note">This guide is general educational material. Examples are illustrative and do not promise results.</p></article></div><section class="wrap section"><div class="section-heading"><h2>Keep exploring.</h2><a class="text-link" href="/guides/">All guides</a></div><div class="related-links">{''.join(f'<a href="{link(b["slug"])}">{H(b["title"])}</a>' for b in related_articles(a))}</div></section>'''
+    promo = offer_promo() if a['id'] in PROMO_IDS else ''
+    is_offer = a['id'] == OFFER_ID
+    top = offer_box() if is_offer else f'<img class="article-cover" src="/assets/{a["art"]}.svg" alt="" width="640" height="400">'
+    if is_offer:
+        promo = f'<p><a class="button" href="{FIT_CHECK_MAIL}">Ask for a free fit check</a></p>'
+    body = f'''<header class="wrap article-heading">{breadcrumb}<h1>{H(a['title'])}</h1><p class="article-deck">{H(a['description'])}</p>{'' if is_offer else byline_html}</header><div class="wrap article-layout"><aside class="article-toc{' offer-toc' if is_offer else ''}" aria-label="In this guide"><p class="eyebrow">IN THIS GUIDE</p>{toc}<a class="toc-tools" href="/tools/">Explore the free tools</a></aside><article class="article-body">{top}{sections}<div class="takeaway"><span class="eyebrow">YOUR NEXT SMALL STEP</span><p>{H(a['takeaway'])}</p></div>{promo}{sources}<p class="article-note">This guide is general educational material. Examples are illustrative and do not promise results.</p></article></div><section class="wrap section"><div class="section-heading"><h2>Keep exploring.</h2><a class="text-link" href="/guides/">All guides</a></div><div class="related-links">{''.join(f'<a href="{link(b["slug"])}">{H(b["title"])}</a>' for b in related_articles(a))}</div></section>'''
     schema = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a['title'], 'description': a['description'], 'datePublished': a['originalDate'], 'dateModified': modified, 'inLanguage': 'en', 'image': ORIGIN+'/assets/social.png', 'author': {'@type': 'Organization', 'name': 'Sakkemoto editorial', 'url': ORIGIN+'/editorial-policy/'}, 'publisher': {'@type': 'Organization', 'name': 'Sakkemoto', 'url': ORIGIN+'/', 'logo': {'@type':'ImageObject', 'url': ORIGIN+'/assets/logo.svg'}}, 'mainEntityOfPage': ORIGIN + link(a['slug'])}
     breadcrumbs = {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Guides','item':ORIGIN+'/guides/'},{'@type':'ListItem','position':2,'name':a['category'],'item':ORIGIN+'/'+topic['slug']+'/'},{'@type':'ListItem','position':3,'name':a['title'],'item':ORIGIN+link(a['slug'])}]}
-    page = shell(a.get('seoTitle', a['title']), a['description'], body, link(a['slug']), 'guides', social_type='article').replace('</head>', '<script type="application/ld+json">'+json.dumps(schema).replace('<', '\\u003c')+'</script><script type="application/ld+json">'+json.dumps(breadcrumbs).replace('<', '\\u003c')+'</script></head>')
+    page = shell(a.get('seoTitle', a['title']), a['description'], body, link(a['slug']), 'offer' if is_offer else 'guides', social_type='article').replace('</head>', '<script type="application/ld+json">'+json.dumps(schema).replace('<', '\\u003c')+'</script><script type="application/ld+json">'+json.dumps(breadcrumbs).replace('<', '\\u003c')+'</script></head>')
     write(a['slug']+'/index.html', page)
 
 
@@ -336,9 +359,12 @@ def main():
     ET.register_namespace('', ns)
     urlset=ET.Element('{'+ns+'}urlset')
     paths=['/', '/advertising/', '/topics/', '/guides/', '/tools/', '/free-e-books/', '/about/', '/contact/', '/editorial-policy/', '/privacy-policy/', '/disclaimer/', '/terms-of-service/', '/cookie-policy/']+['/'+t['slug']+'/' for t in TOPICS]+[link(a['slug']) for a in ARTICLES]+[c['path'] for c in COLLECTIONS]+['/tools/'+t['slug']+'/' for t in PLANNING_TOOLS+MONEY_TOOLS]
+    revised={link(a['slug']): a['modifiedDate'] for a in ARTICLES if a.get('modifiedDate')}
     for path in paths:
         url=ET.SubElement(urlset,'{'+ns+'}url')
         ET.SubElement(url,'{'+ns+'}loc').text=ORIGIN+path
+        if path in revised:
+            ET.SubElement(url,'{'+ns+'}lastmod').text=revised[path]
     write('sitemap.xml', ET.tostring(urlset, encoding='unicode'))
     write('downloads/monthly-budget.csv', 'Item,Monthly amount\nIncome,\nEssential costs,\nFlexible costs,\nPlanned savings,\nUnassigned balance,\n')
     for workbook in (ROOT/'downloads').glob('*.pdf'):
