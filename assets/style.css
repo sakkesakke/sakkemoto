@@ -141,3 +141,4 @@ html[data-theme=dark] .is-costs{background:#6f8579}
 @media(max-width:560px){.guide-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.guide-table tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.guide-table td{display:block;border:0;padding:3px 0}.guide-table td::before{content:attr(data-label)": ";font-weight:700}}
 @media(max-width:760px){.header-inner nav{gap:clamp(12px,4vw,30px)}}
 @media(max-width:760px){.offer-toc{display:none}.offer-price span{margin-left:0}}
+.intake-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;margin-bottom:16px}.intake-row label{grid-column:1/-1;margin:0}.intake-tool .form-actions{margin-top:16px}.info-content ol li{margin:6px 0}
