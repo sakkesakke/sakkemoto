@@ -320,5 +320,21 @@
     "originalId": null,
     "reviewed": "2026-12-16",
     "reason": "Common guess for editorial methodology page."
+  },
+  {
+    "source": "/tools-and-apps-for-personal-finances/",
+    "destination": "/fintech-apps-2025/",
+    "status": 301,
+    "originalId": 41697,
+    "reviewed": "2026-12-27",
+    "reason": "Same question, choosing personal finance apps; the new guide compares app types and safety checks."
+  },
+  {
+    "source": "/lucrative-side-gigs/",
+    "destination": "/10-ways-to-make-money-online/",
+    "status": 301,
+    "originalId": 31914,
+    "reviewed": "2026-12-27",
+    "reason": "Same list of side work ideas; the current guide compares ten ideas by task and limits."
   }
 ]

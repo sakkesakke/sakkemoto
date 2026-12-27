@@ -537,9 +537,9 @@
     {
       "originalUrl": "https://sakkemoto.com/lucrative-side-gigs/",
       "path": "/lucrative-side-gigs/",
-      "kind": "preserved_outside_release",
-      "expectedStatus": 404,
-      "destination": null,
+      "kind": "redirect",
+      "expectedStatus": 301,
+      "destination": "/10-ways-to-make-money-online/",
       "sourceType": "post",
       "sourceId": "31914"
     },
@@ -1356,9 +1356,9 @@
     {
       "originalUrl": "https://sakkemoto.com/tools-and-apps-for-personal-finances/",
       "path": "/tools-and-apps-for-personal-finances/",
-      "kind": "preserved_outside_release",
-      "expectedStatus": 404,
-      "destination": null,
+      "kind": "redirect",
+      "expectedStatus": 301,
+      "destination": "/fintech-apps-2025/",
       "sourceType": "post",
       "sourceId": "41697"
     },

@@ -5079,15 +5079,11 @@
       ],
       [
         "Try it for free",
-        "You can copy six ready-made question lists into the tools you already use, without an account. If they solve your problem, there is no need to buy anything. Please use made-up details when you test, and never email us real customer records, passwords or payment details."
+        "You can use our ready-made question lists for photography, workshops, events, design and repairs. Pick one, change the words and copy it into your own email. If that solves your problem, there is no need to buy anything. Please never email us real customer records, passwords or payment details."
       ]
     ],
     "takeaway": "Write down the three details clients forget most often. Send them to Said and ask whether a short form would help.",
     "sources": [
-      [
-        "QuickTools: examples, setup scope and contact",
-        "https://sakkesakke.github.io/quicktools-web/business/"
-      ],
       [
         "QuickTools privacy notice",
         "https://sakkesakke.github.io/quicktools-web/privacy.html"
@@ -5103,28 +5099,21 @@
     "sectionLinks": [
       {
         "section": 0,
-        "before": "See it working: ",
-        "path": "https://sakkesakke.github.io/quicktools-web/business/?example=workshop#demo",
-        "text": "try the workshop example",
+        "before": "See the questions: ",
+        "path": "/tools/client-question-builder/",
+        "text": "open the free client question builder",
         "after": ". It runs in your browser and sends nothing."
       },
       {
-        "section": 0,
-        "before": "For photographers: ",
-        "path": "https://sakkesakke.github.io/quicktools-web/business/?example=product#demo",
-        "text": "try the product photography example",
-        "after": "."
+        "section": 4,
+        "before": "",
+        "path": "/tools/client-question-builder/",
+        "text": "Make your own question list",
+        "after": " for free."
       },
       {
         "section": 4,
-        "before": "Free question lists: ",
-        "path": "https://sakkesakke.github.io/quicktools-web/intake-templates/",
-        "text": "six client intake templates in English",
-        "after": "."
-      },
-      {
-        "section": 4,
-        "before": "Also in Dutch, French, Spanish and German: ",
+        "before": "Question lists in other languages: ",
         "path": "/free-e-books/#client-workflow-resources",
         "text": "choose your language",
         "after": "."

@@ -142,3 +142,9 @@ services:
       - type: redirect
         source: /methodology/
         destination: /editorial-policy/
+      - type: redirect
+        source: /tools-and-apps-for-personal-finances/
+        destination: /fintech-apps-2025/
+      - type: redirect
+        source: /lucrative-side-gigs/
+        destination: /10-ways-to-make-money-online/

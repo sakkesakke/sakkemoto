@@ -19,7 +19,7 @@ python3 scripts/prepare_pages.py
 ```
 
 The default build without SITE_MODE=production is a noindex preview.
-The production build contains 94 HTML pages, including 61 guides,
+The production build contains 95 HTML pages, including 61 guides,
 three main hubs, nine focused collections, the three planning tools and the
 four money and freelance tools (rate, subscriptions, debt payoff, invoice).
 Production also writes ads.txt for the verified AdSense publisher.

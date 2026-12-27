@@ -35,7 +35,7 @@ for p in pages.values():
     for url in set(p.links):
         u=urlsplit(url)
         if not u.scheme and u.path in pages:incoming[u.path]+=1
-expected_pages=25+len(ARTICLES)+len(PLANNING_TOOLS)+len(MONEY_TOOLS)  # 25 hub, info and tool-index pages
+expected_pages=26+len(ARTICLES)+len(PLANNING_TOOLS)+len(MONEY_TOOLS)  # 25 hub, info and tool-index pages, plus the client question builder
 assert len(pages)==expected_pages
 assert len({p.meta['description'] for p in pages.values()})==expected_pages
 for route,p in pages.items():
